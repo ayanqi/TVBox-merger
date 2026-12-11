@@ -1,0 +1,48 @@
+name: Merge TVBox and publish Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'merge.py'
+      - 'sources.txt'
+      - 'web/**'
+      - '.github/workflows/publish.yml'
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: tvbox-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build site and merged subscription
+        run: |
+          mkdir -p _site
+          cp web/index.html _site/index.html
+          cp web/app.js _site/app.js
+          cp web/style.css _site/style.css
+          touch _site/.nojekyll
+          python merge.py --list sources.txt -o _site/merged.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

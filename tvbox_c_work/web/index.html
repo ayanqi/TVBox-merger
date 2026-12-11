@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TVBox JSON 合并器</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><h1>📺 TVBox JSON 合并器</h1><p>网页手动合并 + GitHub Actions 每日自动生成订阅</p></header>
+<section><h2>1. 添加网络 JSON 地址</h2><label for="urls">每行一个 URL（支持 https/http）</label><textarea id="urls" rows="6" placeholder="https://example.com/a.json&#10;https://example.com/b.json"></textarea><p class="hint">网页直接读取网络源要求目标服务器允许 CORS。无法读取时可使用下方文件导入，或将地址写入仓库 sources.txt 交给 Actions 下载。</p></section>
+<section><h2>2. 或导入本地文件</h2><input id="files" type="file" accept=".json,.txt,application/json" multiple><p class="hint">支持一次选择多个文件，可与网络源混合合并。</p></section>
+<section><h2>3. 合并并导出</h2><div class="buttons"><button id="merge">开始合并</button><button id="download" disabled>下载 merged.json</button><button id="clear" class="secondary">清空</button></div><p id="status" role="status" aria-live="polite">等待导入配置</p><pre id="summary" aria-live="polite"></pre></section>
+<section><h2>自动订阅</h2><p>仓库启用 GitHub Pages 后，自动生成的订阅文件位于：</p><a id="subscription" href="merged.json">merged.json</a><p class="hint">把这个链接复制到 TVBox 订阅地址即可。首次发布前，请先编辑仓库中的 sources.txt。</p></section><footer>所有手动合并在浏览器本地进行；不会上传你的本地文件。</footer></main><script src="app.js"></script></body></html>

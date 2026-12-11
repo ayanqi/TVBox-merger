@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""TVBox JSON 配置合并工具，支持 URL、本地文件、去重和输出。"""
+import argparse
+import json
+import re
+import sys
+import urllib.request
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
+
+LIST_KEYS = ('sites', 'lives', 'parses', 'flags', 'rules', 'ads')
+
+def read_source(source, timeout=15):
+    # 修改说明：同时支持网络 URL 和本地 JSON 文件，自动处理 UTF-8 BOM。
+    if source.startswith(('http://', 'https://')):
+        req = urllib.request.Request(source, headers={'User-Agent': 'Mozilla/5.0 TVBox-Merger/1.0'})
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            data = response.read(10 * 1024 * 1024 + 1)
+            if len(data) > 10 * 1024 * 1024:
+                raise ValueError('文件超过 10MB 限制')
+    else:
+        data = Path(source).read_bytes()
+    text = data.decode('utf-8-sig').strip()
+    # 修改说明：兼容部分配置使用的 JSON 注释及尾随逗号（不会破坏字符串内的 URL）。
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        text = strip_json_comments(text)
+        text = re.sub(r',\s*([}\]])', r'\1', text)
+        return json.loads(text)
+
+def strip_json_comments(text):
+    out = []
+    i = 0
+    quoted = False
+    escaped = False
+    while i < len(text):
+        c = text[i]
+        if quoted:
+            out.append(c)
+            if escaped:
+                escaped = False
+            elif c == '\\':
+                escaped = True
+            elif c == '"':
+                quoted = False
+            i += 1
+        elif c == '"':
+            quoted = True
+            out.append(c)
+            i += 1
+        elif text.startswith('//', i):
+            i = text.find('\n', i)
+            if i < 0:
+                break
+        elif text.startswith('/*', i):
+            end = text.find('*/', i + 2)
+            if end < 0:
+                raise ValueError('未结束的块注释')
+            i = end + 2
+        else:
+            out.append(c)
+            i += 1
+    return ''.join(out)
+
+def normalized_address(value):
+    if not isinstance(value, str):
+        return ''
+    value = value.strip()
+    try:
+        parts = urlsplit(value)
+        if parts.scheme.lower() in ('http', 'https') and parts.netloc:
+            host = parts.netloc.lower()
+            if parts.scheme.lower() == 'http' and host.endswith(':80'):
+                host = host[:-3]
+            if parts.scheme.lower() == 'https' and host.endswith(':443'):
+                host = host[:-4]
+            return urlunsplit((parts.scheme.lower(), host, parts.path.rstrip('/') or '/', parts.query, ''))
+    except ValueError:
+        pass
+    return value.rstrip('/')
+
+def item_identity(item, group):
+    # 修改说明：以实际接口地址优先去重，不同名称但同一接口仅保留首次出现的记录。
+    if isinstance(item, str):
+        return ('string', normalized_address(item))
+    if not isinstance(item, dict):
+        return ('value', json.dumps(item, sort_keys=True, ensure_ascii=False))
+    candidates = {
+        'sites': ('api', 'url'),
+        'lives': ('url', 'api'),
+        'parses': ('url', 'api'),
+        'rules': ('url', 'api'),
+        'ads': ('url', 'api'),
+    }.get(group, ('url', 'api'))
+    for field in candidates:
+        val = item.get(field)
+        if isinstance(val, str) and val.strip():
+            return ('address', normalized_address(val))
+    if group == 'sites' and item.get('key'):
+        return ('key', str(item['key']))
+    return ('value', json.dumps(item, sort_keys=True, ensure_ascii=False))
+
+def merge_configs(configs):
+    result = {}
+    seen = {}
+    stats = {}
+    for config in configs:
+        if not isinstance(config, dict):
+            raise ValueError('配置根节点必须是 JSON 对象')
+        for key, value in config.items():
+            if isinstance(value, list):
+                if key not in result:
+                    result[key] = []
+                    seen[key] = set()
+                    stats[key] = 0
+                if not isinstance(result[key], list):
+                    continue
+                for item in value:
+                    identity = item_identity(item, key)
+                    if identity in seen[key]:
+                        stats[key] += 1
+                    else:
+                        seen[key].add(identity)
+                        result[key].append(item)
+            elif key not in result or result[key] in (None, '', {}, []):
+                # 修改说明：非列表设置采用第一份有效配置，避免覆盖用户首选的全局设置。
+                result[key] = value
+    return result, stats
+
+def main():
+    parser = argparse.ArgumentParser(description='合并 TVBox JSON 配置，按接口地址去重')
+    parser.add_argument('sources', nargs='*', help='网络 JSON URL 或本地文件路径')
+    parser.add_argument('-o', '--output', default='merged_tvbox.json', help='输出 JSON 路径')
+    parser.add_argument('--list', dest='list_file', help='文本文件，每行一个 URL 或文件路径')
+    parser.add_argument('--timeout', type=int, default=15, help='每个网络源超时秒数')
+    args = parser.parse_args()
+    sources = list(args.sources)
+    if args.list_file:
+        sources += [line.strip() for line in Path(args.list_file).read_text(encoding='utf-8-sig').splitlines() if line.strip() and not line.lstrip().startswith('#')]
+    if not sources:
+        # 修改说明：允许空 sources.txt 首次部署，生成空配置，后续添加源即可自动更新。
+        Path(args.output).write_text('{}\n', encoding='utf-8')
+        print(f'未配置源，已生成空配置：{args.output}')
+        return 0
+    configs = []
+    for source in sources:
+        try:
+            config = read_source(source, max(1, args.timeout))
+            if not isinstance(config, dict):
+                raise ValueError('根节点不是 JSON 对象')
+            configs.append(config)
+            print(f'[成功] {source}', file=sys.stderr)
+        except Exception as exc:
+            print(f'[跳过] {source}: {exc}', file=sys.stderr)
+    if not configs:
+        print('错误：没有可合并的有效配置', file=sys.stderr)
+        return 1
+    merged, stats = merge_configs(configs)
+    Path(args.output).write_text(json.dumps(merged, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(f'已输出 {args.output}，成功来源 {len(configs)}/{len(sources)}')
+    for key, removed in stats.items():
+        print(f'  {key}: {len(merged[key])} 条，去重 {removed} 条')
+    return 0
+
+if __name__ == '__main__':
+    sys.exit(main())
