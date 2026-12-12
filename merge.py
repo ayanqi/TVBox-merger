@@ -135,10 +135,16 @@ def main():
     parser.add_argument('-o', '--output', default='merged_tvbox.json', help='输出 JSON 路径')
     parser.add_argument('--list', dest='list_file', help='文本文件，每行一个 URL 或文件路径')
     parser.add_argument('--timeout', type=int, default=15, help='每个网络源超时秒数')
+    parser.add_argument('--upload-dir', default=None, help='手动上传 JSON 文件的目录，递归导入')
     args = parser.parse_args()
     sources = list(args.sources)
     if args.list_file:
         sources += [line.strip() for line in Path(args.list_file).read_text(encoding='utf-8-sig').splitlines() if line.strip() and not line.lstrip().startswith('#')]
+    # 修改说明：自动扫描仓库 manual_sources 中上传的 JSON 文件。
+    if args.upload_dir:
+        directory = Path(args.upload_dir)
+        if directory.exists():
+            sources += [str(f) for f in sorted(directory.rglob('*.json')) if f.is_file()]
     if not sources:
         # 修改说明：允许空 sources.txt 首次部署，生成空配置，后续添加源即可自动更新。
         Path(args.output).write_text('{}\n', encoding='utf-8')
