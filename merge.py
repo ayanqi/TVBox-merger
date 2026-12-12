@@ -5,6 +5,8 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime, timezone
+from multi_filter import filter_multi
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -135,6 +137,7 @@ def main():
     parser.add_argument('-o', '--output', default='merged_tvbox.json', help='输出 JSON 路径')
     parser.add_argument('--list', dest='list_file', help='文本文件，每行一个 URL 或文件路径')
     parser.add_argument('--timeout', type=int, default=15, help='每个网络源超时秒数')
+    parser.add_argument('--report', default='merge_report.json', help='多仓过滤及合并报告输出路径')
     parser.add_argument('--upload-dir', default=None, help='手动上传 JSON 文件的目录，递归导入')
     args = parser.parse_args()
     sources = list(args.sources)
@@ -151,19 +154,29 @@ def main():
         print(f'未配置源，已生成空配置：{args.output}')
         return 0
     configs = []
+    report = {'generated_at_utc': datetime.now(timezone.utc).isoformat(), 'sources_total': len(sources), 'successful_sources': [], 'failed_sources': [], 'skipped_documents': [], 'removed_entries': []}
     for source in sources:
         try:
             config = read_source(source, max(1, args.timeout))
             if not isinstance(config, dict):
                 raise ValueError('根节点不是 JSON 对象')
+            config = filter_multi(config, source, report)
+            if config is None:
+                print(f'[多仓整份跳过] {source}', file=sys.stderr)
+                continue
             configs.append(config)
+            report['successful_sources'].append(source)
             print(f'[成功] {source}', file=sys.stderr)
         except Exception as exc:
+            report['failed_sources'].append({'source': source, 'error': str(exc)})
             print(f'[跳过] {source}: {exc}', file=sys.stderr)
     if not configs:
         print('错误：没有可合并的有效配置', file=sys.stderr)
         return 1
     merged, stats = merge_configs(configs)
+    report['deduplicated_by_field'] = stats
+    report['retained_by_field'] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
+    Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     Path(args.output).write_text(json.dumps(merged, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'已输出 {args.output}，成功来源 {len(configs)}/{len(sources)}')
     for key, removed in stats.items():
