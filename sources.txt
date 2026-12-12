@@ -1,4 +1,4 @@
 # 每行一个真实的 TVBox JSON URL。默认留空，部署时生成空配置。
 # https://example.com/tvbox.json
-https://github.com/bizhangjie/CatVodSpider/blob/main/json/index18.json
-https://github.com/bizhangjie/CatVodSpider/blob/main/json/index.json
+https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json
+https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index.json
