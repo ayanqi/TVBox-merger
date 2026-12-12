@@ -2,4 +2,6 @@
 # https://example.com/tvbox.json
 https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json
 https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index.json
-
+https://clun.top/fun.json
+https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json
+https://raw.githubusercontent.com/pettryi/tvbox-subscribe-adult/refs/heads/main/adult.json
