@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-12-12T01:20:01.652465+00:00",
+  "sources_total": 10,
+  "successful_sources": [
+    "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
+    "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index.json",
+    "https://clun.top/fun.json",
+    "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
+    "https://raw.githubusercontent.com/pettryi/tvbox-subscribe-adult/refs/heads/main/adult.json",
+    "manual_sources/18 2610 1.json",
+    "manual_sources/18+.json",
+    "manual_sources/all260517.json",
+    "manual_sources/ziyuanzhan.json"
+  ],
+  "failed_sources": [],
+  "skipped_documents": [
+    {
+      "source": "manual_sources/18 2610 2.json",
+      "reason": "顶层 urls 包含多个仓库订阅入口，且无正常 sites"
+    }
+  ],
+  "removed_entries": [],
+  "deduplicated_by_field": {
+    "lives": 63,
+    "sites": 420,
+    "parses": 95,
+    "flags": 68,
+    "ijk": 2,
+    "ads": 119,
+    "doh": 30,
+    "proxy": 28,
+    "hosts": 15,
+    "rules": 50,
+    "headers": 0
+  },
+  "retained_by_field": {
+    "lives": 189,
+    "sites": 384,
+    "parses": 248,
+    "flags": 92,
+    "ijk": 2,
+    "ads": 77,
+    "doh": 23,
+    "proxy": 17,
+    "hosts": 17,
+    "rules": 166,
+    "headers": 1
+  }
+}
