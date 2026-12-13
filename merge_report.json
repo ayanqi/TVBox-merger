@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T15:39:40.457355+00:00",
+  "generated_at_utc": "2026-12-13T14:31:01.792755+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -22,7 +22,7 @@
   "removed_entries": [],
   "deduplicated_by_field": {
     "lives": 63,
-    "sites": 420,
+    "sites": 417,
     "parses": 95,
     "flags": 68,
     "ijk": 2,
@@ -34,16 +34,16 @@
     "headers": 0
   },
   "retained_by_field": {
-    "lives": 189,
-    "sites": 384,
-    "parses": 248,
+    "lives": 195,
+    "sites": 390,
+    "parses": 268,
     "flags": 92,
     "ijk": 2,
     "ads": 77,
     "doh": 23,
     "proxy": 17,
     "hosts": 17,
-    "rules": 166,
+    "rules": 167,
     "headers": 1
   }
 }
