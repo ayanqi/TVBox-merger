@@ -91,6 +91,8 @@ def item_identity(item, group):
     if not isinstance(item, dict):
         return ('value', json.dumps(item, sort_keys=True, ensure_ascii=False))
     # 修改：CSP 类名不是接口唯一标识，保留不同 ext、JAR 和其他功能参数。
+    if group in ('lives','parses'):
+        return ('functional',signature({k:v for k,v in item.items() if k!='name'}))
     if group == 'sites':
         return ('site', signature({k:v for k,v in item.items() if k not in ('name','key')}))
     return ('value', signature(item))
@@ -140,13 +142,9 @@ def main():
         if directory.exists():
             sources += [str(f) for f in sorted(directory.rglob('*.json')) if f.is_file()]
     if not sources:
-        # 修改说明：允许空 sources.txt 首次部署，生成空配置，后续添加源即可自动更新。
-        if Path(args.output).exists():
-            print('未配置来源，保留旧配置', file=sys.stderr)
-            return 1
-        Path(args.output).write_text('{}\n', encoding='utf-8')
-        print(f'未配置源，已生成空配置：{args.output}')
-        return 0
+        # 修改：空来源不能覆盖已有订阅。
+        print('未配置来源，停止发布', file=sys.stderr)
+        return 1
     configs = []
     report = {'generated_at_utc': datetime.now(timezone.utc).isoformat(), 'sources_total': len(sources), 'successful_sources': [], 'failed_sources': [], 'skipped_documents': [], 'removed_entries': []}
     for source in sources:
@@ -169,6 +167,12 @@ def main():
         return 1
     merged, stats = merge_configs(configs)
     merged = clean(merged, report)
+    # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
+    refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
+    if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):
+        raise ValueError('仍存在不兼容 JAR 镜像')
+    if len({x['url'] for x in merged.get('doh',[])}) != len(merged.get('doh',[])):
+        raise ValueError('DoH URL 重复')
     # 修改：不同源可能使用相同 key，保留资源并分配唯一键。
     used = set()
     for site in merged.get("sites", []):
@@ -180,7 +184,7 @@ def main():
     if not merged.get("sites") and not merged.get("lives"):
         print("错误：无有效点播或直播，保留旧配置", file=sys.stderr)
         return 1
-    if report["failed_sources"] and Path(args.output).exists():
+    if report["failed_sources"]:
         print("错误：部分来源失败，保留旧配置", file=sys.stderr)
         Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
         return 1
