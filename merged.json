@@ -594,7 +594,8 @@
       "api": "csp_Feiyang",
       "url": "https://yun.urldwz.com/f/BE9PSL/huyayqk.m3u",
       "timeout": 10,
-      "ua": "okhttp/3.15"
+      "ua": "okhttp/3.15",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     },
     {
       "name": "斗鱼一起看",
@@ -602,7 +603,8 @@
       "api": "csp_Feiyang",
       "url": "https://yun.urldwz.com/f/NR9qiA/douyuyqk.m3u",
       "timeout": 10,
-      "ua": "okhttp/3.15"
+      "ua": "okhttp/3.15",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     },
     {
       "name": "YY轮播",
@@ -610,7 +612,8 @@
       "api": "csp_Feiyang",
       "url": "https://yun.urldwz.com/f/dlkycZ/yylunbo.m3u",
       "timeout": 10,
-      "ua": "okhttp/3.15"
+      "ua": "okhttp/3.15",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     },
     {
       "name": "B站直播",
@@ -618,7 +621,8 @@
       "api": "csp_Feiyang",
       "url": "https://yun.urldwz.com/f/9XBkHK/bilibili.m3u",
       "timeout": 10,
-      "ua": "okhttp/3.15"
+      "ua": "okhttp/3.15",
+      "jar": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     },
     {
       "name": "APTV",
@@ -13151,11 +13155,7 @@
         "suonizy"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts",
-        "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts",
-        "#EXTINF.*?\\s+.*?original.*?\\.ts\\s+",
-        "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+",
-        "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*(?:p1ayer|/video/original)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
