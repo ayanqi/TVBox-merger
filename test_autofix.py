@@ -1,8 +1,19 @@
 import unittest,copy,io,zipfile,hashlib,tempfile
 from pathlib import Path
 from unittest.mock import patch
-from clean_rules import clean,prepare,canonical_jars,audit_jars,final_rules,missing_paths,validate_final
+from clean_rules import clean,prepare,canonical_jars,audit_jars,final_rules,missing_paths,validate_final, direct_url, normalize_links
 class Regression(unittest.TestCase):
+    def test_direct_urls(self):
+        raw='https://raw.githubusercontent.com/u/r/main/index.json?x=1;md5;abc'
+        for host in ('gh-proxy.com','ghproxy.net','gh.llkk.cc','ghfast.top','gh-proxy.org','ghproxy.com','mirror.ghproxy.com'):
+            self.assertEqual(direct_url('https://'+host+'/'+raw),raw)
+        for host in ('fastly.jsdelivr.net','cdn.jsdmirror.com','cdn.jsdelivr.net'):
+            self.assertEqual(direct_url('https://'+host+'/gh/u/r@main/index.json?x=1;md5;abc'),raw)
+        self.assertEqual(direct_url('https://ghproxy.net/https://github.com/u/r/blob/main/a.jar'),'https://raw.githubusercontent.com/u/r/main/a.jar')
+        self.assertEqual(direct_url('http://127.0.0.1:9978/proxy'), 'http://127.0.0.1:9978/proxy')
+        self.assertEqual(direct_url('https://ghproxy.net/https://other.example/a'), 'https://ghproxy.net/https://other.example/a')
+        x={'ext':{'url':'https://ghproxy.net/'+raw},'proxy':['raw.githubusercontent.com']}; y=normalize_links(x,{})
+        self.assertEqual(y['ext']['url'],raw); self.assertEqual(normalize_links(y,{}),y)
     def test_dns_ai(self):
         d={'doh':[{'name':'a','url':'https://a/dns-query'},{'name':'b','url':'https://a/dns-query'},{'name':'proxy','hosts':['a']}], 'rules':[{'hosts':['http'],'rules':[{'regexp':a}]} for a in ('AI','AI2')]}
         x=clean(d,{}); self.assertEqual(len(x['doh']),1); self.assertEqual(len([r for r in x['rules'] if 'rules' in r]),2); self.assertEqual(clean(x,{}),x)

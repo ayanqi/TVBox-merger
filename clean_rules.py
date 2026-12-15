@@ -3,12 +3,30 @@ import copy, json, re
 from urllib.parse import urljoin
 from pathlib import Path
 
-# 修改：仅转换已知不兼容镜像及 GitHub 文件页面，保留原 MD5。
-def raw_jar(v):
-    if not isinstance(v,str): return v
-    v=re.sub(r"^https?://mirror\.ghproxy\.com/(?=https://(?:github\.com|raw\.githubusercontent\.com)/)", "", v)
-    return re.sub(r"^https://github\.com/([^/]+/[^/]+)/(?:blob|raw)/", r"https://raw.githubusercontent.com/\1/", v)
+# V6.1：还原 GitHub 原始地址，保留分支、路径、查询参数和 MD5。
+PROXY_HOSTS = r'(?:gh-proxy\.com|gh-proxy\.org|ghproxy\.com|ghproxy\.net|gh\.llkk\.cc|ghfast\.top|mirror\.ghproxy\.com)'
+CDN_HOSTS = r'(?:(?:cdn|fastly|gcore|testingcf)\.jsdelivr\.net|cdn\.jsdmirror\.com)'
 
+def direct_url(v):
+    if not isinstance(v,str): return v
+    wrapper=r'https?://'+PROXY_HOSTS+r'/(?=https?://(?:'+PROXY_HOSTS+r'|raw\.githubusercontent\.com|github\.com|'+CDN_HOSTS+r')/)'
+    while re.search(wrapper,v,re.I): v=re.sub(wrapper,'',v,flags=re.I)
+    v=re.sub(r'https?://'+CDN_HOSTS+r'/gh/([^/\s@]+/[^/\s@]+)@([^/\s]+?)/',r'https://raw.githubusercontent.com/\1/\2/',v,flags=re.I)
+    return re.sub(r'https?://github\.com/([^/\s]+/[^/\s]+)/(?:blob|raw)/',r'https://raw.githubusercontent.com/\1/',v,flags=re.I)
+
+def raw_jar(v): return direct_url(v)
+
+def normalize_links(value, report, path=''):
+    # 递归处理配置内的 URL，包括嵌套 EXT 与直播；不改正则及脚本正文。
+    if isinstance(value,dict):
+        return {k:(v if k in ('regex','regexp','script','rule') else normalize_links(v,report,path+'/'+k)) for k,v in value.items()}
+    if isinstance(value,list): return [normalize_links(v,report,path+'/'+str(i)) for i,v in enumerate(value)]
+    if isinstance(value,str):
+        new=direct_url(value)
+        if new!=value:
+            stats=report.setdefault('direct_url_rewrites',{}); stats[path.split('/')[1] if '/' in path else path]=stats.get(path.split('/')[1] if '/' in path else path,0)+1
+        return new
+    return value
 
 def signature(x):
     return json.dumps(x, ensure_ascii=False, sort_keys=True)
@@ -23,8 +41,8 @@ def unique(items):
 def prepare(config, source, report):
     # 修改：在合并前继承各仓库的 JAR，避免全局 JAR 覆盖原依赖。
     # V3：可选来源映射，手工文件未提供真实地址时不猜测。
-    source=report.get('source_bases',{}).get(source,source)
-    c=copy.deepcopy(config)
+    source=direct_url(report.get('source_bases',{}).get(source,source))
+    c=normalize_links(copy.deepcopy(config),report)
     def resolve(v):
         if isinstance(v,str) and v.startswith(('./','../','/')) and source.startswith(('http://','https://')):
             return urljoin(source,v)

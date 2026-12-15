@@ -7,7 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
-from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune, canonical_jars, final_rules, missing_paths, validate_final, unique
+from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune, canonical_jars, final_rules, missing_paths, validate_final, unique, direct_url, normalize_links
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -156,7 +156,7 @@ def main():
         report['source_bases']=json.loads(Path(args.source_bases).read_text(encoding='utf-8'))
     for source in sources:
         try:
-            config = read_source(source, max(1, args.timeout))
+            config = read_source(direct_url(source), max(1, args.timeout))
             if not isinstance(config, dict):
                 raise ValueError('根节点不是 JSON 对象')
             config = filter_multi(config, source, report)
@@ -179,7 +179,7 @@ def main():
     if Path(args.report).is_file():
         try: previous=json.loads(Path(args.report).read_text(encoding='utf-8'))
         except (ValueError,OSError): pass
-    merged=finalize(merged,report,previous)
+    merged=normalize_links(finalize(merged,report,previous),report)
     if args.audit_jars:
         audit_jars(merged, report)
         merged=canonical_jars(merged,report)
@@ -227,7 +227,7 @@ def main():
     # V5：统一输出，报告绑定正式 JSON 的 SHA256。
     import hashlib
     payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
-    report['version']='6.0-final'
+    report['version']='6.1-direct'
     report['output_sha256']=hashlib.sha256(payload.encode('utf-8')).hexdigest()
     outputs=[(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
     staged=[]
