@@ -8,6 +8,7 @@ on:
       - 'multi_filter.py'
       - 'sources.txt'
       - 'source_bases.json'
+      - 'policy.json'
       - 'manual_sources/**'
       - '.github/workflows/publish.yml'
   schedule:
@@ -39,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add merged.json merge_report.json
+          git add merged.json merge_report.json quarantine.json
           if git diff --cached --quiet; then
             echo "No changes in merged.json"
           else
