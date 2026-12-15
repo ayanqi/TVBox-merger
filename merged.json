@@ -7262,116 +7262,6 @@
       "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
     },
     {
-      "key": "py_Phub",
-      "name": "Pronhub(T3)",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "./js/py/aowuplugin/xhamster.py",
-      "order_num": 5,
-      "ext": ""
-    },
-    {
-      "key": "py_数逼毛",
-      "name": "py_4K数逼毛(T3)",
-      "type": 3,
-      "api": "./js/py/aowuplugin/py_4K数逼毛.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
-      "key": "py_51吸瓜",
-      "name": "51吸瓜(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/51吸瓜.py"
-    },
-    {
-      "key": "py_DSYS",
-      "name": "DSYS(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/DSYS.py"
-    },
-    {
-      "key": "py_Miss_2",
-      "name": "Miss(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Miss.py"
-    },
-    {
-      "key": "py_Phb",
-      "name": "Phb(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Phb.py"
-    },
-    {
-      "key": "py_Xhm",
-      "name": "Xhm(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Xhm.py"
-    },
-    {
-      "key": "py_Xvd",
-      "name": "Xvd(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Xvd.py"
-    },
-    {
-      "key": "py_lav",
-      "name": "lav(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/lavAPP.py"
-    },
-    {
-      "key": "py_推特",
-      "name": "推特(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/推特APP.py"
-    },
-    {
-      "key": "py_小红薯",
-      "name": "小红薯(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/小红薯APP.py"
-    },
-    {
-      "key": "py_浴火社",
-      "name": "浴火社(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/小浴火社APP.py"
-    },
-    {
-      "key": "py_吃瓜",
-      "name": "吃瓜(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/吃瓜.py"
-    },
-    {
-      "key": "py_花都_2",
-      "name": "花都(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/花都.py"
-    },
-    {
-      "key": "py_香蕉",
-      "name": "香蕉(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/香蕉.py"
-    },
-    {
-      "key": "py_色播聚合",
-      "name": "py_色播聚合(T3)",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "./aowuplugin/py_色播聚合.py",
-      "order_num": 5,
-      "ext": ""
-    },
-    {
       "key": "Aivin1",
       "name": "Aivin1",
       "type": 1,
@@ -12673,7 +12563,7 @@
         "yeslivetv.com"
       ],
       "script": [
-        "document.getElementsByClassName('vjs-big-play-button')[0].click()"
+        "try{document.getElementsByClassName('vjs-big-play-button')[0].click()}catch(e){}"
       ]
     },
     {
@@ -12682,7 +12572,7 @@
         "www.maolvys.com"
       ],
       "script": [
-        "document.getElementsByClassName('swal-button--confirm')[0].click()"
+        "try{document.getElementsByClassName('swal-button--confirm')[0].click()}catch(e){}"
       ]
     },
     {
@@ -12714,7 +12604,7 @@
         "lyhuicheng"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?hrz8QcR9.*?\\.ts\\s+"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*hrz8QcR9[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -12738,7 +12628,7 @@
         "freeok"
       ],
       "script": [
-        "document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();"
+        "try{document.querySelector(\"#playleft iframe\").contentWindow.document.querySelector(\"#start\").click();}catch(e){}"
       ]
     },
     {
@@ -12852,8 +12742,8 @@
         ".cdnlz"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?08646.*?\\.ts",
-        "#EXTINF.*?\\s+.*?48234.*?\\.ts"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*08646[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*48234[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -12865,9 +12755,9 @@
         "cachem3u8.2s0"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?1171(057).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6d7b(077).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6718a(403).*?\\.ts"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*1171(057)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*6d7b(077)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*6718a(403)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -12885,8 +12775,8 @@
         "bfikuncdn"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?XR8pDxQk.*?\\.ts",
-        "#EXTINF.*?\\s+.*?p5XQill8.*?\\.ts"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*XR8pDxQk[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*p5XQill8[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -12942,6 +12832,5 @@
       }
     }
   ],
-  "warningText": "jar 与 ext 配套资源均由本仓库托管（同一 host）；若上游站点本身失效仍会打不开",
-  "name": "成人专区"
+  "name": "TVBox AutoMerge"
 }

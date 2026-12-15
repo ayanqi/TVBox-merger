@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T01:56:52.348707+00:00",
+  "generated_at_utc": "2026-12-15T02:02:53.932155+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -1465,232 +1465,6 @@
       "removed_risky_ads": "api.htpan.net"
     }
   ],
-  "resource_cleanup": [
-    {
-      "field": "sites",
-      "removed_duplicate": "*美少女资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞博天堂💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞美少女资源💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "bttcj.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞乐播资源💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "apittzy.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "lbapi9.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "kkzy.me"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "api.apilyzy.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "kxgav.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞淫水机资源💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞色猫资源💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "wmcj8"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "gdlsp.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*天堂福利"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*JAV名优"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "(18+)S猫资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*乐播"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*白嫖"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*狼少年"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*环亚资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*色色资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*狼少年"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*CK资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "caiji25.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "💞99资源💞"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "sdszyapi.com"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*色屌丝资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*咪咪资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "咪咪资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*番号"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*99"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*饮水机"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*黄AV"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*香奶儿"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "*KK写真资源"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "美少女"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "鲨鱼"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "性爱"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "JAV名优"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "src_lbapi9"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "src_fhapi92"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "乐播1"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "森林1"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_31"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_32"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_34"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_35"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_38"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_39"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_40"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_41"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_x_3"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_48"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_50"
-    },
-    {
-      "field": "sites",
-      "removed_duplicate": "cms_51"
-    }
-  ],
   "final_cleanup": [
     {
       "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
@@ -1969,7 +1743,256 @@
     }
   ],
   "jar_download_urls": 26,
-  "quarantined_count": 22,
+  "jar_equivalents": [
+    {
+      "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
+      "primary": "https://clun.top/jar/gm.jar",
+      "alternatives": [
+        "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar;md5;a36831ed798998bbf38bb5862c32f96d"
+      ]
+    },
+    {
+      "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
+      "primary": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
+      "alternatives": [
+        "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
+      ]
+    },
+    {
+      "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
+      "primary": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "alternatives": [
+        "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar;md5;fd3cefc7302f3a39a442682f802b11e5"
+      ]
+    }
+  ],
+  "resource_cleanup": [
+    {
+      "field": "sites",
+      "removed_duplicate": "*美少女资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞博天堂💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞美少女资源💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "bttcj.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞乐播资源💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "apittzy.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "lbapi9.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "kkzy.me"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "api.apilyzy.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "kxgav.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞淫水机资源💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞色猫资源💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "wmcj8"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "gdlsp.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*天堂福利"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*JAV名优"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "(18+)S猫资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*乐播"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*白嫖"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*狼少年"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*环亚资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*色色资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*狼少年"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*CK资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "caiji25.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "💞99资源💞"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "sdszyapi.com"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*色屌丝资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*咪咪资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "咪咪资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*番号"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*99"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*饮水机"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*黄AV"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*香奶儿"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "*KK写真资源"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "美少女"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "鲨鱼"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "性爱"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "JAV名优"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "src_lbapi9"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "src_fhapi92"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "乐播1"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "森林1"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_31"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_32"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_34"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_35"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_38"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_39"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_40"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_41"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_x_3"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_48"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_50"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "cms_51"
+    }
+  ],
+  "quarantined_count": 38,
   "deduplicated_by_field": {
     "lives": 62,
     "sites": 91,
@@ -1985,7 +2008,7 @@
   },
   "retained_by_field": {
     "lives": 193,
-    "sites": 636,
+    "sites": 620,
     "parses": 271,
     "flags": 92,
     "ijk": 2,
@@ -1996,6 +2019,6 @@
     "rules": 42,
     "headers": 1
   },
-  "version": "5.0",
-  "output_sha256": "e864bb7185a285eda3f3cacdd99b369f03adba5e9dc400bc136c692d587fbc05"
+  "version": "6.0-final",
+  "output_sha256": "098795272a04c8c45f980c24ae2c5ad9fbe124ae4b91416a42184a0f8235ef39"
 }

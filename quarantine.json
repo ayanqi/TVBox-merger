@@ -365,5 +365,227 @@
       "type": 1,
       "url": "自定义解析链接"
     }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/aowuplugin/xhamster.py"
+    ],
+    "entry": {
+      "key": "py_Phub",
+      "name": "Pronhub(T3)",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "api": "./js/py/aowuplugin/xhamster.py",
+      "order_num": 5,
+      "ext": ""
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/aowuplugin/py_4K数逼毛.py"
+    ],
+    "entry": {
+      "key": "py_数逼毛",
+      "name": "py_4K数逼毛(T3)",
+      "type": 3,
+      "api": "./js/py/aowuplugin/py_4K数逼毛.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/51吸瓜.py"
+    ],
+    "entry": {
+      "key": "py_51吸瓜",
+      "name": "51吸瓜(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/51吸瓜.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/DSYS.py"
+    ],
+    "entry": {
+      "key": "py_DSYS",
+      "name": "DSYS(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/DSYS.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/Miss.py"
+    ],
+    "entry": {
+      "key": "py_Miss",
+      "name": "Miss(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Miss.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/Phb.py"
+    ],
+    "entry": {
+      "key": "py_Phb",
+      "name": "Phb(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Phb.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/Xhm.py"
+    ],
+    "entry": {
+      "key": "py_Xhm",
+      "name": "Xhm(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Xhm.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/Xvd.py"
+    ],
+    "entry": {
+      "key": "py_Xvd",
+      "name": "Xvd(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Xvd.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/lavAPP.py"
+    ],
+    "entry": {
+      "key": "py_lav",
+      "name": "lav(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/lavAPP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/推特APP.py"
+    ],
+    "entry": {
+      "key": "py_推特",
+      "name": "推特(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/推特APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/小红薯APP.py"
+    ],
+    "entry": {
+      "key": "py_小红薯",
+      "name": "小红薯(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/小红薯APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/小浴火社APP.py"
+    ],
+    "entry": {
+      "key": "py_浴火社",
+      "name": "浴火社(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/小浴火社APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/吃瓜.py"
+    ],
+    "entry": {
+      "key": "py_吃瓜",
+      "name": "吃瓜(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/吃瓜.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/花都.py"
+    ],
+    "entry": {
+      "key": "py_花都",
+      "name": "花都(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/花都.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./js/py/plugin/adult/香蕉.py"
+    ],
+    "entry": {
+      "key": "py_香蕉",
+      "name": "香蕉(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/香蕉.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing relative dependency",
+    "paths": [
+      "./aowuplugin/py_色播聚合.py"
+    ],
+    "entry": {
+      "key": "py_色播聚合",
+      "name": "py_色播聚合(T3)",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "api": "./aowuplugin/py_色播聚合.py",
+      "order_num": 5,
+      "ext": ""
+    }
   }
 ]
