@@ -1962,15 +1962,6 @@
       "ext": "{\"box\": \"TVBox\", \"danmu\": false}"
     },
     {
-      "key": "yizhi",
-      "name": "18请换乘（index.json换成index18.json即可）",
-      "playerType": 0,
-      "type": 3,
-      "api": "",
-      "timeout": 30,
-      "ext": "{\"box\": \"TVBox\", \"danmu\": false}"
-    },
-    {
       "key": "精品资源站",
       "name": "精品 | 采集",
       "type": 1,
@@ -2634,28 +2625,6 @@
       "jar": "https://clun.top/pg.jar"
     },
     {
-      "key": "csp_xBPQ_超清",
-      "name": "香蕉超清",
-      "type": 3,
-      "api": "csp_xBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "{\"分类url\":\"https://avhh.vip/cq/{cateId}-{catePg}.html\", \"分类\":\"请勿外传$2k-yazhou#按主页切换源$2k-zipaitoupai#无分类切换VPN$2k-chaoqingchuanmei#或者其他网络$2k-3Ddongman#资源网络共享$2k-oumei#有倒卖贩卖纯属欺诈$2k-luanlunrenqi#请勿相信！$2k-siwazhifu#绝对禁止未成年人观看$2k-zhibolubo#SM另类$2k-SMlinglei#超清三级$2k-chaoqingsanji\",\"副标题\":\"duration\\\">&&</div\",\"链接\": \"href=\\\"/cq/Kplay&&.html\\\"\", \"链接前缀\": \"https://avhh.vip/cq/Kplay\", \"链接后缀\": \".html\", \"直接播放\": \"1\" }",
-      "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
-    },
-    {
-      "key": "csp_xBPQ_聚优AV解说",
-      "name": "聚优AV解说",
-      "type": 3,
-      "api": "csp_xBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
-      "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
-    },
-    {
       "key": "lav",
       "name": "lav",
       "type": 3,
@@ -2676,22 +2645,6 @@
       "filterable": 0,
       "changeable": 0,
       "ext": "proxy"
-    },
-    {
-      "key": "csp_pornhub",
-      "name": "Pornhub",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "jar": "https://clun.top/jar/XYQ.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://clun.top/json/pornhub.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6,
-        "proxy": "proxy"
-      }
     },
     {
       "key": "pornhub",
@@ -2813,19 +2766,6 @@
       "changeable": 0,
       "ext": "null$$$https://www.javdb.com$$$proxy",
       "jar": "https://clun.top/pg.jar"
-    },
-    {
-      "key": "csp_Netflav",
-      "name": "Netflav",
-      "type": 3,
-      "api": "csp_Netflav",
-      "jar": "https://clun.top/jar/netflav.jar",
-      "ext": "proxy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 0,
-      "timeout": 60
     },
     {
       "key": "奥斯卡",
@@ -4600,7 +4540,7 @@
       "jar": "https://pettryi.github.io/yingshicang/jar/pg-6521c398.jar;md5;6521c39896e592d7c96c65b620e6cf1f"
     },
     {
-      "key": "csp_pornhub_2",
+      "key": "csp_pornhub",
       "name": "Pornhub",
       "type": 3,
       "api": "csp_XYQHiker",
@@ -6265,17 +6205,6 @@
       "jar": "https://pettryi.github.io/yingshicang/jar/xyq-27b0e698.jar;md5;27b0e69886f0026e75b692798d467b96"
     },
     {
-      "key": "drpy_js_18av",
-      "name": "18av[DRPY18]",
-      "type": 3,
-      "api": "https://pettryi.github.io/yingshicang/adult-assets/8c030f6aa4e0.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://pettryi.github.io/yingshicang/adult-assets/55e3c4cae193.js",
-      "jar": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar"
-    },
-    {
       "key": "csp_XYQHiker_18AV",
       "name": "18AV(XYQH)",
       "type": 3,
@@ -7333,18 +7262,6 @@
       "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
     },
     {
-      "key": "花都",
-      "name": "花都影视",
-      "type": 3,
-      "changeable": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "csp_XBPQ",
-      "jar": "./lib/XBPQ.jar",
-      "ext": "./js/py/花都.json"
-    },
-    {
       "key": "py_Phub",
       "name": "Pronhub(T3)",
       "type": 3,
@@ -7444,24 +7361,6 @@
       "api": "./js/py/plugin/adult/香蕉.py"
     },
     {
-      "key": "TGYunPan18pan_2",
-      "name": "TG|涩涩",
-      "searchable": 1,
-      "changeable": 1,
-      "type": 3,
-      "api": "csp_TGYunPan",
-      "timeout": 60,
-      "ext": {
-        "token": "./lib/tokenm.json",
-        "json": "https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json",
-        "keywords": "名称,片名,推荐",
-        "channellist": "CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV",
-        "proxy": "noproxy",
-        "danmu": true
-      },
-      "jar": "./pg.jar"
-    },
-    {
       "key": "py_色播聚合",
       "name": "py_色播聚合(T3)",
       "type": 3,
@@ -7471,179 +7370,6 @@
       "api": "./aowuplugin/py_色播聚合.py",
       "order_num": 5,
       "ext": ""
-    },
-    {
-      "key": "百万破解AV",
-      "name": "百万破解",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "./jar/XBPQ.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "timeout": 120,
-      "ext": "./js/py/百万.json"
-    },
-    {
-      "key": "pronlulu_2",
-      "name": "pronlulu",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "timeout": 120,
-      "jar": "./lib/XBPQ.jar",
-      "ext": "./js/py/pronlulu.json"
-    },
-    {
-      "key": "玩偶_2",
-      "name": "玩偶姐姐",
-      "type": 3,
-      "api": "csp_Doll",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.309
-      },
-      "ext": "proxy",
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "Zuise_2",
-      "name": "最色",
-      "type": 3,
-      "api": "csp_Zuise",
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1,
-      "timeout": 60,
-      "ext": "proxy",
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "csp_pornhub_3",
-      "name": "Pornhub",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "jar": "./jar/XYQ.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "./json/pornhub.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6,
-        "proxy": "proxy"
-      }
-    },
-    {
-      "key": "MissAV_3",
-      "name": "MissAV",
-      "type": 3,
-      "api": "csp_Miss",
-      "ext": "noproxy",
-      "searchable": 1,
-      "recordable": 0,
-      "timeout": 60,
-      "style": {
-        "type": "rect",
-        "ratio": 1.78
-      },
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "Hanime_3",
-      "name": "Hanime",
-      "type": 3,
-      "api": "csp_Hanime",
-      "searchable": 1,
-      "recordable": 0,
-      "timeout": 60,
-      "ext": "proxy",
-      "style": {
-        "type": "rect",
-        "ratio": 0.68
-      },
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "18AV_3",
-      "name": "18AV",
-      "type": 3,
-      "api": "csp_Eighteen",
-      "searchable": 1,
-      "recordable": 0,
-      "timeout": 60,
-      "ext": "proxy",
-      "style": {
-        "type": "rect",
-        "ratio": 1.485
-      },
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "Jable_3",
-      "name": "Jable",
-      "type": 3,
-      "api": "csp_Jable",
-      "searchable": 1,
-      "recordable": 0,
-      "timeout": 60,
-      "ext": "proxy",
-      "style": {
-        "type": "rect",
-        "ratio": 1.77
-      },
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "csp_JavBus_3",
-      "name": "JavBus",
-      "type": 3,
-      "api": "csp_JavBus",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "null$$$https://www.javbus.com$$$proxy",
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "csp_JavDb_3",
-      "name": "JavDb",
-      "type": 3,
-      "api": "csp_JavDb",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "ext": "null$$$https://www.javdb.com$$$proxy",
-      "jar": "./pg.jar"
-    },
-    {
-      "key": "csp_Netflav_2",
-      "name": "Netflav",
-      "type": 3,
-      "api": "csp_Netflav",
-      "jar": "./jar/netflav.jar",
-      "ext": "proxy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 0,
-      "timeout": 60
-    },
-    {
-      "key": "kissavtv.com",
-      "name": "kissav",
-      "type": 3,
-      "changeable": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "csp_XBPQ",
-      "jar": "./lib/XBPQ.jar",
-      "ext": "./js/py/kisd.json"
     },
     {
       "key": "Aivin1",
@@ -10888,11 +10614,6 @@
       "name": "MW0",
       "type": 0,
       "url": "https://parse.mw0.cc/?url="
-    },
-    {
-      "name": "自定义解析名称",
-      "type": 1,
-      "url": "自定义解析链接"
     },
     {
       "name": "6号解析",
