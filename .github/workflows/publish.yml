@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'merge.py'
+      - 'test_autofix.py'
       - 'clean_rules.py'
       - 'multi_filter.py'
       - 'sources.txt'
@@ -32,10 +33,14 @@ jobs:
           python-version: '3.12'
       - name: Check Python syntax
         run: python -m py_compile merge.py clean_rules.py multi_filter.py
+      - name: Regression tests
+        run: python -m unittest -v test_autofix
       - name: Merge URLs and manually uploaded JSON
         run: python merge.py --list sources.txt --upload-dir manual_sources -o merged.json --audit-jars
       - name: Validate generated JSON
-        run: python -m json.tool merged.json > /dev/null
+        run: |
+          python -m json.tool merged.json > /dev/null
+          python -c "import hashlib,json; assert json.load(open('merge_report.json'))['output_sha256']==hashlib.sha256(open('merged.json','rb').read()).hexdigest()"
       - name: Commit merged.json to repository
         run: |
           git config user.name "github-actions[bot]"
