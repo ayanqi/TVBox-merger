@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T15:46:42.771924+00:00",
+  "generated_at_utc": "2026-12-15T01:12:21.017151+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -20,30 +20,345 @@
     }
   ],
   "removed_entries": [],
+  "warnings": [
+    {
+      "source": "manual_sources/18+.json",
+      "site": "花都",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "TGYunPan18pan",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "百万破解AV",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "pronlulu",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "玩偶",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "Zuise",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "csp_pornhub",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "MissAV",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "Hanime",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "18AV",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "Jable",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "csp_JavBus",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "csp_JavDb",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "csp_Netflav",
+      "reason": "本地 JAR 相对路径需人工确认"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "site": "kissavtv.com",
+      "reason": "本地 JAR 相对路径需人工确认"
+    }
+  ],
+  "rule_cleanup": [
+    {
+      "moved_from_doh": "proxy"
+    },
+    {
+      "moved_from_doh": "暴风廣告"
+    },
+    {
+      "moved_from_doh": "量子廣告"
+    },
+    {
+      "moved_from_doh": "非凡廣告"
+    },
+    {
+      "moved_from_doh": "火山嗅探"
+    },
+    {
+      "moved_from_doh": "抖音嗅探"
+    },
+    {
+      "moved_from_doh": "農民嗅探"
+    },
+    {
+      "moved_from_doh": "磁力廣告"
+    },
+    {
+      "moved_from_doh": "海外看"
+    },
+    {
+      "moved_from_doh": "星星"
+    },
+    {
+      "moved_from_doh": "索尼"
+    },
+    {
+      "doh_conflict": {
+        "name": "DNSWatch",
+        "url": "https://dns.watch/dns-query",
+        "ips": [
+          "84.200.69.80",
+          "84.200.70.40",
+          "2001:67c:2354:2::64",
+          "2001:67c:2354:3::64"
+        ]
+      },
+      "kept": {
+        "name": "DNSWatch",
+        "url": "https://resolver2.dns.watch/dns-query",
+        "ips": [
+          "84.200.69.80",
+          "84.200.70.40"
+        ]
+      }
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "最新",
+      "name": "cl"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "cl"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "cl"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "社區",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "最新",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "社区",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "[a-z0-9]{18,}\\.ts\\s+",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "卧龙影视资源"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "com",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "cn",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "top",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "最新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更多",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "社區",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "最新",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "社区",
+      "name": "磁力廣告"
+    },
+    {
+      "hosts_conflict": "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
+      "kept": "cache.ott.fifalive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com"
+    },
+    {
+      "hosts_conflict": "hlsztemgsplive.miguvideo.com=hlsztemgsplive.188766.xyz",
+      "kept": "hlsztemgsplive.miguvideo.com=hlsztemgsplive.miguvideo.com.b.cdn.chinamobile.com"
+    },
+    {
+      "hosts_conflict": "cache.ott.fifalive.itv.cmvideo.cn=fifalive.188766.xyz",
+      "kept": "cache.ott.fifalive.itv.cmvideo.cn=base-v4-free-mghy.e.cdn.chinamobile.com"
+    },
+    {
+      "removed_risky_ads": "cdn.bootcss.com"
+    },
+    {
+      "removed_risky_ads": "ae01.alicdn.com"
+    },
+    {
+      "removed_risky_ads": "http://itvba.xyz/tv/jar/fty1020.jar"
+    },
+    {
+      "removed_risky_ads": "https://lf1-cdn-tos.bytegoofy.com/obj/tos-cn-i-dy/455ccf9e8ae744378118e4bd289288dd"
+    },
+    {
+      "removed_risky_ads": "api.htpan.net"
+    }
+  ],
   "deduplicated_by_field": {
-    "lives": 63,
-    "sites": 417,
-    "parses": 95,
+    "lives": 62,
+    "sites": 91,
+    "parses": 63,
     "flags": 68,
     "ijk": 2,
     "ads": 119,
-    "doh": 30,
+    "doh": 15,
     "proxy": 28,
     "hosts": 15,
     "rules": 50,
     "headers": 0
   },
   "retained_by_field": {
-    "lives": 189,
-    "sites": 390,
-    "parses": 267,
+    "lives": 193,
+    "sites": 713,
+    "parses": 280,
     "flags": 92,
     "ijk": 2,
-    "ads": 77,
-    "doh": 23,
-    "proxy": 17,
-    "hosts": 17,
-    "rules": 166,
+    "ads": 72,
+    "doh": 19,
+    "proxy": 44,
+    "hosts": 14,
+    "rules": 107,
     "headers": 1
   }
 }
