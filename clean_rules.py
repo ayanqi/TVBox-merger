@@ -193,8 +193,11 @@ def audit_jars(d, report, timeout=8):
         url,sep,md5=ref.partition(';md5;')
         if url not in cache:
             try:
-                if not url.startswith(('http://','https://')): raise ValueError('unresolved local path')
-                with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/5.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
+                if url.startswith(('http://','https://')):
+                    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/6.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
+                elif url.startswith(('./','../')) and Path(url).is_file():
+                    with Path(url).open('rb') as f: data=f.read(32*1024*1024+1)
+                else: raise ValueError('unresolved local path')
                 if len(data)>32*1024*1024: raise ValueError('size limit')
                 if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
                 cache[url]={'status':'ok','md5':hashlib.md5(data).hexdigest(),'sha256':hashlib.sha256(data).hexdigest()}
@@ -250,7 +253,7 @@ def prune(d, report, policy=None):
                 elif field=='parses' and r.get('url') in ('','自定义解析链接'): reason='placeholder parser'
                 ref=r.get('jar'); audit=audits.get(ref,{})
                 if ref and audit.get('status')=='warning' and audit.get('error') in ('not ZIP/JAR','HTTP Error 404: Not Found','MD5 mismatch','unresolved local path'): reason=audit['error']
-                if isinstance(ref,str) and ref.startswith(('./','../')): reason='unresolved local JAR'
+                if isinstance(ref,str) and ref.startswith(('./','../')) and not (Path.cwd()/ref.partition(';md5;')[0]).is_file(): reason='unresolved local JAR'
             if reason: quarantine.append({'field':field,'reason':reason,'entry':r})
             else: kept.append(r)
         if field in d: d[field]=kept
@@ -262,3 +265,60 @@ def prune(d, report, policy=None):
     if policy.get('disable_hosts'): d['hosts']=[]
     report['quarantined_count']=len(quarantine)
     return quarantine
+
+# V6：只使用本轮实际验证的相同 SHA256 插件，保留备用地址记录。
+def canonical_jars(d, report):
+    groups={}; mapping={}; backups=[]
+    for a in report.get('jar_audit',[]):
+        if a.get('status')=='ok' and a.get('sha256') and a.get('ref'):
+            groups.setdefault(a['sha256'],[]).append(a['ref'])
+    for digest,refs in groups.items():
+        refs=unique(refs)
+        if len(refs)<2: continue
+        primary=min(refs,key=lambda x:(x!=d.get('spider'),not x.startswith('https://raw.githubusercontent.com/'),not x.startswith('https://'),len(x),x))
+        # 保留每个引用原有的校验约束，避免去重时丢失 MD5。
+        for r in refs:
+            if ';md5;' not in r or ';md5;' in primary:
+                mapping[r]=primary
+        backups.append({'sha256':digest,'primary':primary,'alternatives':[r for r in refs if r!=primary]})
+    for field in ('sites','lives'):
+        for r in d.get(field,[]):
+            if isinstance(r,dict) and r.get('jar') in mapping: r['jar']=mapping[r['jar']]
+    report['jar_equivalents']=backups
+    return d
+
+# V6：只识别明确资源字段的相对路径，不将分类值、正则当作文件。
+def missing_paths(value, root, key=''):
+    if isinstance(value,dict):
+        return [p for k,v in value.items() for p in missing_paths(v,root,k)]
+    if isinstance(value,list): return [p for v in value for p in missing_paths(v,root,key)]
+    if key in ('api','ext','jar','json','url','userScript','token') and isinstance(value,str) and value.startswith(('./','../')):
+        path=value.partition(';md5;')[0]
+        if not (root/path).is_file(): return [path]
+    return []
+
+def final_rules(d, report):
+    # V6：仅转换已知的广告文件名表达式，保持大小写及捕获语义。
+    for r in d.get('rules',[]):
+        if not isinstance(r,dict): continue
+        if isinstance(r.get('regex'),list):
+            patterns=[]
+            for p in r['regex']:
+                m=re.fullmatch(r'#EXTINF\.\*\?\\s\+\.\*\?([A-Za-z0-9()]+)\.\*\?\\\.ts(?:\\s\+)?',p) if isinstance(p,str) else None
+                if m: p=r'#EXTINF[^\r\n]*\r?\n[^\r\n]*'+m.group(1)+r'[^\r\n]*?\.ts[^\r\n]*(?:\r?\n|$)'
+                patterns.append(p)
+            r['regex']=unique(patterns)
+        if isinstance(r.get('script'),list):
+            r['script']=unique([('try{'+p+'}catch(e){}') if isinstance(p,str) and '.click()' in p and not p.startswith('try{') else p for p in r['script']])
+    return d
+
+def validate_final(d):
+    # V6：发布前强制验收，网络规则保持原有兼容格式。
+    urls=[x['url'] for x in d.get('doh',[])]
+    assert len(urls)==len(set(urls)) and all(u.startswith('https://') for u in urls)
+    assert all('hosts' not in x and 'host' not in x for x in d.get('doh',[]))
+    keys=[s['key'] for s in d.get('sites',[]) if s.get('key')]
+    assert len(keys)==len(set(keys))
+    refs=[d.get('spider','')]+[s.get('jar','') for f in ('sites','lives') for s in d.get(f,[])]
+    assert not any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str))
+    assert len(d.get('rules',[]))==len(unique(d.get('rules',[])))

@@ -7,7 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
-from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune
+from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune, canonical_jars, final_rules, missing_paths, validate_final, unique
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -173,7 +173,7 @@ def main():
         print('错误：没有可合并的有效配置', file=sys.stderr)
         return 1
     merged, stats = merge_configs(configs)
-    merged = dedup_resources(clean(merged, report), report)
+    merged = clean(merged, report)
     # V4：利用上一轮报告修复同哈希依赖，再重新校验。
     previous={}
     if Path(args.report).is_file():
@@ -182,13 +182,28 @@ def main():
     merged=finalize(merged,report,previous)
     if args.audit_jars:
         audit_jars(merged, report)
+        merged=canonical_jars(merged,report)
         global_url=str(merged.get('spider','')).partition(';md5;')[0]
         if global_url and not any(a.get('ref')==merged.get('spider') and a.get('status')=='ok' for a in report['jar_audit']):
             print('全局 JAR 校验失败，停止发布',file=sys.stderr)
-            Path(args.report).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+            Path(args.report+'.failed').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
             return 1
     policy=json.loads(Path(args.policy).read_text(encoding="utf-8")) if Path(args.policy).is_file() else {}
+    merged=final_rules(merged,report)
+    merged=dedup_resources(merged,report)
     quarantine=prune(merged,report,policy)
+    # V6：根据仓库实际文件判断相对依赖；隔离后下轮可恢复。
+    for field in ('sites','lives','parses'):
+        kept=[]
+        for entry in merged.get(field,[]):
+            missing=missing_paths(entry,Path(args.output).resolve().parent)
+            if missing: quarantine.append({'field':field,'reason':'missing relative dependency','paths':missing,'entry':entry})
+            else: kept.append(entry)
+        if field in merged: merged[field]=kept
+    report['quarantined_count']=len(quarantine)
+    merged.pop('warningText',None)
+    merged['name']=policy.get('name','TVBox AutoMerge')
+    merged['rules']=unique(merged.get('rules',[]))
     # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
     refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
     if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):
@@ -206,12 +221,13 @@ def main():
     if not merged.get("sites") and not merged.get("lives"):
         print("错误：无有效点播或直播，保留旧配置", file=sys.stderr)
         return 1
+    validate_final(merged)
     report['deduplicated_by_field'] = stats
     report['retained_by_field'] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
     # V5：统一输出，报告绑定正式 JSON 的 SHA256。
     import hashlib
     payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
-    report['version']='5.0'
+    report['version']='6.0-final'
     report['output_sha256']=hashlib.sha256(payload.encode('utf-8')).hexdigest()
     outputs=[(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
     staged=[]
