@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T01:33:17.776556+00:00",
+  "generated_at_utc": "2026-12-15T01:33:56.581163+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -1689,6 +1689,133 @@
     {
       "field": "sites",
       "removed_duplicate": "cms_51"
+    }
+  ],
+  "jar_audit": [
+    {
+      "url": "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/jar/custom_spider.jar",
+      "status": "ok",
+      "md5": "5bfb9c86dc5ebd60fa91c2751f1cfa33"
+    },
+    {
+      "url": "https://clun.top/jar/gm.jar",
+      "status": "ok",
+      "md5": "a36831ed798998bbf38bb5862c32f96d"
+    },
+    {
+      "url": "https://clun.top/pg.jar",
+      "status": "ok",
+      "md5": "efde3f95f179a8716879549f94ff4bc5"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
+      "status": "ok",
+      "md5": "4b13c299ed9dfca65bc775507a7d0118"
+    },
+    {
+      "url": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
+    },
+    {
+      "url": "https://clun.top/jar/XYQ.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
+    },
+    {
+      "url": "https://clun.top/jar/netflav.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png",
+      "status": "ok",
+      "md5": "9c8e45f60d3d413d8b140ec21811deb0"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/pg-6521c398.jar",
+      "status": "ok",
+      "md5": "6521c39896e592d7c96c65b620e6cf1f"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar",
+      "status": "ok",
+      "md5": "a36831ed798998bbf38bb5862c32f96d"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e.jar",
+      "status": "ok",
+      "md5": "91eb942e44d1154447df4f91ed714488"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f.jar",
+      "status": "ok",
+      "md5": "dffec63fb83a2b31b8606bd4bf6bead9"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar",
+      "status": "ok",
+      "md5": "fd3cefc7302f3a39a442682f802b11e5"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/xyq-27b0e698.jar",
+      "status": "ok",
+      "md5": "27b0e69886f0026e75b692798d467b96"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/XBPQ-4d860d06.jar",
+      "status": "ok",
+      "md5": "4d860d06ec233dbcb891b76055f099d5"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/moyu-7220fdfd.jar",
+      "status": "ok",
+      "md5": "7220fdfda5e9dbc5521baf2b25d8706c"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299.jar",
+      "status": "ok",
+      "md5": "4b13c299ed9dfca65bc775507a7d0118"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar",
+      "status": "warning",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar",
+      "status": "ok",
+      "md5": "6fb0aaec35994b1978b5f33646b344dd"
+    },
+    {
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "status": "ok",
+      "md5": "fd3cefc7302f3a39a442682f802b11e5"
+    },
+    {
+      "url": "./lib/XBPQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./pg.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/XBPQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/XYQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/netflav.jar",
+      "status": "warning",
+      "error": "unresolved local path"
     }
   ],
   "deduplicated_by_field": {
