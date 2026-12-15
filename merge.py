@@ -7,7 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
-from clean_rules import prepare, clean, signature
+from clean_rules import prepare, clean, signature, dedup_resources, audit_jars
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -132,6 +132,8 @@ def main():
     parser.add_argument('--timeout', type=int, default=15, help='每个网络源超时秒数')
     parser.add_argument('--report', default='merge_report.json', help='多仓过滤及合并报告输出路径')
     parser.add_argument('--upload-dir', default=None, help='手动上传 JSON 文件的目录，递归导入')
+    parser.add_argument('--source-bases', default='source_bases.json')
+    parser.add_argument('--audit-jars', action='store_true')
     args = parser.parse_args()
     sources = list(args.sources)
     if args.list_file:
@@ -147,6 +149,8 @@ def main():
         return 1
     configs = []
     report = {'generated_at_utc': datetime.now(timezone.utc).isoformat(), 'sources_total': len(sources), 'successful_sources': [], 'failed_sources': [], 'skipped_documents': [], 'removed_entries': []}
+    if Path(args.source_bases).is_file():
+        report['source_bases']=json.loads(Path(args.source_bases).read_text(encoding='utf-8'))
     for source in sources:
         try:
             config = read_source(source, max(1, args.timeout))
@@ -166,7 +170,8 @@ def main():
         print('错误：没有可合并的有效配置', file=sys.stderr)
         return 1
     merged, stats = merge_configs(configs)
-    merged = clean(merged, report)
+    merged = dedup_resources(clean(merged, report), report)
+    if args.audit_jars: audit_jars(merged, report)
     # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
     refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
     if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):

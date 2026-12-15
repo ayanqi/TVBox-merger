@@ -1,6 +1,7 @@
 """规则分类、保守去重及依赖继承。"""
 import copy, json, re
 from urllib.parse import urljoin
+from pathlib import Path
 
 # 修改：仅转换已知不兼容镜像及 GitHub 文件页面，保留原 MD5。
 def raw_jar(v):
@@ -21,6 +22,8 @@ def unique(items):
 
 def prepare(config, source, report):
     # 修改：在合并前继承各仓库的 JAR，避免全局 JAR 覆盖原依赖。
+    # V3：可选来源映射，手工文件未提供真实地址时不猜测。
+    source=report.get('source_bases',{}).get(source,source)
     c=copy.deepcopy(config)
     def resolve(v):
         if isinstance(v,str) and v.startswith(('./','../','/')) and source.startswith(('http://','https://')):
@@ -111,6 +114,19 @@ def clean(config, report):
             for patterns,scope in grouped.items(): compact.append(dict(r,hosts=scope,regex=list(patterns)))
         else: compact.append(r)
     out=compact
+    # V3：已知暴风规则统一为单行切片匹配，去除过宽作用域。
+    storm=[]; rest=[]; position=None
+    for r in out:
+        if isinstance(r,dict) and set(r)=={'name','hosts','regex'} and r['regex'] and all('adjump' in x and '#EXTINF' in x for x in r['regex']):
+            if position is None: position=len(rest)
+            storm.extend(h for h in r['hosts'] if h not in ('bf','c1'))
+            continue
+        if isinstance(r,dict) and set(r)=={'name','hosts','regex'}:
+            r['regex']=[x for x in r['regex'] if not (isinstance(x,str) and (x.startswith('#EXTINF:2\\.933333,') or ('1171' in x and '1171(057)' not in x and 'ffzy' in str(r['hosts']))))]
+            if not r['regex']: continue
+        rest.append(r)
+    if storm: rest.insert(position,{'name':'暴风广告','hosts':unique(storm),'regex':[r'#EXTINF[^\r\n]*\r?\n[^\r\n]*adjump[^\r\n]*?\.ts[^\r\n]*(?:\r?\n|$)']})
+    out=rest
     proxy_clean=[]
     for h in unique(proxy):
         if isinstance(h,str) and '=' in h: hosts.append(h)
@@ -131,3 +147,57 @@ def clean(config, report):
             if isinstance(a,str) and (a.lower() in protected or a.startswith(('http://','https://'))): events.append({'removed_risky_ads':a})
             else: d['ads'].append(a)
     return d
+
+# V3：仅合并请求目标及关键执行参数相同的 CMS/直播配置。
+def dedup_resources(d, report):
+    from urllib.parse import urlsplit, urlunsplit
+    events=report.setdefault('resource_cleanup',[])
+    def endpoint(u):
+        if not isinstance(u,str): return u
+        p=urlsplit(u)
+        if p.scheme not in ('http','https'): return u
+        return urlunsplit((p.scheme,p.netloc.lower(),p.path,p.query,p.fragment))
+    for field in ('sites','lives','parses'):
+        seen={}; out=[]
+        for r in d.get(field,[]):
+            if not isinstance(r,dict): out.append(r); continue
+            if field=='parses' and isinstance(r.get('ext'),dict) and isinstance(r['ext'].get('flag'),list):
+                r['ext']['flag']=unique(r['ext']['flag'])
+            cms=field=='sites' and str(r.get('type')) in ('0','1') and str(r.get('api','')).startswith(('http://','https://'))
+            if field=='sites' and not cms: out.append(r); continue
+            k={a:b for a,b in r.items() if a not in ('name','key')}
+            if cms:
+                k={a:b for a,b in k.items() if a not in ('searchable','quickSearch','filterable','timeout')}
+                k['api']=endpoint(k['api']); k['type']=str(k['type'])
+            elif 'url' in k: k['url']=endpoint(k['url'])
+            sig=signature(k)
+            if sig not in seen: seen[sig]=r; out.append(r); continue
+            prev=seen[sig]
+            if cms:
+                for f in ('searchable','quickSearch','filterable'):
+                    if f in prev and f in r and prev[f] in (0,1) and r[f] in (0,1): prev[f]=max(prev[f],r[f])
+                    elif f not in prev and f in r: prev[f]=r[f]
+                if 'timeout' not in prev and 'timeout' in r: prev['timeout']=r['timeout']
+            events.append({'field':field,'removed_duplicate':r.get('key',r.get('name'))})
+        if field in d: d[field]=out
+    return d
+
+# V3：校验远程插件字节，不执行插件；失败记入报告而不是替换成其他 JAR。
+def audit_jars(d, report, timeout=8):
+    import hashlib, io, zipfile, urllib.request
+    refs=unique([d.get('spider')]+[s.get('jar') for s in d.get('sites',[]) if isinstance(s,dict)])
+    results=report.setdefault('jar_audit',[])
+    for ref in refs:
+        if not isinstance(ref,str) or not ref: continue
+        url,sep,md5=ref.partition(';md5;')
+        item={'url':url.split('?')[0]}
+        try:
+            if not url.startswith(('http://','https://')): raise ValueError('unresolved local path')
+            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/3.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
+            if len(data)>32*1024*1024: raise ValueError('size limit')
+            if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
+            actual=hashlib.md5(data).hexdigest()
+            if sep and actual.lower()!=md5.lower(): raise ValueError('MD5 mismatch')
+            item.update(status='ok',md5=actual)
+        except Exception as e: item.update(status='warning',error=str(e))
+        results.append(item)
