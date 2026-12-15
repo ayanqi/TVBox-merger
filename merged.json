@@ -305,7 +305,7 @@
     },
     {
       "name": "zwrt",
-      "url": "https://github.com/zwrt/IPTV/blob/Files/Adult.m3u",
+      "url": "https://raw.githubusercontent.com/zwrt/IPTV/Files/Adult.m3u",
       "type": 0,
       "ua": "okhttp/3.15"
     },
@@ -558,7 +558,7 @@
     {
       "name": "拾光AI",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/IPTV/master/output/user_result.m3u",
+      "url": "https://raw.githubusercontent.com/xmbjm/IPTV/master/output/user_result.m3u",
       "playerType": 1
     },
     {
@@ -627,7 +627,7 @@
     {
       "name": "APTV",
       "type": 0,
-      "url": "https://gh-proxy.com/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "logo": "https://epg.iill.top/logo/{name}.png",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
@@ -726,7 +726,7 @@
       "name": "tv",
       "type": 0,
       "url": "https://tv.nxog.top/m/tv/没了?ou=4bf",
-      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
+      "logo": "https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
     },
@@ -818,15 +818,9 @@
       "name": "裤佬",
       "type": "0",
       "pass": true,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg1",
+      "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg1",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "Kimentanm",
-      "type": 0,
-      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
     },
     {
       "name": "综合直播",
@@ -855,7 +849,7 @@
       "name": "develop202",
       "type": "0",
       "pass": true,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
+      "url": "https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
@@ -863,7 +857,7 @@
       "name": "EPG直播",
       "type": "0",
       "pass": true,
-      "url": "http://gh-proxy.org/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
+      "url": "https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
@@ -891,22 +885,6 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "YanG",
-      "type": "0",
-      "pass": true,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "suxuang",
-      "type": "0",
-      "pass": true,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
       "name": "DD",
       "type": 0,
       "url": "https://cf.ghproxy.cc/https://raw.githubusercontent.com/Dong-learn9/AutoTV/master/output/result.txt",
@@ -925,7 +903,7 @@
     {
       "name": "QQ",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/yuanzl77/IPTV@latest/live.m3u",
+      "url": "https://raw.githubusercontent.com/yuanzl77/IPTV/latest/live.m3u",
       "playerType": 1,
       "epg": "https://epg.112114.eu.org/?ch={name}&date={date}",
       "logo": "https://live.fanmingming.com/tv/{name}.png"
@@ -941,7 +919,7 @@
     {
       "name": "🐯牛虎 ┃ 官方综合",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
+      "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
@@ -950,7 +928,7 @@
     {
       "name": "🌐Guovin ┃ 全网聚合",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.txt",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.txt",
       "playerType": 1,
       "ua": "okhttp/3.15"
     },
@@ -1032,11 +1010,6 @@
       "playerType": 1
     },
     {
-      "name": "Guovin",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u"
-    },
-    {
       "name": "港澳台",
       "type": 0,
       "url": "http://rihou.cc:567/gggg.nzk",
@@ -1086,14 +1059,14 @@
     {
       "name": "AI直播",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.txt",
+      "url": "https://raw.githubusercontent.com/PizazzGY/TV/master/output/user_result.txt",
       "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}",
       "timeout": 10
     },
     {
       "name": "APTV",
       "type": 0,
-      "url": "https://ghp.ci/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+      "url": "https://ghp.ci/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "logo": "https://epg.iill.top/logo/{name}.png",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
@@ -1132,12 +1105,12 @@
     {
       "name": "全部",
       "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/live/mmhy.zzong6599.workers.dev"
+      "url": "https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/live/mmhy.zzong6599.workers.dev"
     },
     {
       "name": "直播",
       "type": 0,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/live/live.js",
+      "url": "https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/live/live.js",
       "ua": "okhttp/3.15",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
@@ -1145,7 +1118,7 @@
     {
       "name": "💖分享者直播",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt"
+      "url": "https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt"
     },
     {
       "name": "💝分享者直播+",
@@ -1245,7 +1218,7 @@
     {
       "name": "YanG•综合",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
       "playerType": 1,
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
@@ -1253,7 +1226,7 @@
     {
       "name": "范明明•综合",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/global.m3u",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/global.m3u",
       "playerType": 1,
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
@@ -1261,7 +1234,7 @@
     {
       "name": "YueChan•综合",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
       "playerType": 1,
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
@@ -1294,31 +1267,31 @@
     {
       "name": "范明明•电台",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/radio/m3u/index.m3u",
       "playerType": 1
     },
     {
       "name": "肥羊•斗鱼",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/douyuyqk.m3u",
+      "url": "https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/douyuyqk.m3u",
       "playerType": 1
     },
     {
       "name": "肥羊•虎牙",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/huyayqk.m3u",
+      "url": "https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/huyayqk.m3u",
       "playerType": 1
     },
     {
       "name": "肥羊•YY",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/yylunbo.m3u",
+      "url": "https://raw.githubusercontent.com/Ftindy/IPTV-URL/main/yylunbo.m3u",
       "playerType": 1
     },
     {
       "name": "YuanHsing•油管",
       "type": 0,
-      "url": "https://ghproxy.com/https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
+      "url": "https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u"
     },
     {
       "name": "YuanHsing•油管",
@@ -1326,11 +1299,6 @@
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u",
       "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
-    },
-    {
-      "name": "💖分享者直播",
-      "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/TV/live20220813.txt"
     },
     {
       "name": "💝分享者直播2",
@@ -1343,7 +1311,7 @@
     {
       "name": "💝分享者直播3",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
+      "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
       "timeout": 10,
       "changeable": 1,
       "playerType": 2
@@ -1351,7 +1319,7 @@
     {
       "name": "💕分享者直播4",
       "type": 0,
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/lib/iptv.m3u",
+      "url": "https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/lib/iptv.m3u",
       "playerType": 2,
       "ua": "okhttp/3.15",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
@@ -1400,13 +1368,13 @@
     {
       "name": "台湾品牌成人台",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live.m3u",
+      "url": "https://raw.githubusercontent.com/dql521/Tvbox18/main/live.m3u",
       "playerType": 1
     },
     {
       "name": "台湾品牌台(P2P)",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live-p2p.m3u",
+      "url": "https://raw.githubusercontent.com/dql521/Tvbox18/main/live-p2p.m3u",
       "playerType": 1
     }
   ],
@@ -6529,7 +6497,7 @@
       "name": "🔞爱豆传媒",
       "type": 1,
       "api": "https://rourou.co/api.php/provide/vod/",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "ext": {
         "主页url": "https://rourou.co/",
         "直接播放": "1",
@@ -6555,19 +6523,19 @@
       "key": "lf_js_lf_live",
       "name": "💋娱乐｜直播",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/lib/lf_live_min.js",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/lib/lf_live_min.js",
       "searchable": 1,
       "changeable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live/live.txt"
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/live/live.txt"
     },
     {
       "key": "直播转点播1",
       "name": "💃┃佳丽┃直播",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/live2vod.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/tv/live.txt"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/live2vod.js",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/tv/live.txt"
     },
     {
       "key": "sebolive",
@@ -6577,8 +6545,8 @@
       "changeable": 0,
       "quickSearch": 0,
       "filterable": 0,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/sebo.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/sebo/"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/sebo.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/sebo/"
     },
     {
       "key": "Phb.py",
@@ -6587,7 +6555,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Phb.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Phb.py",
       "order_num": 5,
       "ext": ""
     },
@@ -6598,7 +6566,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Xvideos.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Xvideos.py",
       "order_num": 5,
       "ext": ""
     },
@@ -6609,7 +6577,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/heiliao.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/heiliao.py",
       "order_num": 5,
       "ext": ""
     },
@@ -6620,7 +6588,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/xiangjiao.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/xiangjiao.py",
       "order_num": 5,
       "ext": ""
     },
@@ -6628,77 +6596,77 @@
       "key": "py_porn_3",
       "name": "肉视频[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rousp.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rousp.py",
       "ext": ""
     },
     {
       "key": "py_huangguo_2",
       "name": "黄果短剧[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangguo.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangguo.py",
       "ext": ""
     },
     {
       "key": "py_huangdou_2",
       "name": "黄豆短剧[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangdou.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangdou.py",
       "ext": ""
     },
     {
       "key": "py_rolizxwnoble_2",
       "name": "乱伦仓库[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rolizxwnoble.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rolizxwnoble.py",
       "ext": ""
     },
     {
       "key": "py_shaofu36_2",
       "name": "少妇喝了[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/shaofu36.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/shaofu36.py",
       "ext": ""
     },
     {
       "key": "py_xx01_2",
       "name": "猎奇影视[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xx01.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xx01.py",
       "ext": ""
     },
     {
       "key": "py_Youavhub_2",
       "name": "Youavhub[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/youav.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/youav.py",
       "ext": ""
     },
     {
       "key": "py_owoav_2",
       "name": "owoav[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/owoav.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/owoav.py",
       "ext": ""
     },
     {
       "key": "py_91porn_3",
       "name": "91porn[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/91porn.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/91porn.py",
       "ext": ""
     },
     {
       "key": "py_51吃瓜",
       "name": "51吃瓜[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xigua51.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xigua51.py",
       "ext": ""
     },
     {
       "key": "py_51短剧_2",
       "name": "51短剧[py]",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/duanju51.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/duanju51.py",
       "ext": ""
     },
     {
@@ -6707,7 +6675,7 @@
       "type": 3,
       "filterable": 0,
       "changeable": 0,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xptiantang.js"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xptiantang.js"
     },
     {
       "key": "女优色库_3",
@@ -6715,7 +6683,7 @@
       "type": 3,
       "filterable": 0,
       "changeable": 0,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/seku.py"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/seku.py"
     },
     {
       "key": "py_javdb_3",
@@ -6724,7 +6692,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/javdb.py",
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/javdb.py",
       "order_num": 5,
       "ext": ""
     },
@@ -6736,8 +6704,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/folder.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/folder.json"
     },
     {
       "key": "一区",
@@ -6747,8 +6715,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zone1.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zone1.json"
     },
     {
       "key": "18_2",
@@ -6760,8 +6728,8 @@
       },
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/18j.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/18j.json"
     },
     {
       "key": "Aress_2",
@@ -6773,8 +6741,8 @@
       },
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/Aress.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/Aress.json"
     },
     {
       "key": "jav_2",
@@ -6786,8 +6754,8 @@
       },
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/jav.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/jav.json"
     },
     {
       "key": "csp_XYQHiker_ggjav_2",
@@ -6797,8 +6765,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/ggjav.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/ggjav.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6813,8 +6781,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.8
@@ -6829,8 +6797,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad_search1.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad_search1.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.8
@@ -6845,8 +6813,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/52av2.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/52av2.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.8
@@ -6861,8 +6829,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xnxx.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xnxx.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6877,8 +6845,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/njavtv.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/njavtv.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6893,8 +6861,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/missav.app.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/missav.app.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6909,8 +6877,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/nowavtv.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/nowavtv.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6925,8 +6893,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/jable.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/jable.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6941,8 +6909,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/av6k.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/av6k.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6957,8 +6925,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18av.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18av.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -6973,8 +6941,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/cat300.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/cat300.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "_g": "soft"
     },
     {
@@ -6985,8 +6953,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/coffee444.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/coffee444.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7001,8 +6969,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/airav.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/airav.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7017,8 +6985,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hohoj.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hohoj.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7033,8 +7001,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/kanav.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/kanav.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7049,8 +7017,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/owoav.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/owoav.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7065,8 +7033,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/porn87.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/porn87.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7081,8 +7049,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/pornhub.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/pornhub.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7097,8 +7065,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xHamster.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xHamster.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7113,8 +7081,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xvideos.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xvideos.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7129,8 +7097,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18jav.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18jav.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7145,8 +7113,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/ririlu.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/ririlu.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7161,8 +7129,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/yasetube.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/yasetube.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.8
@@ -7177,8 +7145,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zhuguli.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zhuguli.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7193,8 +7161,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hsck123.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hsck123.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7209,8 +7177,8 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zise.json",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zise.json",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "style": {
         "type": "rect",
         "ratio": 1.6
@@ -7225,8 +7193,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_17c_tw.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_17c_tw.json"
     },
     {
       "key": "zs_guazishqu_com",
@@ -7236,8 +7204,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_guazishqu_com.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_guazishqu_com.json"
     },
     {
       "key": "zs_sifangktv_one",
@@ -7247,8 +7215,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_sifangktv_one.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_sifangktv_one.json"
     },
     {
       "key": "zs_yeshex_life",
@@ -7258,8 +7226,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+      "ext": "https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
     },
     {
       "key": "Aivin1",

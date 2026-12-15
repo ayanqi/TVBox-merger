@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T02:03:54.903303+00:00",
+  "generated_at_utc": "2026-12-15T07:35:46.656649+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -20,6 +20,11 @@
     }
   ],
   "removed_entries": [],
+  "direct_url_rewrites": {
+    "spider": 3,
+    "lives": 34,
+    "sites": 97
+  },
   "warnings": [
     {
       "source": "manual_sources/18+.json",
@@ -1701,8 +1706,8 @@
       "status": "ok",
       "md5": "fd3cefc7302f3a39a442682f802b11e5",
       "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-      "ref": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar"
+      "url": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ref": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar"
     },
     {
       "status": "warning",
@@ -1760,7 +1765,7 @@
     },
     {
       "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
-      "primary": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "primary": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "alternatives": [
         "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar;md5;fd3cefc7302f3a39a442682f802b11e5"
       ]
@@ -1994,7 +1999,7 @@
   ],
   "quarantined_count": 38,
   "deduplicated_by_field": {
-    "lives": 62,
+    "lives": 67,
     "sites": 91,
     "parses": 71,
     "flags": 68,
@@ -2007,7 +2012,7 @@
     "headers": 0
   },
   "retained_by_field": {
-    "lives": 193,
+    "lives": 188,
     "sites": 620,
     "parses": 271,
     "flags": 92,
@@ -2019,6 +2024,6 @@
     "rules": 42,
     "headers": 1
   },
-  "version": "6.0-final",
-  "output_sha256": "098795272a04c8c45f980c24ae2c5ad9fbe124ae4b91416a42184a0f8235ef39"
+  "version": "6.1-direct",
+  "output_sha256": "774c0afa018862058bf2be1a23f54b12e5bead00a36b9f5190c0f975e8ccc46b"
 }
