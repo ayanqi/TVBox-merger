@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T01:17:24.727937+00:00",
+  "generated_at_utc": "2026-12-15T01:26:04.125579+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -21,6 +21,156 @@
   ],
   "removed_entries": [],
   "warnings": [
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "ext",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "token",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "api",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "ext",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "ext",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "ext",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "jar",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "ext",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "logo",
+      "reason": "本地相对资源未确认部署"
+    },
+    {
+      "source": "manual_sources/18+.json",
+      "field": "spider",
+      "reason": "本地相对资源未确认部署"
+    },
     {
       "source": "manual_sources/18+.json",
       "site": "花都",
@@ -132,28 +282,272 @@
       "moved_from_doh": "索尼"
     },
     {
-      "doh_conflict": {
-        "name": "DNSWatch",
-        "url": "https://dns.watch/dns-query",
-        "ips": [
-          "84.200.69.80",
-          "84.200.70.40",
-          "2001:67c:2354:2::64",
-          "2001:67c:2354:3::64"
-        ]
-      },
-      "kept": {
-        "name": "DNSWatch",
-        "url": "https://resolver2.dns.watch/dns-query",
-        "ips": [
-          "84.200.69.80",
-          "84.200.70.40"
-        ]
-      }
-    },
-    {
       "removed_risky_regex": "更多",
       "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️量非"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.600000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️量非"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "♻️索尼"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "♻️索尼"
+    },
+    {
+      "removed_risky_regex": "15.92",
+      "name": "♻️乐视"
+    },
+    {
+      "removed_risky_regex": "16.63",
+      "name": "♻️优质"
+    },
+    {
+      "removed_risky_regex": "18.66",
+      "name": "♻️优质"
+    },
+    {
+      "removed_risky_regex": "17.66",
+      "name": "♻️优质"
+    },
+    {
+      "removed_risky_regex": "19.13",
+      "name": "♻️优质"
+    },
+    {
+      "removed_risky_regex": "15.32",
+      "name": "♻️快看"
+    },
+    {
+      "removed_risky_regex": "15.231",
+      "name": "♻️快看"
+    },
+    {
+      "removed_risky_regex": "18.066",
+      "name": "♻️快看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️360"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\r*\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️开源棋牌"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=AES-128,URI=\"[^\"]+\"\r*\n*#EXTINF:3.333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️开源棋牌"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "♻️暴风"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "♻️磁力"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "♻️磁力"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "♻️磁力"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量非"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:6.600000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量非"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "15.92",
+      "name": "乐视"
+    },
+    {
+      "removed_risky_regex": "16.63",
+      "name": "优质"
+    },
+    {
+      "removed_risky_regex": "18.66",
+      "name": "优质"
+    },
+    {
+      "removed_risky_regex": "17.66",
+      "name": "优质"
+    },
+    {
+      "removed_risky_regex": "19.13",
+      "name": "优质"
+    },
+    {
+      "removed_risky_regex": "15.32",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "15.231",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "18.066",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "360"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\r*\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "开源棋牌"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=AES-128,URI=\"[^\"]+\"\r*\n*#EXTINF:3.333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "开源棋牌"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\r*\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "磁力"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "磁力"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "16.0599",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "12.33",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.85",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "hwk"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "hwk"
+    },
+    {
+      "removed_risky_regex": "16.0599",
+      "name": "hwk"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "hwk"
+    },
+    {
+      "removed_risky_regex": "10.85",
+      "name": "hwk"
+    },
+    {
+      "removed_risky_regex": "18.4",
+      "name": "yqk"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "yqk"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "sn"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "sn"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "bf"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "xx"
+    },
+    {
+      "removed_risky_regex": "18.5333",
+      "name": "lz"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "cl"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "cl"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "cl"
     },
     {
       "removed_risky_regex": "最新",
@@ -168,7 +562,107 @@
       "name": "cl"
     },
     {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:20.840000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "wp"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:10.120000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "wp"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "wp"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:15.1666,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:15.2666,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "星星"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:9,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "星星"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:18.5333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:25.0666,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "暴风"
+    },
+    {
       "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
       "name": "磁力广告"
     },
     {
@@ -196,8 +690,376 @@
       "name": "磁力廣告"
     },
     {
+      "removed_risky_regex": "有趣",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "8.16",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.85",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "12.33",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "16.0599",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴風"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "星星"
+    },
+    {
+      "removed_risky_regex": "18.5333",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "25.1",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:7\\.166667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?6\\.667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?7\\.067,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "17.19",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "19.63",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.400000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "17.99",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "14.45",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.000000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:1\\.467,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "15.92",
+      "name": "leshiyun"
+    },
+    {
+      "removed_risky_regex": "38.68",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "38.12",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "38.80",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "30.08",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "44.00",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "36.80",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "40.68",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "29.08",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "29.28",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "24.88",
+      "name": "看影网"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.633333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "16.63",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "16.45",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "16.46",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "17.66",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.800000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "dytt"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3\\.600000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "dytt"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.566667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "dytt"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:5\\.700,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "dytt"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3\\.900,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "dytt"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3\\.366667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "黑木耳hmr"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.633333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "ryplay"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8\\.333333,[\\s\\S].*?\\.ts",
+      "name": "ryplay"
+    },
+    {
+      "removed_risky_regex": "10.56",
+      "name": "555DM"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "16.0599",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.85",
+      "name": "海外看"
+    },
+    {
       "removed_risky_regex": "更多",
       "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风广告"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "暴风广告"
+    },
+    {
+      "removed_risky_regex": "18.5333",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "19.52",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "25.08",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "20.52",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "星星广告"
+    },
+    {
+      "removed_risky_regex": "20.123",
+      "name": "快看广告"
+    },
+    {
+      "removed_risky_regex": "20.167",
+      "name": "快看广告"
+    },
+    {
+      "removed_risky_regex": "16.3333",
+      "name": "索尼广告"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "索尼广告"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "索尼广告"
+    },
+    {
+      "removed_risky_regex": "18.4",
+      "name": "一起看广告"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "一起看广告"
+    },
+    {
+      "removed_risky_regex": "16.5333",
+      "name": "一起看广告"
+    },
+    {
+      "removed_risky_regex": "16.63",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "17.66",
+      "name": "1080zyk"
+    },
+    {
+      "removed_risky_regex": "#EXTINF:\\s*([0-4]\\.\\d+|5\\.0),.*?(ad|promo|preroll|midroll|postroll)",
+      "name": "通用-广告片段过滤"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY[^#]*#EXTINF[^#]*adjump",
+      "name": "通用-广告片段过滤"
+    },
+    {
+      "removed_risky_regex": ".*popads\\.net.*",
+      "name": "通用-广告片段过滤"
+    },
+    {
+      "removed_risky_regex": ".*doubleclick\\.net.*",
+      "name": "通用-广告片段过滤"
+    },
+    {
+      "removed_risky_regex": ".*googlesyndication\\.com.*",
+      "name": "通用-广告域名拦截"
+    },
+    {
+      "removed_risky_regex": ".*propellerads\\.com.*",
+      "name": "通用-广告域名拦截"
+    },
+    {
+      "removed_risky_regex": ".*adnxs\\.com.*",
+      "name": "通用-广告域名拦截"
+    },
+    {
+      "removed_risky_regex": ".*ae01\\.alicdn\\.com.*",
+      "name": "通用-广告域名拦截"
     },
     {
       "removed_risky_regex": "更多",
@@ -217,6 +1079,10 @@
     },
     {
       "removed_risky_regex": "社区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
       "name": "磁力广告"
     },
     {
@@ -232,11 +1098,63 @@
       "name": "量子广告"
     },
     {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY(?:\n.*?){8}\n#EXT-X-DISCONTINUITY",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY(?:\n(?!#EXT-X-DISCONTINUITY).*){10}\n#EXT-X-DISCONTINUITY",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=AES-128",
+      "name": "qihubf"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "qihubf"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "U酷资源广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "ikun资源"
+    },
+    {
       "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:.*?,[\\s\\S]*?#EXT-X-DISCONTINUITY",
       "name": "卧龙影视资源"
     },
     {
       "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直 播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
       "name": "磁力广告"
     },
     {
@@ -256,6 +1174,122 @@
       "name": "磁力广告"
     },
     {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:10.100000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "NO"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:7\\.166667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:4\\.066667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "17.19",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.400000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6\\.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "17.99",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "14.45",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+[a-z0-9]{18}\\.ts",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "[a-z0-9]{18}\\.ts\\s+",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[0-9]{11}[1-9]{2}.*?\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:5.033333,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3.960000",
+      "name": "非凡广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.000000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "快看"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "25.08",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风廣告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子廣告"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "量子廣告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡廣告"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "非凡廣告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "新葡京(xbv2608)"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY[\\s\\S]*?#EXT-X-KEY:METHOD=AES-128",
+      "name": "新葡京(xbv2608)"
+    },
+    {
       "removed_risky_regex": "更多",
       "name": "磁力广告"
     },
@@ -280,8 +1314,68 @@
       "name": "磁力广告"
     },
     {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风廣告"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "暴风廣告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:7.680000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "索尼"
+    },
+    {
       "removed_risky_regex": "更多",
       "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "最 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "暴风廣告"
+    },
+    {
+      "removed_risky_regex": "18.5333",
+      "name": "量子廣告"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡廣告"
+    },
+    {
+      "removed_risky_regex": "25.08",
+      "name": "非凡廣告"
     },
     {
       "removed_risky_regex": "更多",
@@ -306,6 +1400,42 @@
     {
       "removed_risky_regex": "社区",
       "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力廣告"
+    },
+    {
+      "removed_risky_regex": "10.0099",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.3333",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "16.0599",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "8.1748",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "10.85",
+      "name": "海外看"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "星星"
+    },
+    {
+      "removed_risky_regex": "15.1666",
+      "name": "索尼"
+    },
+    {
+      "removed_risky_regex": "15.2666",
+      "name": "索尼"
     },
     {
       "hosts_conflict": "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
@@ -338,7 +1468,7 @@
   "deduplicated_by_field": {
     "lives": 62,
     "sites": 91,
-    "parses": 63,
+    "parses": 71,
     "flags": 68,
     "ijk": 2,
     "ads": 119,
@@ -351,14 +1481,14 @@
   "retained_by_field": {
     "lives": 193,
     "sites": 713,
-    "parses": 280,
+    "parses": 272,
     "flags": 92,
     "ijk": 2,
     "ads": 72,
-    "doh": 19,
+    "doh": 11,
     "proxy": 44,
     "hosts": 14,
-    "rules": 107,
+    "rules": 47,
     "headers": 1
   }
 }
