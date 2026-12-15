@@ -184,23 +184,26 @@ def dedup_resources(d, report):
 
 # V3：校验远程插件字节，不执行插件；失败记入报告而不是替换成其他 JAR。
 def audit_jars(d, report, timeout=8):
+    # V5：同一 URL 只下载一次，分别核对各引用的 MD5。
     import hashlib, io, zipfile, urllib.request
-    refs=unique([d.get('spider')]+[s.get('jar') for s in d.get('sites',[])+d.get('lives',[]) if isinstance(s,dict)])
-    results=report.setdefault('jar_audit',[])
+    refs=unique([d.get('spider')]+[s.get('jar') for f in ('sites','lives') for s in d.get(f,[]) if isinstance(s,dict)])
+    cache={}; results=[]
     for ref in refs:
         if not isinstance(ref,str) or not ref: continue
         url,sep,md5=ref.partition(';md5;')
-        item={'url':url.split('?')[0]}
-        try:
-            if not url.startswith(('http://','https://')): raise ValueError('unresolved local path')
-            with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/3.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
-            if len(data)>32*1024*1024: raise ValueError('size limit')
-            if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
-            actual=hashlib.md5(data).hexdigest()
-            if sep and actual.lower()!=md5.lower(): raise ValueError('MD5 mismatch')
-            item.update(status='ok',md5=actual)
-        except Exception as e: item.update(status='warning',error=str(e))
+        if url not in cache:
+            try:
+                if not url.startswith(('http://','https://')): raise ValueError('unresolved local path')
+                with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/5.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
+                if len(data)>32*1024*1024: raise ValueError('size limit')
+                if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
+                cache[url]={'status':'ok','md5':hashlib.md5(data).hexdigest(),'sha256':hashlib.sha256(data).hexdigest()}
+            except Exception as e: cache[url]={'status':'warning','error':str(e)}
+        item=dict(cache[url],url=url,ref=ref)
+        if item['status']=='ok' and sep and item['md5'].lower()!=md5.lower(): item.update(status='warning',error='MD5 mismatch')
         results.append(item)
+    report['jar_audit']=results
+    report['jar_download_urls']=len(cache)
 
 # V4：仅使用报告中已通过校验且哈希相同的插件作为替代；未知路径不猜测。
 def finalize(d, report, history=None):
@@ -233,3 +236,29 @@ def finalize(d, report, history=None):
             ref=s.get('jar',''); url=ref.partition(';md5;')[0] if isinstance(ref,str) else ''
             if url in bad or url.startswith(('./','../')): events.append({'unresolved_jar':url,'field':field,'key':s.get('key',s.get('name'))})
     return d
+
+# V5：隔离无效资源，原始来源不修改，下次更新可自动恢复。
+def prune(d, report, policy=None):
+    policy=policy or {}; quarantine=[]
+    audits={a.get('ref',a.get('url')):a for a in report.get('jar_audit',[])}
+    for field in ('sites','lives','parses'):
+        kept=[]
+        for r in d.get(field,[]):
+            reason=None
+            if isinstance(r,dict):
+                if field=='sites' and 'api' in r and not r['api']: reason='empty API'
+                elif field=='parses' and r.get('url') in ('','自定义解析链接'): reason='placeholder parser'
+                ref=r.get('jar'); audit=audits.get(ref,{})
+                if ref and audit.get('status')=='warning' and audit.get('error') in ('not ZIP/JAR','HTTP Error 404: Not Found','MD5 mismatch','unresolved local path'): reason=audit['error']
+                if isinstance(ref,str) and ref.startswith(('./','../')): reason='unresolved local JAR'
+            if reason: quarantine.append({'field':field,'reason':reason,'entry':r})
+            else: kept.append(r)
+        if field in d: d[field]=kept
+    # 网络规则默认不变，用户可显式停用指定项；两种代理表示同步。
+    blocked=set(policy.get('disable_proxy',[]))
+    if 'proxy' in d: d['proxy']=[x for x in d['proxy'] if x not in blocked]
+    for r in d.get('rules',[]):
+        if isinstance(r,dict) and r.get('name')=='proxy': r['hosts']=[x for x in r.get('hosts',[]) if x not in blocked]
+    if policy.get('disable_hosts'): d['hosts']=[]
+    report['quarantined_count']=len(quarantine)
+    return quarantine

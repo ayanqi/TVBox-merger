@@ -7,7 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
-from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize
+from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -134,6 +134,8 @@ def main():
     parser.add_argument('--upload-dir', default=None, help='手动上传 JSON 文件的目录，递归导入')
     parser.add_argument('--source-bases', default='source_bases.json')
     parser.add_argument('--audit-jars', action='store_true')
+    parser.add_argument("--policy", default="policy.json")
+    parser.add_argument("--quarantine", default="quarantine.json")
     args = parser.parse_args()
     sources = list(args.sources)
     if args.list_file:
@@ -147,6 +149,7 @@ def main():
         # 修改：空来源不能覆盖已有订阅。
         print('未配置来源，停止发布', file=sys.stderr)
         return 1
+    sources = list(dict.fromkeys(sources))
     configs = []
     report = {'generated_at_utc': datetime.now(timezone.utc).isoformat(), 'sources_total': len(sources), 'successful_sources': [], 'failed_sources': [], 'skipped_documents': [], 'removed_entries': []}
     if Path(args.source_bases).is_file():
@@ -166,7 +169,7 @@ def main():
         except Exception as exc:
             report['failed_sources'].append({'source': source, 'error': str(exc)})
             print(f'[跳过] {source}: {exc}', file=sys.stderr)
-    if not configs:
+    if not configs or report["failed_sources"]:
         print('错误：没有可合并的有效配置', file=sys.stderr)
         return 1
     merged, stats = merge_configs(configs)
@@ -180,10 +183,12 @@ def main():
     if args.audit_jars:
         audit_jars(merged, report)
         global_url=str(merged.get('spider','')).partition(';md5;')[0]
-        if global_url and not any(a.get('url')==global_url and a.get('status')=='ok' for a in report['jar_audit']):
+        if global_url and not any(a.get('ref')==merged.get('spider') and a.get('status')=='ok' for a in report['jar_audit']):
             print('全局 JAR 校验失败，停止发布',file=sys.stderr)
             Path(args.report).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
             return 1
+    policy=json.loads(Path(args.policy).read_text(encoding="utf-8")) if Path(args.policy).is_file() else {}
+    quarantine=prune(merged,report,policy)
     # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
     refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
     if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):
@@ -201,18 +206,21 @@ def main():
     if not merged.get("sites") and not merged.get("lives"):
         print("错误：无有效点播或直播，保留旧配置", file=sys.stderr)
         return 1
-    if report["failed_sources"]:
-        print("错误：部分来源失败，保留旧配置", file=sys.stderr)
-        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-        return 1
     report['deduplicated_by_field'] = stats
     report['retained_by_field'] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
-    Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    target = Path(args.output)
-    temp = target.with_name(target.name + '.tmp')
-    temp.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    json.loads(temp.read_text(encoding='utf-8'))
-    temp.replace(target)
+    # V5：统一输出，报告绑定正式 JSON 的 SHA256。
+    import hashlib
+    payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
+    report['version']='5.0'
+    report['output_sha256']=hashlib.sha256(payload.encode('utf-8')).hexdigest()
+    outputs=[(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
+    staged=[]
+    try:
+        for name,text in outputs:
+            target=Path(name); temp=target.with_name(target.name+'.tmp'); temp.write_bytes(text.encode('utf-8')); json.loads(temp.read_bytes()); staged.append((temp,target))
+        for temp,target in staged: temp.replace(target)
+    finally:
+        for temp,target in staged: temp.unlink(missing_ok=True)
     print(f'已输出 {args.output}，成功来源 {len(configs)}/{len(sources)}')
     for key, removed in stats.items():
         print(f'  {key}: {len(merged[key])} 条，去重 {removed} 条')
