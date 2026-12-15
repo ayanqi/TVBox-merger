@@ -7,6 +7,7 @@ on:
       - 'clean_rules.py'
       - 'multi_filter.py'
       - 'sources.txt'
+      - 'source_bases.json'
       - 'manual_sources/**'
       - '.github/workflows/publish.yml'
   schedule:
@@ -31,7 +32,7 @@ jobs:
       - name: Check Python syntax
         run: python -m py_compile merge.py clean_rules.py multi_filter.py
       - name: Merge URLs and manually uploaded JSON
-        run: python merge.py --list sources.txt --upload-dir manual_sources -o merged.json
+        run: python merge.py --list sources.txt --upload-dir manual_sources -o merged.json --audit-jars
       - name: Validate generated JSON
         run: python -m json.tool merged.json > /dev/null
       - name: Commit merged.json to repository
