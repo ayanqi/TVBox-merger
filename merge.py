@@ -7,7 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
-from clean_rules import prepare, clean, signature, dedup_resources, audit_jars
+from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -171,7 +171,19 @@ def main():
         return 1
     merged, stats = merge_configs(configs)
     merged = dedup_resources(clean(merged, report), report)
-    if args.audit_jars: audit_jars(merged, report)
+    # V4：利用上一轮报告修复同哈希依赖，再重新校验。
+    previous={}
+    if Path(args.report).is_file():
+        try: previous=json.loads(Path(args.report).read_text(encoding='utf-8'))
+        except (ValueError,OSError): pass
+    merged=finalize(merged,report,previous)
+    if args.audit_jars:
+        audit_jars(merged, report)
+        global_url=str(merged.get('spider','')).partition(';md5;')[0]
+        if global_url and not any(a.get('url')==global_url and a.get('status')=='ok' for a in report['jar_audit']):
+            print('全局 JAR 校验失败，停止发布',file=sys.stderr)
+            Path(args.report).write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+            return 1
     # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
     refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
     if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):

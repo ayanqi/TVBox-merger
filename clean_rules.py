@@ -41,7 +41,7 @@ def prepare(config, source, report):
             if v.startswith('https://https://'): v=v[8:]
         return v
     c=walk(c)
-    for s in c.get('sites',[]):
+    for s in c.get('sites',[])+c.get('lives',[]):
         if not isinstance(s,dict): continue
         if str(s.get('api','')).startswith('csp_') and not s.get('jar') and c.get('spider'):
             s['jar']=c['spider']
@@ -185,7 +185,7 @@ def dedup_resources(d, report):
 # V3：校验远程插件字节，不执行插件；失败记入报告而不是替换成其他 JAR。
 def audit_jars(d, report, timeout=8):
     import hashlib, io, zipfile, urllib.request
-    refs=unique([d.get('spider')]+[s.get('jar') for s in d.get('sites',[]) if isinstance(s,dict)])
+    refs=unique([d.get('spider')]+[s.get('jar') for s in d.get('sites',[])+d.get('lives',[]) if isinstance(s,dict)])
     results=report.setdefault('jar_audit',[])
     for ref in refs:
         if not isinstance(ref,str) or not ref: continue
@@ -201,3 +201,35 @@ def audit_jars(d, report, timeout=8):
             item.update(status='ok',md5=actual)
         except Exception as e: item.update(status='warning',error=str(e))
         results.append(item)
+
+# V4：仅使用报告中已通过校验且哈希相同的插件作为替代；未知路径不猜测。
+def finalize(d, report, history=None):
+    history=history or {}; events=report.setdefault('final_cleanup',[])
+    good={}; bad=set()
+    for a in history.get('jar_audit',[]):
+        if a.get('status')=='ok' and re.fullmatch('[0-9a-fA-F]{32}',a.get('md5','')):
+            good.setdefault(a['md5'].lower(),[]).append(a['url'])
+        elif a.get('status')=='warning': bad.add(a['url'])
+    def fix(ref):
+        if not isinstance(ref,str): return ref
+        url,sep,md5=ref.partition(';md5;')
+        if sep and md5.lower() in good and (url in bad or url.startswith(('https://gh-proxy.com/','./','../'))):
+            candidates=[u for u in good[md5.lower()] if u.startswith('https://') and not u.startswith('https://gh-proxy.com/')]
+            if candidates:
+                new=candidates[0]+sep+md5; events.append({'jar_replaced':url,'replacement':candidates[0]}); return new
+        return ref
+    if 'spider' in d:d['spider']=fix(d['spider'])
+    for field in ('sites','lives'):
+        for s in d.get(field,[]):
+            if isinstance(s,dict) and 'jar' in s:s['jar']=fix(s['jar'])
+    # V4：索尼仅保留明确路径特征，避免宽泛 original 匹配；匹配单个切片。
+    for r in d.get('rules',[]):
+        if set(r)=={'name','hosts','regex'} and r['hosts']==['suonizy'] and r['regex'] and all('p1ayer' in x or 'original' in x for x in r['regex']):
+            r['regex']=[r'#EXTINF[^\r\n]*\r?\n[^\r\n]*(?:p1ayer|/video/original)[^\r\n]*?\.ts[^\r\n]*(?:\r?\n|$)']
+    # V4：标记不可用依赖，不删除资源或换用不同哈希的插件。
+    for field in ('sites','lives'):
+        for s in d.get(field,[]):
+            if not isinstance(s,dict):continue
+            ref=s.get('jar',''); url=ref.partition(';md5;')[0] if isinstance(ref,str) else ''
+            if url in bad or url.startswith(('./','../')): events.append({'unresolved_jar':url,'field':field,'key':s.get('key',s.get('name'))})
+    return d
