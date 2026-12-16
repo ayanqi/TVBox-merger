@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T11:26:35.828971+00:00",
+  "generated_at_utc": "2026-12-16T11:28:45.994259+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -1523,6 +1523,11 @@
       "unresolved_jar": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar",
       "field": "sites",
       "key": "drpy_js_18av"
+    },
+    {
+      "unresolved_jar": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
+      "field": "sites",
+      "key": "drpy_js_18av_2"
     },
     {
       "unresolved_jar": "./lib/XBPQ.jar",
