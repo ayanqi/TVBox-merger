@@ -4,11 +4,12 @@ from urllib.parse import urljoin
 from pathlib import Path
 
 # V6.1：还原 GitHub 原始地址，保留分支、路径、查询参数和 MD5。
-PROXY_HOSTS = r'(?:gh-proxy\.com|gh-proxy\.org|ghproxy\.com|ghproxy\.net|gh\.llkk\.cc|ghfast\.top|mirror\.ghproxy\.com)'
+PROXY_HOSTS = r'(?:gh-proxy\.com|gh-proxy\.org|ghproxy\.com|ghproxy\.net|gh\.llkk\.cc|ghfast\.top|mirror\.ghproxy\.com|ghp\.ci|ghproxy\.cn|github\.moeyy\.xyz|raw\.gitmirror\.com|cf\.ghproxy\.cc|ghfile\.geekertao\.top|gh\.halonice\.com|down\.nigx\.cn)'
 CDN_HOSTS = r'(?:(?:cdn|fastly|gcore|testingcf)\.jsdelivr\.net|cdn\.jsdmirror\.com)'
 
 def direct_url(v):
     if not isinstance(v,str): return v
+    v=re.sub(r'https?://'+PROXY_HOSTS+r'/(?:https?:/{0,2})?(?=raw\.githubusercontent\.com/|github\.com/)', 'https://',v,flags=re.I)
     wrapper=r'https?://'+PROXY_HOSTS+r'/(?=https?://(?:'+PROXY_HOSTS+r'|raw\.githubusercontent\.com|github\.com|'+CDN_HOSTS+r')/)'
     while re.search(wrapper,v,re.I): v=re.sub(wrapper,'',v,flags=re.I)
     v=re.sub(r'https?://'+CDN_HOSTS+r'/gh/([^/\s@]+/[^/\s@]+)@([^/\s]+?)/',r'https://raw.githubusercontent.com/\1/\2/',v,flags=re.I)

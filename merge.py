@@ -7,6 +7,7 @@ import re
 import sys
 from datetime import datetime, timezone
 from multi_filter import filter_multi
+from dedup_sites import dedup_sites
 from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune, canonical_jars, final_rules, missing_paths, validate_final, unique, direct_url, normalize_links
 import urllib.request
 from pathlib import Path
@@ -136,6 +137,7 @@ def main():
     parser.add_argument('--audit-jars', action='store_true')
     parser.add_argument("--policy", default="policy.json")
     parser.add_argument("--quarantine", default="quarantine.json")
+    parser.add_argument("--backup-sites", default="backup_sites.json")
     args = parser.parse_args()
     sources = list(args.sources)
     if args.list_file:
@@ -201,6 +203,8 @@ def main():
             else: kept.append(entry)
         if field in merged: merged[field]=kept
     report['quarantined_count']=len(quarantine)
+    # V8: 先隔离无效依赖，再选择主源，备用接口不参与搜索。
+    backups=dedup_sites(merged,report,policy)
     merged.pop('warningText',None)
     merged['name']=policy.get('name','TVBox AutoMerge')
     merged['rules']=unique(merged.get('rules',[]))
@@ -227,9 +231,9 @@ def main():
     # V5：统一输出，报告绑定正式 JSON 的 SHA256。
     import hashlib
     payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
-    report['version']='6.1-direct'
+    report['version']='8.0-provider'
     report['output_sha256']=hashlib.sha256(payload.encode('utf-8')).hexdigest()
-    outputs=[(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
+    outputs=[(args.backup_sites,json.dumps(backups,ensure_ascii=False,indent=2)+"\n"),(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
     staged=[]
     try:
         for name,text in outputs:

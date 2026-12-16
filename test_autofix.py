@@ -3,6 +3,12 @@ from pathlib import Path
 from unittest.mock import patch
 from clean_rules import clean,prepare,canonical_jars,audit_jars,final_rules,missing_paths,validate_final, direct_url, normalize_links
 class Regression(unittest.TestCase):
+    def test_provider(self):
+        from dedup_sites import dedup_sites
+        d={'sites':[{'key':'a','type':1,'api':'http://slapibf.com/api.php/provide/vod/'},{'key':'b','type':1,'api':'https://beiyong.slapibf.com/api.php/provide/vod'},{'key':'c','type':3,'api':'csp_X','jar':'a'},{'key':'d','type':3,'api':'csp_X','jar':'b'}]}
+        self.assertEqual(len(dedup_sites(d,{})),1)
+        self.assertEqual([s['key'] for s in d['sites']],['b','c','d'])
+
     def test_direct_urls(self):
         raw='https://raw.githubusercontent.com/u/r/main/index.json?x=1;md5;abc'
         for host in ('gh-proxy.com','ghproxy.net','gh.llkk.cc','ghfast.top','gh-proxy.org','ghproxy.com','mirror.ghproxy.com'):
