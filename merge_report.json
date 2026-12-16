@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T20:21:45.626436+00:00",
+  "generated_at_utc": "2026-12-16T11:26:35.828971+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -22,7 +22,7 @@
   "removed_entries": [],
   "direct_url_rewrites": {
     "spider": 3,
-    "lives": 34,
+    "lives": 48,
     "sites": 97
   },
   "warnings": [
@@ -1027,6 +1027,30 @@
       "name": "一起看广告"
     },
     {
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社區",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "直播",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "更新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
       "removed_risky_regex": "16.63",
       "name": "1080zyk"
     },
@@ -1071,23 +1095,27 @@
       "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "社區",
+      "removed_risky_regex": "社 區",
       "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "直播",
+      "removed_risky_regex": "最 新",
       "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "更新",
+      "removed_risky_regex": "更 新",
       "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "社区",
+      "removed_risky_regex": "社 区",
       "name": "磁力广告"
     },
     {
       "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
       "name": "磁力广告"
     },
     {
@@ -1135,6 +1163,22 @@
       "name": "卧龙影视资源"
     },
     {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "量子"
+    },
+    {
+      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
+      "name": "非凡"
+    },
+    {
       "removed_risky_regex": "更多",
       "name": "磁力广告"
     },
@@ -1179,22 +1223,6 @@
       "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-      "name": "量子"
-    },
-    {
-      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-      "name": "量子"
-    },
-    {
-      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-      "name": "非凡"
-    },
-    {
-      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-      "name": "非凡"
-    },
-    {
       "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:10.100000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
       "name": "NO"
     },
@@ -1224,6 +1252,14 @@
     },
     {
       "removed_risky_regex": "14.45",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "25.08",
       "name": "非凡"
     },
     {
@@ -1257,14 +1293,6 @@
     {
       "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY",
       "name": "快看"
-    },
-    {
-      "removed_risky_regex": "25.0666",
-      "name": "非凡"
-    },
-    {
-      "removed_risky_regex": "25.08",
-      "name": "非凡"
     },
     {
       "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
@@ -1527,6 +1555,16 @@
       "key": "Zuise"
     },
     {
+      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+      "field": "sites",
+      "key": "csp_xBPQ_超清"
+    },
+    {
+      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+      "field": "sites",
+      "key": "csp_xBPQ_聚优AV解说"
+    },
+    {
       "unresolved_jar": "./jar/XYQ.jar",
       "field": "sites",
       "key": "csp_pornhub"
@@ -1644,15 +1682,15 @@
       "status": "ok",
       "md5": "91eb942e44d1154447df4f91ed714488",
       "sha256": "4b7f62d48b5c295112c1dbacb8a3a2d152893e219a03d93c26806d40d5afa3cf",
-      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e.jar;md5;91eb942e44d1154447df4f91ed714488"
+      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
+      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar;md5;91eb942e44d1154447df4f91ed714488"
     },
     {
       "status": "ok",
       "md5": "dffec63fb83a2b31b8606bd4bf6bead9",
       "sha256": "0e622ce7b053bedfd476705c2883b608344117c6beac9b3e0dfbea3868c17e2b",
-      "url": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
+      "url": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f-dffec63f.jar",
+      "ref": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f-dffec63f.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
     },
     {
       "status": "ok",
@@ -1686,8 +1724,8 @@
       "status": "ok",
       "md5": "4b13c299ed9dfca65bc775507a7d0118",
       "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
-      "url": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
+      "url": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar",
+      "ref": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
     },
     {
       "status": "warning",
@@ -1701,6 +1739,12 @@
       "sha256": "2faba4b3cd0e91fb4bbcecf34259f17a0776666f9ba94415fe0bede881a059e8",
       "url": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar",
       "ref": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar;md5;6fb0aaec35994b1978b5f33646b344dd"
+    },
+    {
+      "status": "warning",
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "url": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
+      "ref": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar"
     },
     {
       "status": "ok",
@@ -1747,7 +1791,7 @@
       "ref": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     }
   ],
-  "jar_download_urls": 26,
+  "jar_download_urls": 27,
   "jar_equivalents": [
     {
       "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
@@ -1760,7 +1804,7 @@
       "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
       "primary": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
       "alternatives": [
-        "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
+        "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
       ]
     },
     {
@@ -1918,15 +1962,27 @@
     },
     {
       "field": "sites",
+      "removed_duplicate": "色猫"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "淫水机资源站"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "zp066"
+    },
+    {
+      "field": "sites",
       "removed_duplicate": "美少女"
     },
     {
       "field": "sites",
-      "removed_duplicate": "鲨鱼"
+      "removed_duplicate": "乐播"
     },
     {
       "field": "sites",
-      "removed_duplicate": "性爱"
+      "removed_duplicate": "探探"
     },
     {
       "field": "sites",
@@ -1934,11 +1990,23 @@
     },
     {
       "field": "sites",
-      "removed_duplicate": "src_lbapi9"
+      "removed_duplicate": "91麻豆"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "src_naixxzy"
     },
     {
       "field": "sites",
       "removed_duplicate": "src_fhapi92"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "美少女"
+    },
+    {
+      "field": "sites",
+      "removed_duplicate": "性爱"
     },
     {
       "field": "sites",
@@ -1997,10 +2065,32 @@
       "removed_duplicate": "cms_51"
     }
   ],
-  "quarantined_count": 38,
+  "quarantined_count": 40,
+  "provider_backups": 172,
+  "provider_counts": {
+    "森林": 5,
+    "优质": 4,
+    "360": 4,
+    "无尽": 8,
+    "光速": 5,
+    "如意": 3,
+    "暴风": 4,
+    "极速": 4,
+    "索尼": 4,
+    "量子": 6,
+    "新浪": 4,
+    "百度": 6,
+    "红牛": 6,
+    "虎牙": 5,
+    "豪华": 6,
+    "闪电": 8,
+    "非凡": 7,
+    "卧龙": 2,
+    "快看": 1
+  },
   "deduplicated_by_field": {
-    "lives": 67,
-    "sites": 91,
+    "lives": 68,
+    "sites": 67,
     "parses": 71,
     "flags": 68,
     "ijk": 2,
@@ -2008,22 +2098,22 @@
     "doh": 15,
     "proxy": 28,
     "hosts": 15,
-    "rules": 50,
+    "rules": 49,
     "headers": 0
   },
   "retained_by_field": {
-    "lives": 188,
-    "sites": 620,
-    "parses": 271,
+    "lives": 183,
+    "sites": 467,
+    "parses": 290,
     "flags": 92,
     "ijk": 2,
     "ads": 72,
     "doh": 11,
     "proxy": 44,
     "hosts": 14,
-    "rules": 42,
+    "rules": 44,
     "headers": 1
   },
-  "version": "6.1-direct",
-  "output_sha256": "774c0afa018862058bf2be1a23f54b12e5bead00a36b9f5190c0f975e8ccc46b"
+  "version": "8.0-provider",
+  "output_sha256": "23a1349e2a2a6dd443b7164c8b80fb1ba2c6897c324d446fae74094cac5d0f94"
 }
