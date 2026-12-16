@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'merge.py'
+      - 'dedup_sites.py'
       - 'test_autofix.py'
       - 'clean_rules.py'
       - 'multi_filter.py'
@@ -32,7 +33,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check Python syntax
-        run: python -m py_compile merge.py clean_rules.py multi_filter.py
+        run: python -m py_compile dedup_sites.py merge.py clean_rules.py multi_filter.py
       - name: Regression tests
         run: python -m unittest -v test_autofix
       - name: Merge URLs and manually uploaded JSON
@@ -45,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add merged.json merge_report.json quarantine.json
+          git add merged.json merge_report.json quarantine.json backup_sites.json
           if git diff --cached --quiet; then
             echo "No changes in merged.json"
           else
