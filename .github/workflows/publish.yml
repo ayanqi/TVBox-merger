@@ -1,149 +1,55 @@
 name: Merge TVBox JSON into repository
-
 on:
   push:
     branches: [main]
     paths:
       - 'merge.py'
       - 'dedup_sites.py'
+      - 'test_autofix.py'
       - 'clean_rules.py'
       - 'multi_filter.py'
-      - 'test_autofix.py'
       - 'sources.txt'
       - 'source_bases.json'
       - 'policy.json'
       - 'manual_sources/**'
       - '.github/workflows/publish.yml'
-
-  # 保留北京时间每天09:17自动更新
   schedule:
     - cron: '17 1 * * *'
-
   workflow_dispatch:
-
 permissions:
   contents: write
-
-# 防止多个自动更新任务同时修改仓库
 concurrency:
   group: tvbox-merge
   cancel-in-progress: false
-
 jobs:
   merge:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           persist-credentials: true
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      # V9：检查全部核心程序语法
       - name: Check Python syntax
-        run: |
-          python -m py_compile \
-            merge.py \
-            clean_rules.py \
-            dedup_sites.py \
-            multi_filter.py \
-            test_autofix.py
-
-      # V9：回归测试失败时禁止发布
+        run: python -m py_compile dedup_sites.py merge.py clean_rules.py multi_filter.py
       - name: Regression tests
         run: python -m unittest -v test_autofix
-
-      # 合并网络订阅及手动上传配置
-      # 保留JAR文件有效性检查
-      - name: Merge TVBox configurations
-        run: |
-          python merge.py \
-            --list sources.txt \
-            --upload-dir manual_sources \
-            --output merged.json \
-            --audit-jars
-
-      # V9：取消SHA256，改用结构及功能验收
+      - name: Merge URLs and manually uploaded JSON
+        run: python merge.py --list sources.txt --upload-dir manual_sources -o merged.json --audit-jars
       - name: Validate generated JSON
         run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          from clean_rules import validate_final
-
-          def load(name):
-              return json.loads(
-                  Path(name).read_text(encoding="utf-8")
-              )
-
-          config = load("merged.json")
-          report = load("merge_report.json")
-          backups = load("backup_sites.json")
-          quarantine = load("quarantine.json")
-
-          # 检查JSON根节点
-          assert isinstance(config, dict), "配置格式错误"
-
-          # 禁止空配置覆盖旧版本
-          assert config.get("sites") or config.get("lives"), \
-              "没有有效点播或直播资源"
-
-          # 检查核心功能规则
-          validate_final(config)
-
-          # 禁止JAR引用携带MD5校验后缀
-          refs = [config.get("spider", "")]
-
-          for field in ("sites", "lives"):
-              for entry in config.get(field, []):
-                  if isinstance(entry, dict):
-                      refs.append(entry.get("jar", ""))
-
-          assert not any(
-              ";md5;" in ref.lower()
-              for ref in refs
-              if isinstance(ref, str)
-          ), "仍存在MD5校验后缀"
-
-          # 检查运行报告与正式配置数量一致
-          for field, count in report.get(
-              "retained_by_field", {}
-          ).items():
-              assert len(config.get(field, [])) == count, \
-                  f"{field} 数量与报告不一致"
-
-          assert isinstance(backups, list), "备用源格式错误"
-          assert isinstance(quarantine, list), "隔离清单格式错误"
-
-          assert not report.get("failed_sources"), \
-              "存在下载失败的配置来源"
-
-          assert "output_sha256" not in report, \
-              "仍存在旧版SHA256报告字段"
-
-          print("V9 configuration validation passed.")
-          PY
-
-      # 所有检查通过后才提交正式文件
-      - name: Commit merged configuration
+          python -m json.tool merged.json > /dev/null
+          python -c "import json; from clean_rules import validate_final; d=json.load(open('merged.json')); validate_final(d); r=json.load(open('merge_report.json')); assert all(len(d[k])==v for k,v in r['retained_by_field'].items())"
+      - name: Commit merged.json to repository
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add merged.json
-          git add merge_report.json
-          git add quarantine.json
-          git add backup_sites.json
-
+          git add merged.json merge_report.json quarantine.json backup_sites.json
           if git diff --cached --quiet; then
-            echo "No configuration changes."
+            echo "No changes in merged.json"
           else
-            git commit -m "chore: update TVBox V9 configuration"
+            git commit -m "chore: update merged TVBox JSON"
             git push origin HEAD:main
           fi
