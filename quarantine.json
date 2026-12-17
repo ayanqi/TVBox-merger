@@ -14,7 +14,18 @@
   },
   {
     "field": "sites",
-    "reason": "not ZIP/JAR",
+    "reason": "child safety",
+    "entry": {
+      "key": "py_rolizxwnoble",
+      "name": "乱伦仓库[py]",
+      "type": 3,
+      "api": "https://clun.top/js/ss/rolizxwnoble.py",
+      "ext": {}
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "child safety",
     "entry": {
       "key": "csp_xBPQ_超清",
       "name": "香蕉超清",
@@ -26,47 +37,7 @@
   },
   {
     "field": "sites",
-    "reason": "not ZIP/JAR",
-    "entry": {
-      "key": "csp_xBPQ_聚优AV解说",
-      "name": "聚优AV解说",
-      "type": 3,
-      "api": "csp_xBPQ",
-      "ext": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
-      "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "not ZIP/JAR",
-    "entry": {
-      "key": "csp_pornhub",
-      "name": "Pornhub",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "jar": "https://clun.top/jar/XYQ.jar",
-      "ext": "https://clun.top/json/pornhub.json",
-      "style": {
-        "type": "rect",
-        "ratio": 1.6,
-        "proxy": "proxy"
-      }
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "not ZIP/JAR",
-    "entry": {
-      "key": "csp_Netflav",
-      "name": "Netflav",
-      "type": 3,
-      "api": "csp_Netflav",
-      "jar": "https://clun.top/jar/netflav.jar"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "suspect EXT URL ending in null",
+    "reason": "EXT URL ends with null",
     "entry": {
       "key": "MTV",
       "name": "🎧┃明星┃MV",
@@ -86,7 +57,7 @@
   },
   {
     "field": "sites",
-    "reason": "suspect EXT URL ending in null",
+    "reason": "EXT URL ends with null",
     "entry": {
       "key": "csp_少儿",
       "name": "📚┃少儿┃教育",
@@ -106,7 +77,7 @@
   },
   {
     "field": "sites",
-    "reason": "suspect EXT URL ending in null",
+    "reason": "EXT URL ends with null",
     "entry": {
       "key": "csp_小学",
       "name": "📚┃小学┃课堂",
@@ -126,7 +97,7 @@
   },
   {
     "field": "sites",
-    "reason": "suspect EXT URL ending in null",
+    "reason": "EXT URL ends with null",
     "entry": {
       "key": "csp_初中",
       "name": "📚┃初中┃课堂",
@@ -146,7 +117,7 @@
   },
   {
     "field": "sites",
-    "reason": "suspect EXT URL ending in null",
+    "reason": "EXT URL ends with null",
     "entry": {
       "key": "csp_高中",
       "name": "📚┃高中┃课堂",
@@ -166,34 +137,40 @@
   },
   {
     "field": "sites",
-    "reason": "HTTP Error 404: Not Found",
+    "reason": "child safety",
     "entry": {
-      "key": "drpy_js_18av",
-      "name": "18av[DRPY18]",
-      "type": 3,
-      "api": "https://pettryi.github.io/yingshicang/adult-assets/8c030f6aa4e0.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://pettryi.github.io/yingshicang/adult-assets/55e3c4cae193.js",
-      "jar": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar"
+      "key": "爱豆传媒",
+      "name": "🔞爱豆传媒",
+      "type": 1,
+      "api": "https://rourou.co/api.php/provide/vod/",
+      "jar": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+      "ext": {
+        "主页url": "https://rourou.co/",
+        "直接播放": "1",
+        "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
+        "数组": "class=\"myui-vodlist__box\">&&</div>",
+        "图片": "data-original=\"&&\"",
+        "标题": "title=\"&&\"",
+        "链接": "href=\"&&\"",
+        "分类url": "https://rourou.co/index.php/vod/type/id/{cateId}/page/{carePg}.html",
+        "分类": "麻豆视频$1#中文字幕$2#日本无码$3#日本有码$4#童颜巨乳$5#校园萝莉$6#女优明星$7#角色扮演$8#制服诱惑$9#强奸乱伦$31#AI换脸$32#黑料泄密$33#主播直播$34#国产精品$35#探花视频$36#女同性恋$37#SM调教$38#人妻熟女$40"
+      }
     }
   },
   {
     "field": "sites",
-    "reason": "HTTP Error 404: Not Found",
+    "reason": "child safety",
     "entry": {
-      "key": "drpy_js_18av_2",
-      "name": "18av[DRPY18]",
+      "key": "py_rolizxwnoble",
+      "name": "乱伦仓库[py]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JS/lib/drpy.min.js",
-      "ext": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JS/js/18av.js",
-      "jar": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar"
+      "api": "https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rolizxwnoble.py",
+      "ext": ""
     }
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./lib/XBPQ.jar', './js/py/花都.json']",
     "entry": {
       "key": "花都",
       "name": "花都影视",
@@ -209,7 +186,166 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./js/py/aowuplugin/xhamster.py']",
+    "entry": {
+      "key": "py_Phub",
+      "name": "Pronhub(T3)",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "api": "./js/py/aowuplugin/xhamster.py",
+      "order_num": 5,
+      "ext": ""
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/aowuplugin/py_4K数逼毛.py']",
+    "entry": {
+      "key": "py_数逼毛",
+      "name": "py_4K数逼毛(T3)",
+      "type": 3,
+      "api": "./js/py/aowuplugin/py_4K数逼毛.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/51吸瓜.py']",
+    "entry": {
+      "key": "py_51吸瓜",
+      "name": "51吸瓜(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/51吸瓜.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/DSYS.py']",
+    "entry": {
+      "key": "py_DSYS",
+      "name": "DSYS(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/DSYS.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/Miss.py']",
+    "entry": {
+      "key": "py_Miss",
+      "name": "Miss(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Miss.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/Phb.py']",
+    "entry": {
+      "key": "py_Phb",
+      "name": "Phb(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Phb.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/Xhm.py']",
+    "entry": {
+      "key": "py_Xhm",
+      "name": "Xhm(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Xhm.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/Xvd.py']",
+    "entry": {
+      "key": "py_Xvd",
+      "name": "Xvd(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/Xvd.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/lavAPP.py']",
+    "entry": {
+      "key": "py_lav",
+      "name": "lav(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/lavAPP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/推特APP.py']",
+    "entry": {
+      "key": "py_推特",
+      "name": "推特(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/推特APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/小红薯APP.py']",
+    "entry": {
+      "key": "py_小红薯",
+      "name": "小红薯(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/小红薯APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/小浴火社APP.py']",
+    "entry": {
+      "key": "py_浴火社",
+      "name": "浴火社(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/小浴火社APP.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/吃瓜.py']",
+    "entry": {
+      "key": "py_吃瓜",
+      "name": "吃瓜(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/吃瓜.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/花都.py']",
+    "entry": {
+      "key": "py_花都",
+      "name": "花都(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/花都.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./js/py/plugin/adult/香蕉.py']",
+    "entry": {
+      "key": "py_香蕉",
+      "name": "香蕉(T3)",
+      "type": 3,
+      "api": "./js/py/plugin/adult/香蕉.py"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./lib/tokenm.json', './pg.jar']",
     "entry": {
       "key": "TGYunPan18pan",
       "name": "TG|涩涩",
@@ -231,7 +367,22 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./aowuplugin/py_色播聚合.py']",
+    "entry": {
+      "key": "py_色播聚合",
+      "name": "py_色播聚合(T3)",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "api": "./aowuplugin/py_色播聚合.py",
+      "order_num": 5,
+      "ext": ""
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "missing local dependency: ['./jar/XBPQ.jar', './js/py/百万.json']",
     "entry": {
       "key": "百万破解AV",
       "name": "百万破解",
@@ -248,7 +399,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./lib/XBPQ.jar', './js/py/pronlulu.json']",
     "entry": {
       "key": "pronlulu",
       "name": "pronlulu",
@@ -261,7 +412,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "玩偶",
       "name": "玩偶姐姐",
@@ -279,7 +430,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "Zuise",
       "name": "最色",
@@ -295,7 +446,7 @@
   },
   {
     "field": "sites",
-    "reason": "not ZIP/JAR",
+    "reason": "child safety",
     "entry": {
       "key": "csp_xBPQ_超清",
       "name": "香蕉超清",
@@ -310,22 +461,7 @@
   },
   {
     "field": "sites",
-    "reason": "not ZIP/JAR",
-    "entry": {
-      "key": "csp_xBPQ_聚优AV解说",
-      "name": "聚优AV解说",
-      "type": 3,
-      "api": "csp_xBPQ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
-      "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./jar/XYQ.jar', './json/pornhub.json']",
     "entry": {
       "key": "csp_pornhub",
       "name": "Pornhub",
@@ -345,7 +481,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "MissAV",
       "name": "MissAV",
@@ -364,7 +500,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "Hanime",
       "name": "Hanime",
@@ -383,7 +519,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "18AV",
       "name": "18AV",
@@ -402,7 +538,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "Jable",
       "name": "Jable",
@@ -421,7 +557,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "csp_JavBus",
       "name": "JavBus",
@@ -437,7 +573,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./pg.jar']",
     "entry": {
       "key": "csp_JavDb",
       "name": "JavDb",
@@ -453,7 +589,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./jar/netflav.jar']",
     "entry": {
       "key": "csp_Netflav",
       "name": "Netflav",
@@ -470,7 +606,7 @@
   },
   {
     "field": "sites",
-    "reason": "unresolved local JAR",
+    "reason": "missing local dependency: ['./lib/XBPQ.jar', './js/py/kisd.json']",
     "entry": {
       "key": "kissavtv.com",
       "name": "kissav",
@@ -494,225 +630,39 @@
     }
   },
   {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/aowuplugin/xhamster.py"
-    ],
+    "field": "parses",
+    "reason": "child safety",
     "entry": {
-      "key": "py_Phub",
-      "name": "Pronhub(T3)",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "./js/py/aowuplugin/xhamster.py",
-      "order_num": 5,
-      "ext": ""
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/aowuplugin/py_4K数逼毛.py"
-    ],
-    "entry": {
-      "key": "py_数逼毛",
-      "name": "py_4K数逼毛(T3)",
-      "type": 3,
-      "api": "./js/py/aowuplugin/py_4K数逼毛.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/51吸瓜.py"
-    ],
-    "entry": {
-      "key": "py_51吸瓜",
-      "name": "51吸瓜(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/51吸瓜.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/DSYS.py"
-    ],
-    "entry": {
-      "key": "py_DSYS",
-      "name": "DSYS(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/DSYS.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/Miss.py"
-    ],
-    "entry": {
-      "key": "py_Miss",
-      "name": "Miss(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Miss.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/Phb.py"
-    ],
-    "entry": {
-      "key": "py_Phb",
-      "name": "Phb(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Phb.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/Xhm.py"
-    ],
-    "entry": {
-      "key": "py_Xhm",
-      "name": "Xhm(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Xhm.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/Xvd.py"
-    ],
-    "entry": {
-      "key": "py_Xvd",
-      "name": "Xvd(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/Xvd.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/lavAPP.py"
-    ],
-    "entry": {
-      "key": "py_lav",
-      "name": "lav(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/lavAPP.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/推特APP.py"
-    ],
-    "entry": {
-      "key": "py_推特",
-      "name": "推特(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/推特APP.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/小红薯APP.py"
-    ],
-    "entry": {
-      "key": "py_小红薯",
-      "name": "小红薯(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/小红薯APP.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/小浴火社APP.py"
-    ],
-    "entry": {
-      "key": "py_浴火社",
-      "name": "浴火社(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/小浴火社APP.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/吃瓜.py"
-    ],
-    "entry": {
-      "key": "py_吃瓜",
-      "name": "吃瓜(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/吃瓜.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/花都.py"
-    ],
-    "entry": {
-      "key": "py_花都",
-      "name": "花都(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/花都.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./js/py/plugin/adult/香蕉.py"
-    ],
-    "entry": {
-      "key": "py_香蕉",
-      "name": "香蕉(T3)",
-      "type": 3,
-      "api": "./js/py/plugin/adult/香蕉.py"
-    }
-  },
-  {
-    "field": "sites",
-    "reason": "missing relative dependency",
-    "paths": [
-      "./aowuplugin/py_色播聚合.py"
-    ],
-    "entry": {
-      "key": "py_色播聚合",
-      "name": "py_色播聚合(T3)",
-      "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "api": "./aowuplugin/py_色播聚合.py",
-      "order_num": 5,
-      "ext": ""
+      "name": "萝莉",
+      "type": 1,
+      "url": "http://chaloli.cn/home/api?type=ys&uid=1&key=ekloswzABCGHKLOT58&url=",
+      "ext": {
+        "flag": [
+          "rx",
+          "ltnb",
+          "renrenmi",
+          "rongxing",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "youku",
+          "优酷",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "xigua",
+          "CL4K",
+          "西瓜"
+        ]
+      }
     }
   }
 ]

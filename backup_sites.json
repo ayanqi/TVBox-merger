@@ -1,6 +1,88 @@
 [
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "*美少女资源",
+      "name": "🔞美少女资源",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "💞美少女资源💞",
+      "name": "💞美少女资源💞",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "msnii.com",
+      "name": "成人46",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "pwd_袜子",
+      "name": "袜子",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "*美少女",
+      "name": "*美少女",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "*美少女资源",
+      "name": "*美少女资源",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
     "primary": "美少女",
     "entry": {
       "key": "美少女",
@@ -11,7 +93,32 @@
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "美少女",
+      "name": "少女 | 采集",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
+    "primary": "美少女",
+    "entry": {
+      "key": "美少女",
+      "name": "美少女",
+      "type": 0,
+      "api": "https://www.msnii.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.msnii.com/api/xml.php",
     "primary": "美少女",
     "entry": {
       "key": "美少女",
@@ -24,8 +131,74 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "*淫水机资源",
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
+    "entry": {
+      "key": "*淫水机资源",
+      "name": "🔞淫水机",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
+    "entry": {
+      "key": "💞淫水机资源💞",
+      "name": "💞淫水机资源💞",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
+    "entry": {
+      "key": "*淫水机资源",
+      "name": "*淫水机资源",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
+    "entry": {
+      "key": "xrbsp.com",
+      "name": "成人66",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/xml.php",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
+    "entry": {
+      "key": "淫水机资源站",
+      "name": "水机 | 采集",
+      "type": 0,
+      "api": "https://www.xrbsp.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.xrbsp.com/api/xml.php",
+    "primary": "*饮水机",
     "entry": {
       "key": "淫水机资源站",
       "name": "水机资源",
@@ -37,8 +210,36 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "zp024",
+    "field": "sites",
+    "group": "bttcj.com/inc/sapi.php",
+    "primary": "bttcj.com",
+    "entry": {
+      "key": "zp024",
+      "name": "🔞BT天堂-伦理",
+      "type": 0,
+      "api": "http://bttcj.com/inc/sapi.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "bttcj.com/inc/sapi.php",
+    "primary": "bttcj.com",
+    "entry": {
+      "key": "💞博天堂💞",
+      "name": "💞博天堂💞",
+      "type": 0,
+      "api": "http://bttcj.com/inc/sapi.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "bttcj.com/inc/sapi.php",
+    "primary": "bttcj.com",
     "entry": {
       "key": "bttcj",
       "name": "*博天堂",
@@ -51,8 +252,63 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞番号资源💞",
+    "field": "sites",
+    "group": "bttcj.com/inc/sapi.php",
+    "primary": "bttcj.com",
+    "entry": {
+      "key": "*天堂福利",
+      "name": "*天堂福利",
+      "type": 0,
+      "api": "http://bttcj.com/inc/sapi.php",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "bttcj.com/inc/sapi.php",
+    "primary": "bttcj.com",
+    "entry": {
+      "key": "*博天堂",
+      "name": "*博天堂",
+      "type": 0,
+      "api": "http://bttcj.com/inc/sapi.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "kkzy.me",
+    "primary": "kkzy.me",
+    "entry": {
+      "key": "*KK写真资源",
+      "name": "🔞KK写真资源-伦理",
+      "type": 1,
+      "api": "https://kkzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "kkzy.me",
+    "primary": "kkzy.me",
+    "entry": {
+      "key": "*KK写真资源",
+      "name": "*KK写真资源",
+      "type": 1,
+      "api": "https://kkzy.me/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
     "entry": {
       "key": "zp059",
       "name": "🔞番号资源",
@@ -64,8 +320,22 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞番号资源💞",
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "💞番号资源💞",
+      "name": "💞番号资源💞",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
     "entry": {
       "key": "番号资源",
       "name": "番号资源(卡切)",
@@ -76,8 +346,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞番号资源💞",
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
     "entry": {
       "key": "*9号资源",
       "name": "*9号资源",
@@ -89,8 +360,44 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞番号资源💞",
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "*番号资源",
+      "name": "*番号资源",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "*番号",
+      "name": "*番号",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "番号",
+      "name": "番号 | 采集",
+      "type": 1,
+      "api": "http://fhapi9.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
     "entry": {
       "key": "fhapi9.com",
       "name": "★废柴(直连)",
@@ -102,22 +409,45 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞番号资源💞",
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
     "entry": {
-      "key": "番号",
-      "name": "番号采集",
+      "key": "src_fhapi9",
+      "name": "番号资源",
+      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "src_fhapi92",
+      "name": "番号XML",
+      "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
+      "type": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fhapi9.com",
+    "primary": "番号",
+    "entry": {
+      "key": "cms_40",
+      "name": "番号资源站",
       "type": 1,
       "api": "http://fhapi9.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "proxy"
+      "filterable": 0
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞老鸭资源💞",
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
     "entry": {
       "key": "zp066",
       "name": "🔞花椒资源",
@@ -129,8 +459,35 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞老鸭资源💞",
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
+    "entry": {
+      "key": "💞老鸭资源💞",
+      "name": "💞老鸭资源💞",
+      "type": 1,
+      "api": "https://api.apilyzy.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
+    "entry": {
+      "key": "*老鸭资源",
+      "name": "*老鸭资源",
+      "type": 1,
+      "api": "https://api.apilyzy.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
     "entry": {
       "key": "*老鸭2",
       "name": "*老鸭2",
@@ -142,8 +499,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞老鸭资源💞",
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
     "entry": {
       "key": "*老鸭1",
       "name": "*老鸭1",
@@ -155,8 +513,20 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞老鸭资源💞",
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
+    "entry": {
+      "key": "zp066",
+      "name": "花椒 | 采集",
+      "type": 0,
+      "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
     "entry": {
       "key": "zp066",
       "name": "花椒采集",
@@ -169,8 +539,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞老鸭资源💞",
+    "field": "sites",
+    "group": "api.apilyzy.com",
+    "primary": "api.apilyzy.com",
     "entry": {
       "key": "老鸭资源采集1",
       "name": "老鸭资源采集1",
@@ -182,8 +553,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*乐播资源",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
     "entry": {
       "key": "zp100",
       "name": "🔞乐播",
@@ -195,8 +567,36 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*乐播资源",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "*乐播资源",
+      "name": "🔞乐播资源",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "💞乐播资源💞",
+      "name": "💞乐播资源💞",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
     "entry": {
       "key": "(18+)乐播",
       "name": "(18+)乐播",
@@ -208,8 +608,44 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*乐播资源",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "*乐播",
+      "name": "*乐播",
+      "type": 0,
+      "api": "https://lbapi9.com/api.php/provide/vod/at/xml"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "*乐播资源",
+      "name": "*乐播资源",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "乐播",
+      "name": "乐播 | 采集",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
     "entry": {
       "key": "lbapi9.com",
       "name": "成人26",
@@ -224,8 +660,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*乐播资源",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
     "entry": {
       "key": "lebozy.com",
       "name": "💕乐播(直连)",
@@ -237,8 +674,20 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*乐播资源",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "src_lbapi9",
+      "name": "乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
     "entry": {
       "key": "乐播",
       "name": "乐播采集",
@@ -251,8 +700,113 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "zp123",
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "乐播1",
+      "name": "乐播1",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapi9.com",
+    "primary": "lbapi9.com",
+    "entry": {
+      "key": "cms_27",
+      "name": "乐播资源站",
+      "type": 1,
+      "api": "https://lbapi9.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "zp123",
+      "name": "🔞色猫资源（慢）",
+      "type": 0,
+      "api": "https://api.maozyapi.com/inc/api.php/provide/vod/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "Sm",
+      "name": "Sm",
+      "type": 0,
+      "api": "https://api.maozyapi.com/inc/api.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "💞色猫资源💞",
+      "name": "💞色猫资源💞",
+      "type": 1,
+      "api": "https://api.maozyapi.com/inc/apijson_vod.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "(18+)S猫资源",
+      "name": "(18+)S猫资源",
+      "type": 0,
+      "api": "https://api.maozyapi.com/inc/api.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "*Sm",
+      "name": "*Sm",
+      "type": 0,
+      "api": "https://api.maozyapi.com/inc/api.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "*色猫资源",
+      "name": "*色猫资源",
+      "type": 1,
+      "api": "https://api.maozyapi.com/inc/apijson_vod.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
     "entry": {
       "key": "maozyapi",
       "name": "*色猫",
@@ -265,8 +819,32 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞探探资源💞",
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "色猫",
+      "name": "色猫2 | 采集",
+      "type": 1,
+      "api": "https://api.maozyapi.com/inc/apijson_vod.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.maozyapi.com",
+    "primary": "api.maozyapi.com",
+    "entry": {
+      "key": "色猫",
+      "name": "色猫2",
+      "type": 1,
+      "api": "https://api.maozyapi.com/inc/apijson_vod.php",
+      "ext": "proxy"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
     "entry": {
       "key": "zp137",
       "name": "🔞探探资源（慢）",
@@ -279,8 +857,22 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞探探资源💞",
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
+    "entry": {
+      "key": "💞探探资源💞",
+      "name": "💞探探资源💞",
+      "type": 1,
+      "api": "https://apittzy.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
     "entry": {
       "key": "探探资源",
       "name": "探探资源(切)",
@@ -291,8 +883,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞探探资源💞",
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
     "entry": {
       "key": "*探探",
       "name": "*探探",
@@ -302,8 +895,33 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞探探资源💞",
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
+    "entry": {
+      "key": "*探探资源",
+      "name": "*探探资源",
+      "type": 1,
+      "api": "https://apittzy.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
+    "entry": {
+      "key": "探探",
+      "name": "探探 | 采集",
+      "type": 1,
+      "api": "https://apittzy.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
     "entry": {
       "key": "探探",
       "name": "探探采集",
@@ -315,8 +933,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "💞探探资源💞",
+    "field": "sites",
+    "group": "apittzy.com",
+    "primary": "apittzy.com",
     "entry": {
       "key": "探探资源1",
       "name": "探探资源1",
@@ -328,7 +947,47 @@
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "wmcj8.com/inc/sapi.php",
+    "primary": "wmcj8.com",
+    "entry": {
+      "key": "wmcj8",
+      "name": "wmcj8(切)",
+      "type": 0,
+      "api": "http://wmcj8.com/inc/sapi.php",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "wmcj8.com/inc/sapi.php",
+    "primary": "wmcj8.com",
+    "entry": {
+      "key": "*环亚资源",
+      "name": "*环亚资源",
+      "type": 0,
+      "api": "http://wmcj8.com/inc/sapi.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.feifei67.com",
+    "primary": "feifei67.com",
+    "entry": {
+      "key": "*CK资源",
+      "name": "*CK资源",
+      "type": 1,
+      "api": "http://www.feifei67.com/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "dadiapi.com/api.php",
     "primary": "cms_28",
     "entry": {
       "key": "💞大地资源💞",
@@ -340,8 +999,85 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "💞香奶儿资源💞",
+    "field": "sites",
+    "group": "dadiapi.com/api.php",
+    "primary": "cms_28",
+    "entry": {
+      "key": "dadiapi.com",
+      "name": "成人09",
+      "type": 0,
+      "api": "http://dadiapi.com/api.php",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
+    "entry": {
+      "key": "💞香奶儿资源💞",
+      "name": "💞香奶儿资源💞",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
+    "entry": {
+      "key": "gdlsE",
+      "name": "香奶儿资源",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
+    "entry": {
+      "key": "*香奶儿",
+      "name": "*香奶儿",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
+    "entry": {
+      "key": "*香奶儿资源",
+      "name": "*香奶儿资源",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
+    "entry": {
+      "key": "香奶儿资源站",
+      "name": "香奶 | 采集",
+      "type": 0,
+      "api": "https://www.gdlsp.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.gdlsp.com/api/xml.php",
+    "primary": "gdlsp.com",
     "entry": {
       "key": "香奶儿资源站",
       "name": "香奶资源",
@@ -353,32 +1089,94 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "api.maozyapi.com",
+    "field": "sites",
+    "group": "cjmygzy.com/inc/sapi.php?ac=videolist",
+    "primary": "cjmygzy.com",
     "entry": {
-      "key": "色猫",
-      "name": "色猫2",
-      "type": 1,
-      "api": "https://api.maozyapi.com/inc/apijson_vod.php",
-      "ext": "proxy"
+      "key": "*狼少年",
+      "name": "*狼少年",
+      "type": 0,
+      "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
+      "searchable": 0,
+      "quickSearch": 0
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "💞白嫖资源💞",
+    "field": "sites",
+    "group": "cjmygzy.com/inc/sapi.php?ac=videolist",
+    "primary": "cjmygzy.com",
     "entry": {
-      "key": "白嫖",
-      "name": "白嫖采集",
+      "key": "*狼少年",
+      "name": "*狼少年",
+      "type": 0,
+      "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.kxgav.com/api/xml.php",
+    "primary": "白嫖",
+    "entry": {
+      "key": "💞白嫖资源💞",
+      "name": "💞白嫖资源💞",
       "type": 0,
       "api": "https://www.kxgav.com/api/xml.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "proxy"
+      "searchable": 0,
+      "quickSearch": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "www.kxgav.com/api/xml.php",
+    "primary": "白嫖",
+    "entry": {
+      "key": "kxgav.com",
+      "name": "成人44",
+      "type": 0,
+      "api": "https://www.kxgav.com/api/xml.php",
+      "quickSearch": 1,
+      "searchable": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.kxgav.com/api/xml.php",
+    "primary": "白嫖",
+    "entry": {
+      "key": "*白嫖",
+      "name": "*白嫖",
+      "type": 0,
+      "api": "https://www.kxgav.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.kxgav.com/api/xml.php",
+    "primary": "白嫖",
+    "entry": {
+      "key": "*白嫖资源",
+      "name": "*白嫖资源",
+      "type": 0,
+      "api": "https://www.kxgav.com/api/xml.php",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.kxgav.com/api/xml.php",
+    "primary": "白嫖",
+    "entry": {
+      "key": "白嫖",
+      "name": "白嫖 | 采集",
+      "type": 0,
+      "api": "https://www.kxgav.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapiby.com",
     "primary": "Aivin1",
     "entry": {
       "key": "*AIvin",
@@ -388,7 +1186,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "lbapiby.com",
+    "primary": "Aivin1",
+    "entry": {
+      "key": "AIvin",
+      "name": "AIvin | 采集",
+      "type": 0,
+      "api": "http://lbapiby.com/api.php/provide/vod/at/xml"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "lbapiby.com",
     "primary": "Aivin1",
     "entry": {
       "key": "AIvin",
@@ -399,7 +1209,176 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "mygzycj.com/api.php",
+    "primary": "JAV名优",
+    "entry": {
+      "key": "(18+)JAV名优",
+      "name": "(18+)JAV名优",
+      "type": 0,
+      "api": "http://mygzycj.com/api.php?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "mygzycj.com/api.php",
+    "primary": "JAV名优",
+    "entry": {
+      "key": "*JAV名优",
+      "name": "*JAV名优",
+      "type": 0,
+      "api": "http://mygzycj.com/api.php?ac=list"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "secj8.com/inc/sapi.php?ac=videolist",
+    "primary": "(18+)SS资源",
+    "entry": {
+      "key": "*色色资源",
+      "name": "*色色资源",
+      "type": 0,
+      "api": "http://secj8.com/inc/sapi.php?ac=videolist",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+    "primary": "sdszyapi.com",
+    "entry": {
+      "key": "*色屌丝资源",
+      "name": "🔞*色屌丝资源",
+      "type": 0,
+      "api": "http://sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+    "primary": "sdszyapi.com",
+    "entry": {
+      "key": "*色屌丝资源",
+      "name": "*色屌丝资源",
+      "type": 0,
+      "api": "http://sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+    "primary": "sdszyapi.com",
+    "entry": {
+      "key": "💞色屌丝资源💞",
+      "name": "💞色屌丝资源💞",
+      "type": 0,
+      "api": "http://sdszyapi.com/home/cjapi/asbb/mc10/vod/xml",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+    "primary": "caiji25.com",
+    "entry": {
+      "key": "*咪咪资源",
+      "name": "🔞咪咪资源",
+      "type": 0,
+      "api": "http://www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+    "primary": "caiji25.com",
+    "entry": {
+      "key": "*咪咪资源",
+      "name": "*咪咪资源",
+      "type": 0,
+      "api": "http://www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+    "primary": "caiji25.com",
+    "entry": {
+      "key": "咪咪资源",
+      "name": "咪咪资源(切)",
+      "type": 0,
+      "api": "http://www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+      "searchable": 1,
+      "quickSearch": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+    "primary": "caiji25.com",
+    "entry": {
+      "key": "💞咪咪资源💞",
+      "name": "💞咪咪资源💞",
+      "type": 0,
+      "api": "http://www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "99zy.pw",
+    "primary": "99zy.pw",
+    "entry": {
+      "key": "💞99资源💞",
+      "name": "💞99资源💞",
+      "type": 1,
+      "api": "http://99zy.pw/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "99zy.pw",
+    "primary": "99zy.pw",
+    "entry": {
+      "key": "*99",
+      "name": "*99",
+      "type": 1,
+      "api": "http://99zy.pw/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "99zy.pw",
+    "primary": "99zy.pw",
+    "entry": {
+      "key": "*99资源",
+      "name": "*99资源",
+      "type": 1,
+      "api": "http://99zy.pw/api.php/provide/vod/",
+      "searchable": 0,
+      "quickSearch": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "91md.me",
     "primary": "麻豆视频",
     "entry": {
       "key": "91md.me",
@@ -412,7 +1391,33 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "91md.me",
+    "primary": "麻豆视频",
+    "entry": {
+      "key": "麻豆视频",
+      "name": "麻豆 | 采集",
+      "type": 1,
+      "api": "https://91md.me/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "91md.me",
+    "primary": "麻豆视频",
+    "entry": {
+      "key": "麻豆视频",
+      "name": "麻豆 | 采集",
+      "type": 1,
+      "api": "https://91md.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "91md.me",
     "primary": "麻豆视频",
     "entry": {
       "name": "91麻豆",
@@ -432,21 +1437,55 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "91md.me",
     "primary": "麻豆视频",
     "entry": {
-      "key": "麻豆视频",
-      "name": "麻豆视频",
+      "key": "src_91md",
+      "name": "91麻豆",
+      "api": "https://91md.me/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "91md.me",
+    "primary": "麻豆视频",
+    "entry": {
+      "key": "cms_51",
+      "name": "麻豆资源站",
       "type": 1,
       "api": "https://91md.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": "proxy"
+      "filterable": 0
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "www.pgxdy.com/api/xml.php",
+    "primary": "KpgxdyE",
+    "entry": {
+      "key": "*黄AV",
+      "name": "*黄AV",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.pgxdy.com/api/xml.php",
+    "primary": "KpgxdyE",
+    "entry": {
+      "key": "黄AV资源站",
+      "name": "AV | 采集",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/xml.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.pgxdy.com/api/xml.php",
     "primary": "KpgxdyE",
     "entry": {
       "key": "黄AV资源站",
@@ -459,7 +1498,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "www.jingpinx.com",
     "primary": "cms_x_2",
     "entry": {
       "key": "精品资源站",
@@ -469,7 +1509,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "www.jingpinx.com",
     "primary": "cms_x_2",
     "entry": {
       "key": "jingpinx.com",
@@ -482,7 +1523,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "www.jingpinx.com",
+    "primary": "cms_x_2",
+    "entry": {
+      "key": "src_jingpinx",
+      "name": "精品资源",
+      "api": "https://www.jingpinx.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.jingpinx.com",
     "primary": "cms_x_2",
     "entry": {
       "key": "精品资源站",
@@ -493,7 +1546,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.souavzy.vip",
     "primary": "AV资源",
     "entry": {
       "key": "souav",
@@ -504,7 +1558,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.souavzy.vip",
     "primary": "AV资源",
     "entry": {
       "key": "AV资源",
@@ -514,7 +1569,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.souavzy.vip",
+    "primary": "AV资源",
+    "entry": {
+      "key": "src_souavzy",
+      "name": "搜AV备用",
+      "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apidanaizi.com",
     "primary": "cms_x",
     "entry": {
       "key": "大奶子",
@@ -524,7 +1591,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "apidanaizi.com",
+    "primary": "cms_x",
+    "entry": {
+      "key": "src_apidanaizi",
+      "name": "大奶子资源",
+      "api": "https://apidanaizi.com/api.php/provide/vod",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apidanaizi.com",
     "primary": "cms_x",
     "entry": {
       "key": "大奶子",
@@ -540,8 +1619,20 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "色猫",
+    "field": "sites",
+    "group": "caiji.semaozy.net",
+    "primary": "色猫1",
+    "entry": {
+      "key": "色猫",
+      "name": "色猫 | 采集",
+      "type": 1,
+      "api": "https://caiji.semaozy.net/inc/apijson_vod.php"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "caiji.semaozy.net",
+    "primary": "色猫1",
     "entry": {
       "key": "色猫",
       "name": "色猫",
@@ -551,20 +1642,44 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "鲨鱼",
+    "field": "sites",
+    "group": "caiji.semaozy.net",
+    "primary": "色猫1",
     "entry": {
-      "key": "沙鱼",
-      "name": "沙鱼 | 采集",
+      "key": "cms_46",
+      "name": "色猫资源站",
       "type": 1,
-      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "api": "https://caiji.semaozy.net/inc/api.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "shayuapi.com",
+    "primary": "鲨鱼",
+    "entry": {
+      "key": "沙鱼",
+      "name": "沙鱼 | 采集",
+      "type": 1,
+      "api": "https://shayuapi.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "shayuapi.com",
+    "primary": "鲨鱼",
+    "entry": {
+      "key": "鲨鱼",
+      "name": "鲨鱼 | 采集",
+      "type": 1,
+      "api": "https://shayuapi.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "shayuapi.com",
     "primary": "鲨鱼",
     "entry": {
       "key": "shayuapi.com",
@@ -580,7 +1695,44 @@
     }
   },
   {
-    "provider": "other",
+    "field": "sites",
+    "group": "shayuapi.com",
+    "primary": "鲨鱼",
+    "entry": {
+      "key": "src_shayuapi",
+      "name": "鲨鱼资源",
+      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "shayuapi.com",
+    "primary": "鲨鱼",
+    "entry": {
+      "key": "cms_50",
+      "name": "鲨鱼资源站",
+      "type": 1,
+      "api": "https://shayuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js",
+    "primary": "色播",
+    "entry": {
+      "key": "色播",
+      "name": "色播[js]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/fish2018/lib/main/js/dr_py/js/sebo.js"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "csp_XMVideo",
     "primary": "XMVideo",
     "entry": {
       "key": "XMVideo",
@@ -591,8 +1743,22 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "松视开通3",
+    "field": "sites",
+    "group": "csp_xBPQ",
+    "primary": "csp_xBPQ_聚优AV解说",
+    "entry": {
+      "key": "csp_xBPQ_聚优AV解说",
+      "name": "聚优AV解说",
+      "type": 3,
+      "api": "csp_xBPQ",
+      "ext": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExwRmRvQzB6bUdZek5GN1Ry.txt",
+      "jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.sexnguon.com",
+    "primary": "性爱",
     "entry": {
       "key": "松视开通3",
       "name": "松视3 | 采集",
@@ -601,19 +1767,97 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "*抖阴视频",
+    "field": "sites",
+    "group": "api.sexnguon.com",
+    "primary": "性爱",
     "entry": {
-      "key": "*抖阴视频",
-      "name": "*抖阴视频",
+      "key": "性爱",
+      "name": "性爱 | 采集",
       "type": 1,
-      "api": "https://www.888dav.com/api.php/provide/vod/",
+      "api": "https://api.sexnguon.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.sexnguon.com",
+    "primary": "性爱",
+    "entry": {
+      "key": "松视开通3",
+      "name": "松视3",
+      "type": 1,
+      "api": "https://api.sexnguon.com/api.php/provide/vod/",
+      "searchable": 0,
       "quickSearch": 0,
       "ext": "proxy"
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "www.888dav.com",
+    "primary": "*抖阴视频",
+    "entry": {
+      "key": "*抖阴视频",
+      "name": "*抖阴 | 采集",
+      "type": 1,
+      "api": "https://www.888dav.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "aosikazy.com",
+    "primary": "奥斯卡",
+    "entry": {
+      "key": "奥斯卡",
+      "name": "奥斯卡 | 采集",
+      "type": 1,
+      "api": "https://aosikazy.com/apiphp/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "aosikazy.com",
+    "primary": "奥斯卡",
+    "entry": {
+      "key": "奥斯卡",
+      "name": "奥斯卡 | 采集",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "aosikazy.com",
+    "primary": "奥斯卡",
+    "entry": {
+      "key": "奥斯卡资源网1",
+      "name": "奥斯卡资源网1",
+      "type": 1,
+      "api": "http://aosikazy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "aosikazy.com",
+    "primary": "奥斯卡",
+    "entry": {
+      "key": "cms_31",
+      "name": "奥斯卡资源站",
+      "type": 1,
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "dadiapi.com/apple_m3u8.php",
     "primary": "大地",
     "entry": {
       "key": "大地",
@@ -624,21 +1868,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.yikanapi.com",
     "primary": "易看",
     "entry": {
       "key": "易看",
-      "name": "易看采集",
+      "name": "易看 | 采集",
       "type": 1,
-      "api": "https://api.yikanapi.com/api.php/provide/vod/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "proxy"
+      "api": "https://api.yikanapi.com/api.php/provide/vod/"
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "www.afasu.com/api/xml.php",
     "primary": "小湿妹",
     "entry": {
       "key": "小湿妹",
@@ -648,7 +1890,8 @@
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "caiji.naichaapi.com",
     "primary": "奶茶",
     "entry": {
       "key": "奶茶",
@@ -658,11 +1901,34 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "apilj.com",
     "primary": "辣椒",
     "entry": {
       "key": "辣椒",
       "name": "辣椒 | 采集",
+      "type": 1,
+      "api": "https://apilj.com/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apilj.com",
+    "primary": "辣椒",
+    "entry": {
+      "key": "src_apilj",
+      "name": "辣椒资源",
+      "api": "https://apilj.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apilj.com",
+    "primary": "辣椒",
+    "entry": {
+      "key": "cms_48",
+      "name": "辣椒资源站",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/",
       "searchable": 1,
@@ -671,21 +1937,44 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "naixxzy.com",
     "primary": "奶香香",
     "entry": {
       "key": "奶香香",
-      "name": "奶香采集",
+      "name": "奶香 | 采集",
       "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1,
-      "ext": "proxy"
+      "api": "https://naixxzy.com/api.php/provide/vod/"
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "naixxzy.com",
+    "primary": "奶香香",
+    "entry": {
+      "key": "src_naixxzy",
+      "name": "奶香资源",
+      "api": "https://Naixxzy.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "naixxzy.com",
+    "primary": "奶香香",
+    "entry": {
+      "key": "cms_32",
+      "name": "奶香香资源站",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "155api.com",
     "primary": "155资源站",
     "entry": {
       "key": "155资源站",
@@ -695,7 +1984,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "155api.com",
+    "primary": "155资源站",
+    "entry": {
+      "key": "src_155api",
+      "name": "155资源",
+      "api": "https://155api.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "155api.com",
     "primary": "155资源站",
     "entry": {
       "key": "cms_155",
@@ -708,7 +2009,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "jkunzyapi.com",
     "primary": "鸡坤",
     "entry": {
       "key": "鸡坤",
@@ -718,7 +2020,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "jkunzyapi.com",
     "primary": "鸡坤",
     "entry": {
       "key": "jkunzy.com",
@@ -731,7 +2034,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "jkunzyapi.com",
+    "primary": "鸡坤",
+    "entry": {
+      "key": "src_jkunzyapi",
+      "name": "鸡坤资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "jkunzyapi.com",
     "primary": "鸡坤",
     "entry": {
       "key": "cms_jkun",
@@ -744,7 +2059,19 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.ddapi.cc",
+    "primary": "滴滴",
+    "entry": {
+      "key": "滴滴",
+      "name": "滴滴 | 采集",
+      "type": 1,
+      "api": "https://api.ddapi.cc/api.php/provide/vod/"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.ddapi.cc",
     "primary": "滴滴",
     "entry": {
       "key": "didizy.com",
@@ -757,22 +2084,34 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.ddapi.cc",
     "primary": "滴滴",
     "entry": {
-      "key": "滴滴",
-      "name": "滴滴采集",
-      "type": 1,
+      "key": "src_ddapi",
+      "name": "滴滴资源",
       "api": "https://api.ddapi.cc/api.php/provide/vod/",
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 1,
-      "ext": "proxy"
+      "type": 1
     }
   },
   {
-    "provider": "cms",
-    "primary": "玉兔",
+    "field": "sites",
+    "group": "api.ddapi.cc",
+    "primary": "滴滴",
+    "entry": {
+      "key": "cms_38",
+      "name": "滴滴资源站",
+      "type": 1,
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "apiyutu.com",
+    "primary": "cms_39",
     "entry": {
       "key": "玉兔",
       "name": "玉兔 | 采集",
@@ -782,33 +2121,46 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "玉兔",
+    "field": "sites",
+    "group": "apiyutu.com",
+    "primary": "cms_39",
     "entry": {
       "key": "src_apiyutu",
       "name": "玉兔资源",
       "api": "https://apiyutu.com/api.php/provide/vod/",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "type": 1
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "apiyutu.com",
+    "primary": "cms_39",
+    "entry": {
+      "key": "玉兔",
+      "name": "玉兔采集",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "playUrl": "https://yutujx.com/?url=",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "proxy"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "森林",
     "primary": "森林专场",
     "entry": {
       "key": "森林专场",
       "name": "森林 | 采集",
       "type": 1,
-      "api": "https://slapibf.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "api": "https://slapibf.com/api.php/provide/vod/"
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "森林",
     "primary": "森林专场",
     "entry": {
       "key": "senlinzy.com",
@@ -821,7 +2173,44 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "森林",
+    "primary": "森林专场",
+    "entry": {
+      "key": "src_slapibf",
+      "name": "森林资源",
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "森林",
+    "primary": "森林专场",
+    "entry": {
+      "key": "src_beiyong",
+      "name": "森林备用",
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "森林",
+    "primary": "森林专场",
+    "entry": {
+      "key": "森林1",
+      "name": "森林1",
+      "type": 1,
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "森林",
     "primary": "森林专场",
     "entry": {
       "key": "森林资源1",
@@ -834,7 +2223,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "森林",
+    "primary": "森林专场",
+    "entry": {
+      "key": "cms_35",
+      "name": "森林资源站",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "mgzyz1.com",
     "primary": "芒果专场",
     "entry": {
       "key": "芒果专场",
@@ -844,7 +2248,8 @@
     }
   },
   {
-    "provider": "cms-exact",
+    "field": "sites",
+    "group": "523zyw.me",
     "primary": "523专场",
     "entry": {
       "key": "523专场",
@@ -854,7 +2259,113 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.heiapi.cc",
+    "primary": "嘿嘿场",
+    "entry": {
+      "key": "src_heiapi",
+      "name": "嘿嘿",
+      "api": "https://api.heiapi.cc/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "csp_Jianpian",
+    "primary": "Jianpian",
+    "entry": {
+      "key": "荐片",
+      "name": "🎬┃荐片┃影视",
+      "api": "csp_Jianpian",
+      "type": 3,
+      "playerType": "2",
+      "ext": "https://ev2089.zxbwv.com",
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "csp_Dm84",
+    "primary": "巴士",
+    "entry": {
+      "key": "csp_Dm84",
+      "name": "🤣┃动漫┃巴士",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Dm84",
+      "ext": "https://dm84.net",
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "csp_Kugou",
+    "primary": "酷狗_2",
+    "entry": {
+      "key": "酷狗",
+      "name": "🐾┃酷狗┃音乐",
+      "type": 3,
+      "api": "csp_Kugou",
+      "playerType": 2,
+      "ext": {
+        "classes": [
+          {
+            "type_name": "酷狗",
+            "type_id": "kugou"
+          }
+        ]
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "优质",
+    "primary": "1080资源",
+    "entry": {
+      "key": "丨神马云",
+      "name": "神马云",
+      "type": 1,
+      "api": "https://api.1080zyku.com/inc/apijson.php/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "优质",
+    "primary": "1080资源",
+    "entry": {
+      "key": "优质资源库1",
+      "name": "优质资源库1",
+      "type": 1,
+      "api": "http://api.1080zyku.com/inc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "优质",
+    "primary": "1080资源",
+    "entry": {
+      "key": "cms_56",
+      "name": "优质资源站",
+      "type": 1,
+      "api": "https://api.yzzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "360",
     "primary": "360|点播1",
     "entry": {
       "key": "zy360",
@@ -868,7 +2379,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "360",
+    "primary": "360|点播1",
+    "entry": {
+      "key": "360资源",
+      "name": "🍀｜360｜采集",
+      "type": 1,
+      "api": "https://360zy.com/api.php/seaxml/vod/",
+      "searchable": 1,
+      "changeable": 0,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "360",
     "primary": "360|点播1",
     "entry": {
       "key": "cjzy_360资源",
@@ -879,7 +2405,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "360",
+    "primary": "360|点播1",
+    "entry": {
+      "key": "cms_360",
+      "name": "360资源站",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "CK",
     "primary": "丨CK资源",
     "entry": {
       "key": "src_ckzy",
@@ -889,7 +2430,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "CK",
+    "primary": "丨CK资源",
+    "entry": {
+      "key": "cms_ck",
+      "name": "ck资源站",
+      "type": 1,
+      "api": "https://api.ckzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "U酷",
     "primary": "丨U酷资源2",
     "entry": {
       "key": "U酷资源",
@@ -903,7 +2459,172 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "U酷",
+    "primary": "丨U酷资源2",
+    "entry": {
+      "key": "U酷资源1",
+      "name": "U酷资源1",
+      "type": 1,
+      "api": "http://api.ukuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "U酷",
+    "primary": "丨U酷资源2",
+    "entry": {
+      "key": "U酷|点播1",
+      "name": "U酷|点播1",
+      "type": 1,
+      "api": "https://api.ukuapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "U酷",
+    "primary": "丨U酷资源2",
+    "entry": {
+      "key": "cms_u",
+      "name": "u酷资源站",
+      "type": 1,
+      "api": "https://api.ukuzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "csp_xml_无尽",
+      "name": "❤无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "丨无尽资源",
+      "name": "无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "无尽资源",
+      "name": "无尽资源(切)",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "丨无尽资源2",
+      "name": "无尽资源2",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "丨无尽资源3",
+      "name": "无尽资源3",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "无尽1",
+      "name": "无尽1",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "无尽|点播1",
+      "name": "无尽|点播1",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "无尽",
+    "primary": "丨wujinapi无尽",
+    "entry": {
+      "key": "cms_7",
+      "name": "无尽资源站",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "光速",
     "primary": "丨光速资源",
     "entry": {
       "key": "csp_xml_光速",
@@ -917,7 +2638,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "光速",
     "primary": "丨光速资源",
     "entry": {
       "key": "光速资源",
@@ -930,7 +2652,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "光速",
     "primary": "丨光速资源",
     "entry": {
       "key": "光速1",
@@ -943,7 +2666,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "光速",
     "primary": "丨光速资源",
     "entry": {
       "key": "光速资源1",
@@ -956,34 +2680,22 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "丨无尽资源2",
+    "field": "sites",
+    "group": "光速",
+    "primary": "丨光速资源",
     "entry": {
-      "key": "csp_xml_无尽",
-      "name": "❤无尽资源",
+      "key": "cms_3",
+      "name": "光速资源站",
       "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "影视"
-    }
-  },
-  {
-    "provider": "cms",
-    "primary": "丨无尽资源2",
-    "entry": {
-      "key": "无尽1",
-      "name": "无尽1",
-      "type": 1,
-      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "cj.yayazy.net",
     "primary": "丨丫丫点播",
     "entry": {
       "key": "丫丫|点播1",
@@ -996,7 +2708,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "cj.yayazy.net",
+    "primary": "丨丫丫点播",
+    "entry": {
+      "key": "cms_2",
+      "name": "鸭鸭资源站",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "天涯",
     "primary": "天涯资源",
     "entry": {
       "key": "天涯采集",
@@ -1016,7 +2743,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "天涯",
+    "primary": "天涯资源",
+    "entry": {
+      "key": "cms_4",
+      "name": "天涯影视资源站",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "如意",
     "primary": "如意资源",
     "entry": {
       "key": "ruyi",
@@ -1030,7 +2772,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "如意",
+    "primary": "如意资源",
+    "entry": {
+      "key": "cms_57",
+      "name": "如意资源站",
+      "type": 1,
+      "api": "https://api.ryzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "暴风",
     "primary": "暴风资源",
     "entry": {
       "key": "暴風",
@@ -1043,7 +2800,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "暴风",
     "primary": "暴风资源",
     "entry": {
       "key": "暴風_2",
@@ -1056,7 +2814,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "暴风",
     "primary": "暴风资源",
     "entry": {
       "key": "暴风|点播1",
@@ -1069,7 +2828,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "暴风",
+    "primary": "暴风资源",
+    "entry": {
+      "key": "cms_8",
+      "name": "暴风资源站",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "极速",
     "primary": "极速|点播1",
     "entry": {
       "key": "极速资源",
@@ -1081,7 +2855,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "极速",
     "primary": "极速|点播1",
     "entry": {
       "key": "极速",
@@ -1095,7 +2870,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "极速",
     "primary": "极速|点播1",
     "entry": {
       "key": "cms_10",
@@ -1108,7 +2884,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "索尼",
     "primary": "索尼1",
     "entry": {
       "key": "率率",
@@ -1122,7 +2899,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "索尼",
     "primary": "索尼1",
     "entry": {
       "key": "索尼",
@@ -1135,8 +2913,37 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "量子1",
+    "field": "sites",
+    "group": "索尼",
+    "primary": "索尼1",
+    "entry": {
+      "key": "索尼|点播1",
+      "name": "索尼|点播1",
+      "type": 1,
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "索尼",
+    "primary": "索尼1",
+    "entry": {
+      "key": "cms_14",
+      "name": "索尼采集站",
+      "type": 1,
+      "api": "https://suonizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
     "entry": {
       "key": "量子",
       "name": "影视 • 量子[直连]",
@@ -1147,8 +2954,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "量子1",
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
     "entry": {
       "key": "量子_2",
       "name": "量子",
@@ -1160,8 +2968,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "量子1",
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
     "entry": {
       "key": "量子资源_2",
       "name": "量子资源(切)",
@@ -1173,8 +2982,23 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "量子1",
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
+    "entry": {
+      "key": "量子1",
+      "name": "量子1",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
     "entry": {
       "key": "量子資源1",
       "name": "量子資源1",
@@ -1186,7 +3010,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "量子",
+    "primary": "量子资源",
+    "entry": {
+      "key": "量子|点播1",
+      "name": "量子|点播1",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "新浪",
     "primary": "丨新浪点播",
     "entry": {
       "key": "新浪资源",
@@ -1199,7 +3038,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "新浪",
     "primary": "丨新浪点播",
     "entry": {
       "key": "新浪1",
@@ -1212,33 +3052,36 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "丨无尽资源",
+    "field": "sites",
+    "group": "新浪",
+    "primary": "丨新浪点播",
     "entry": {
-      "key": "无尽|点播1",
-      "name": "无尽|点播1",
+      "key": "新浪|点播1",
+      "name": "新浪|点播1",
       "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
-    "primary": "丨无尽资源3",
+    "field": "sites",
+    "group": "新浪",
+    "primary": "丨新浪点播",
     "entry": {
-      "key": "无尽资源",
-      "name": "无尽资源(切)",
+      "key": "cms_59",
+      "name": "新浪资源站",
       "type": 1,
-      "api": "https://api.wujinapi.net/api.php/provide/vod/",
+      "api": "https://api.xlzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
-      "group": "影视"
+      "filterable": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "最大",
     "primary": "丨最大资源",
     "entry": {
       "key": "最大资源",
@@ -1252,7 +3095,53 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "最大",
+    "primary": "丨最大资源",
+    "entry": {
+      "key": "丨最大点播",
+      "name": "最大点播",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "最大",
+    "primary": "丨最大资源",
+    "entry": {
+      "key": "最大|点播1",
+      "name": "最大|点播1",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "最大",
+    "primary": "丨最大资源",
+    "entry": {
+      "key": "cms_9",
+      "name": "最大资源站",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.niuniuzy.me",
     "primary": "丨牛牛点播",
     "entry": {
       "key": "牛牛|点播1",
@@ -1265,7 +3154,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.niuniuzy.me",
+    "primary": "丨牛牛点播",
+    "entry": {
+      "key": "cms_12",
+      "name": "牛牛资源",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "百度",
     "primary": "丨百度云资源",
     "entry": {
       "key": "百度",
@@ -1278,7 +3182,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "百度",
     "primary": "丨百度云资源",
     "entry": {
       "key": "百度_2",
@@ -1291,7 +3196,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "百度",
     "primary": "丨百度云资源",
     "entry": {
       "key": "百度资源1",
@@ -1304,7 +3210,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "百度",
     "primary": "丨百度云资源",
     "entry": {
       "key": "百度|点播1",
@@ -1317,7 +3224,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "百度",
     "primary": "丨百度云资源",
     "entry": {
       "key": "cms_65",
@@ -1330,7 +3238,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "红牛",
     "primary": "丨红牛资源",
     "entry": {
       "key": "红牛资源",
@@ -1343,7 +3252,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "红牛",
+    "primary": "丨红牛资源",
+    "entry": {
+      "key": "紅牛資源1",
+      "name": "紅牛資源1",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "红牛",
     "primary": "丨红牛资源",
     "entry": {
       "key": "红牛|点播1",
@@ -1356,7 +3280,36 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "红牛",
+    "primary": "丨红牛资源",
+    "entry": {
+      "key": "cms_15",
+      "name": "红牛资源站",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "红牛",
+    "primary": "丨红牛资源",
+    "entry": {
+      "key": "cms_60",
+      "name": "红牛资源站",
+      "type": 1,
+      "api": "https://api.hnzy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "茅台",
     "primary": "丨茅台资源",
     "entry": {
       "key": "影剧资源1",
@@ -1369,7 +3322,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "茅台",
+    "primary": "丨茅台资源",
+    "entry": {
+      "key": "cms_16",
+      "name": "茅台资源站",
+      "type": 1,
+      "api": "https://mtzy5.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "虎牙",
     "primary": "丨虎牙资源",
     "entry": {
       "key": "虎牙资源",
@@ -1382,7 +3350,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "虎牙",
     "primary": "丨虎牙资源",
     "entry": {
       "key": "虎牙",
@@ -1395,7 +3364,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "虎牙",
     "primary": "丨虎牙资源",
     "entry": {
       "key": "虎牙|点播1",
@@ -1408,7 +3378,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "虎牙",
+    "primary": "丨虎牙资源",
+    "entry": {
+      "key": "cms_17",
+      "name": "虎牙资源站",
+      "type": 1,
+      "api": "https://huyazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "豪华",
     "primary": "丨豪华资源",
     "entry": {
       "key": "火狐",
@@ -1422,7 +3407,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "豪华",
     "primary": "丨豪华资源",
     "entry": {
       "key": "火狐_2",
@@ -1436,7 +3422,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "豪华",
     "primary": "丨豪华资源",
     "entry": {
       "key": "豪华|点播1",
@@ -1449,7 +3436,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "豪华",
     "primary": "丨豪华资源",
     "entry": {
       "key": "火狐|点播1",
@@ -1462,7 +3450,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "豪华",
+    "primary": "丨豪华资源",
+    "entry": {
+      "key": "cms_5",
+      "name": "豪华资源站",
+      "type": 1,
+      "api": "https://haohuazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "速播",
     "primary": "丨速博资源",
     "entry": {
       "key": "速博|点播1",
@@ -1475,7 +3478,126 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "速播",
+    "primary": "丨速博资源",
+    "entry": {
+      "key": "cms_19",
+      "name": "速播资源站",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "速播",
+    "primary": "丨速博资源",
+    "entry": {
+      "key": "cms_20",
+      "name": "速播资源站",
+      "type": 1,
+      "api": "https://www.suboziyuan.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "金鹰",
+    "primary": "丨金鹰点播",
+    "entry": {
+      "key": "丨金鹰资源",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "金鹰",
+    "primary": "丨金鹰点播",
+    "entry": {
+      "key": "金鹰资源",
+      "name": "💖分享金鹰",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "金鹰",
+    "primary": "丨金鹰点播",
+    "entry": {
+      "key": "金鹰资源1",
+      "name": "金鹰资源1",
+      "type": 1,
+      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "金鹰",
+    "primary": "丨金鹰点播",
+    "entry": {
+      "key": "cms_21",
+      "name": "金鹰资源站",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "金鹰",
+    "primary": "丨金鹰点播",
+    "entry": {
+      "key": "cms_61",
+      "name": "金鹰资源站",
+      "type": 1,
+      "api": "https://api.jyzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "闪电",
+    "primary": "丨閃電资源",
+    "entry": {
+      "key": "索尼-闪电资源",
+      "name": "闪电资源",
+      "type": 1,
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "timeout": 10,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "闪电",
     "primary": "丨閃電资源",
     "entry": {
       "key": "闪电资源",
@@ -1488,7 +3610,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "闪电",
+    "primary": "丨閃電资源",
+    "entry": {
+      "key": "闪电1",
+      "name": "闪电1",
+      "type": 1,
+      "api": "https://xsd.sdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "闪电",
     "primary": "丨閃電资源",
     "entry": {
       "key": "閃電資源1",
@@ -1501,7 +3638,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "闪电",
     "primary": "丨閃電资源",
     "entry": {
       "key": "闪电资源1",
@@ -1514,7 +3652,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "闪电",
     "primary": "丨閃電资源",
     "entry": {
       "key": "闪电|点播1",
@@ -1527,21 +3666,37 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "索尼-闪电资源",
+    "field": "sites",
+    "group": "闪电",
+    "primary": "丨閃電资源",
     "entry": {
-      "key": "闪电1",
-      "name": "闪电1",
+      "key": "cms_62",
+      "name": "闪电资源",
       "type": 1,
-      "api": "https://xsd.sdzyapi.com/api.php/provide/vod/",
+      "api": "https://api.sdzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
-    "primary": "ffzy.tv",
+    "field": "sites",
+    "group": "非凡",
+    "primary": "丨非凡资源",
+    "entry": {
+      "key": "ffzy.tv",
+      "name": "非凡2",
+      "type": 1,
+      "api": "https://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "group": "影视"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "非凡",
+    "primary": "丨非凡资源",
     "entry": {
       "key": "非凡",
       "name": "影视 • 非凡[直连]",
@@ -1552,7 +3707,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "非凡",
     "primary": "丨非凡资源",
     "entry": {
       "key": "非凡_2",
@@ -1565,7 +3721,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "非凡",
     "primary": "丨非凡资源",
     "entry": {
       "key": "非凡_3",
@@ -1578,7 +3735,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "非凡",
     "primary": "丨非凡资源",
     "entry": {
       "key": "非凡|点播1",
@@ -1591,7 +3749,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "非凡",
+    "primary": "丨非凡资源",
+    "entry": {
+      "key": "cms_23",
+      "name": "非凡资源站",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "www.mdzyapi.com",
     "primary": "丨魔都资源",
     "entry": {
       "key": "cms_26",
@@ -1604,7 +3777,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "caiji.moduapi.cc",
     "primary": "魔都动漫",
     "entry": {
       "key": "魔都|点播1",
@@ -1617,8 +3791,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "src_apilsbzy1",
+    "field": "sites",
+    "group": "apilsbzy1.com",
+    "primary": "cms_x_3",
     "entry": {
       "key": "laosebizy.com",
       "name": "💕老色逼(直连)",
@@ -1630,33 +3805,33 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "金鹰资源",
+    "field": "sites",
+    "group": "apilsbzy1.com",
+    "primary": "cms_x_3",
     "entry": {
-      "key": "金鹰资源1",
-      "name": "金鹰资源1",
-      "type": 1,
-      "api": "http://jyzyapi.com/provide/vod/from/jinyingm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "key": "src_apilsbzy1",
+      "name": "老色逼资源",
+      "api": "https://apilsbzy1.com/api.php/provide/vod/",
+      "type": 1
     }
   },
   {
-    "provider": "cms",
-    "primary": "金鹰资源",
+    "field": "sites",
+    "group": "越南",
+    "primary": "cms_47",
     "entry": {
-      "key": "cms_21",
-      "name": "金鹰资源站",
+      "key": "vnzyz.com",
+      "name": "💕越南(直连)",
       "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
+      "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
       "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "group": "影视"
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.maoyanapi.top",
     "primary": "cms_13",
     "entry": {
       "key": "猫眼资源采集",
@@ -1670,7 +3845,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "caiji.dyttzyapi.com",
     "primary": "电影天堂",
     "entry": {
       "key": "天堂",
@@ -1683,20 +3859,8 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "丨最大点播",
-    "entry": {
-      "key": "最大|点播1",
-      "name": "最大|点播1",
-      "type": 1,
-      "api": "http://zuidazy.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    }
-  },
-  {
-    "provider": "cms",
+    "field": "sites",
+    "group": "hsckzy888.com",
     "primary": "cms_x_4",
     "entry": {
       "key": "src_hsckzy888",
@@ -1706,7 +3870,30 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "thzy1.me",
+    "primary": "cms_34",
+    "entry": {
+      "key": "src_thzy1",
+      "name": "桃花资源",
+      "api": "https://thzy1.me/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "fqzy.me",
+    "primary": "cms_41",
+    "entry": {
+      "key": "src_fqzy",
+      "name": "番茄资源",
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "type": 1
+    }
+  },
+  {
+    "field": "sites",
+    "group": "api.xiaojizy.live",
     "primary": "cms_33",
     "entry": {
       "key": "src_xiaojizy",
@@ -1716,7 +3903,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "lovedan.net",
     "primary": "cms_66",
     "entry": {
       "key": "src_lovedan",
@@ -1726,7 +3914,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "lovedan.net",
     "primary": "cms_66",
     "entry": {
       "key": "艾旦影视1",
@@ -1739,7 +3928,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.douapi.cc",
     "primary": "cms_70",
     "entry": {
       "key": "src_douapi",
@@ -1749,7 +3939,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "api.souavzyw.net",
     "primary": "cms_a_v",
     "entry": {
       "key": "src_souavzyw",
@@ -1759,7 +3950,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "xxavs.com",
     "primary": "cms_37",
     "entry": {
       "key": "src_xxavs",
@@ -1769,7 +3961,8 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "ikunzyapi.com",
     "primary": "ikun|点播1",
     "entry": {
       "key": "视频采集3",
@@ -1795,34 +3988,66 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "奥斯卡",
+    "field": "sites",
+    "group": "ikunzyapi.com",
+    "primary": "ikun|点播1",
     "entry": {
-      "key": "奥斯卡",
-      "name": "奥斯卡资源",
+      "key": "cms_29",
+      "name": "爱坤资源站",
       "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "proxy"
-    }
-  },
-  {
-    "provider": "cms",
-    "primary": "奥斯卡",
-    "entry": {
-      "key": "奥斯卡资源网1",
-      "name": "奥斯卡资源网1",
-      "type": 1,
-      "api": "http://aosikazy.com/api.php/provide/vod",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py",
+    "primary": "lav",
+    "entry": {
+      "key": "lav",
+      "name": "lav",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_lav.py"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py",
+    "primary": "xhm",
+    "entry": {
+      "key": "xhm",
+      "name": "xhm",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Xhm.py"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py",
+    "primary": "pornhub",
+    "entry": {
+      "key": "pornhub",
+      "name": "py_Phb",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_Phb.py"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py",
+    "primary": "推特",
+    "entry": {
+      "key": "推特",
+      "name": "推特",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/fish2018/lib/main/py/py_推特.py"
+    }
+  },
+  {
+    "field": "sites",
+    "group": "m3u8.apiyhzy.com",
     "primary": "樱花1",
     "entry": {
       "key": "樱花资源网1",
@@ -1835,7 +4060,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "m3u8.apiyhzy.com",
+    "primary": "樱花1",
+    "entry": {
+      "key": "樱花|点播1",
+      "name": "樱花|点播1",
+      "type": 1,
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "m3u8.apiyhzy.com",
     "primary": "樱花1",
     "entry": {
       "key": "cms_36",
@@ -1848,20 +4088,8 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "cms_15",
-    "entry": {
-      "key": "紅牛資源1",
-      "name": "紅牛資源1",
-      "type": 1,
-      "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    }
-  },
-  {
-    "provider": "cms",
+    "field": "sites",
+    "group": "tangrenjie.tv",
     "primary": "唐人街1",
     "entry": {
       "key": "唐人街1",
@@ -1874,7 +4102,22 @@
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "酷点",
+    "primary": "酷点资源1",
+    "entry": {
+      "key": "酷点资源1",
+      "name": "酷点资源1",
+      "type": 1,
+      "api": "http://kudian10.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "卧龙",
     "primary": "卧龙|点播1",
     "entry": {
       "key": "卧龙资源1",
@@ -1887,8 +4130,9 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "快车|点播1",
+    "field": "sites",
+    "group": "快车",
+    "primary": "cms_58",
     "entry": {
       "key": "快车资源1",
       "name": "快车资源1",
@@ -1900,20 +4144,50 @@
     }
   },
   {
-    "provider": "cms",
-    "primary": "U酷|点播1",
+    "field": "sites",
+    "group": "快车",
+    "primary": "cms_58",
     "entry": {
-      "key": "U酷资源1",
-      "name": "U酷资源1",
+      "key": "快车|点播1",
+      "name": "快车|点播1",
       "type": 1,
-      "api": "http://api.ukuapi.com/api.php/provide/vod",
+      "api": "https://caiji.kczyapi.com/api.php/provide/vod/from/kcm3u8/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
   },
   {
-    "provider": "cms",
+    "field": "sites",
+    "group": "飞速",
+    "primary": "飞速|点播1",
+    "entry": {
+      "key": "飞速资源1",
+      "name": "飞速资源1",
+      "type": 1,
+      "api": "http://feisuzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "飘花",
+    "primary": "飘花电影1",
+    "entry": {
+      "key": "飘花|点播1",
+      "name": "飘花|点播1",
+      "type": 1,
+      "api": "http://www.ahjiuman.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "haiwaikan.com",
     "primary": "海外看|点播🪜1",
     "entry": {
       "key": "海外看資源1",
@@ -1923,6 +4197,601 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    }
+  },
+  {
+    "field": "sites",
+    "group": "p2100.net",
+    "primary": "飘零|点播1",
+    "entry": {
+      "key": "cms_24",
+      "name": "飘零影院资源站",
+      "type": 1,
+      "api": "https://p2100.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "Gather「果」",
+    "entry": {
+      "name": "APTV",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+      "logo": "https://epg.iill.top/logo/{name}.png",
+      "ua": "okhttp/3.15,AptvPlayer/1.4.0",
+      "timeout": 10
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "Gather「果」",
+    "entry": {
+      "name": "Kimentanm",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "第三方源|不保存可用",
+    "entry": {
+      "name": "直播",
+      "type": 0,
+      "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "虎牙一起看",
+    "entry": {
+      "name": "肥羊虎牙一起看",
+      "type": 0,
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://sub.ottiptv.cc/huyayqk.m3u",
+      "ua": "okHttp/Mod-1.4.0.0"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "B站直播",
+    "entry": {
+      "name": "肥羊B站直播",
+      "type": 0,
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://sub.ottiptv.cc/bililive.m3u",
+      "ua": "okHttp/Mod-1.4.0.0"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "斗鱼一起看",
+    "entry": {
+      "name": "肥羊斗鱼一起看",
+      "type": 0,
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://sub.ottiptv.cc/douyuyqk.m3u",
+      "ua": "okHttp/Mod-1.4.0.0"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "YY轮播",
+    "entry": {
+      "name": "肥羊YY轮播",
+      "type": 0,
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://sub.ottiptv.cc/yylunbo.m3u",
+      "ua": "okHttp/Mod-1.4.0.0"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "AI直播",
+    "entry": {
+      "name": "develop202",
+      "type": "0",
+      "pass": true,
+      "url": "https://raw.githubusercontent.com/develop202/migu_video/main/interface.txt",
+      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "日后",
+    "entry": {
+      "name": "港澳台",
+      "type": 0,
+      "url": "http://rihou.cc:567/gggg.nzk",
+      "playerType": 1
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "电视Live",
+    "entry": {
+      "name": "直播",
+      "type": 0,
+      "url": "http://127.0.0.1:9978/proxy?do=live&url=https://tv.iill.top/m3u/Gather",
+      "playerType": 2
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "YanG",
+    "entry": {
+      "name": "YanG•综合",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "playerType": 1,
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    }
+  },
+  {
+    "field": "lives",
+    "primary": "YuanHsing•油管",
+    "entry": {
+      "name": "YuanHsing•油管",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/YuanHsing/YouTube_to_m3u/main/youtube.m3u",
+      "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png"
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "解析聚合",
+    "entry": {
+      "name": "Json聚合",
+      "type": 3,
+      "url": "Demo"
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "okjx",
+    "entry": {
+      "name": "5-OK解析",
+      "type": 0,
+      "url": "http://okjx.cc/?url=",
+      "parse": "1",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "爱心笔记本",
+    "entry": {
+      "name": "爱心",
+      "type": 4,
+      "url": "http://119.91.123.253:2345/Api/yun.php?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 Edg/110.0.1587.57"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "parwix1",
+    "entry": {
+      "name": "parwix1",
+      "type": 0,
+      "url": "https://jx.parwix.com:4433/player/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "iqiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "parwix2",
+    "entry": {
+      "name": "parwix2",
+      "type": 0,
+      "url": "https://jx.parwix.com:4433/player/analysis.php?v=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "iqiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "②秒播",
+    "entry": {
+      "name": "测试",
+      "type": 1,
+      "url": "http://27.124.4.42:4567/jhjson/ceshi.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "企鹅",
+          "IQiYi",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "YouKu",
+          "优酷",
+          "sohu",
+          "SoHu",
+          "搜狐",
+          "letv",
+          "LeShi",
+          "乐视",
+          "imgo",
+          "mgtv",
+          "MangGuo",
+          "芒果",
+          "SLYS4k",
+          "BYGA",
+          "luanzi",
+          "AliS",
+          "dxzy",
+          "bilibili",
+          "QEYSS",
+          "xigua",
+          "西瓜视频",
+          "腾讯视频",
+          "奇艺视频",
+          "优酷视频",
+          "芒果视频",
+          "乐视视频"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "CK",
+    "entry": {
+      "name": "线路2",
+      "type": 0,
+      "url": "http://www.ckplayer.vip/jiexi/?url=",
+      "ext": {
+        "header": {
+          "user-agent": "Mozilla/5.0(Linux;Android13;V2049ABuild/TP1A.220624.014;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/116.0.0.0MobileSafari/537.36"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "线路m9",
+    "entry": {
+      "name": "M3U8.TV计费1",
+      "type": 1,
+      "url": "https://api.m3u8.tv:5678/home/api?type=ys&uid=1931000&key=gktuvyzABEORSYZ135&url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "夜幕",
+    "entry": {
+      "name": "夜幕",
+      "url": "https://www.yemu.xyz/?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "Web聚合",
+    "entry": {
+      "name": "超嗅探",
+      "type": 3,
+      "url": "Web"
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "推荐",
+    "entry": {
+      "name": "1080解析1",
+      "type": 1,
+      "url": "https://jxjson.icu/neibu.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "bilibili",
+          "1905"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.9.1"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "json一",
+    "entry": {
+      "name": "解析2",
+      "type": 1,
+      "url": "http://119.91.123.253:2345/Api/yun.php?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "亮亮",
+    "entry": {
+      "name": "赛文",
+      "type": 1,
+      "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
+      "ext": {
+        "flag": [
+          "seven"
+        ],
+        "header": {
+          "User-Agent": "Lavf/58.12.100"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "💕分享西瓜",
+    "entry": {
+      "name": "西瓜2",
+      "type": 0,
+      "url": "https://t1.qlplayer.cyou/player/?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "杰森嗅探",
+    "entry": {
+      "name": "嗅探1",
+      "type": 0,
+      "url": "https://jx.jsonplayer.com/player/?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "7777嗅探",
+    "entry": {
+      "name": "嗅探2",
+      "type": 0,
+      "url": "https://jx.777jiexi.com/player/?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "解析18",
+    "entry": {
+      "name": "茶杯解析",
+      "type": 1,
+      "url": "http://110.42.2.247:880/analysis/json/?uid=2449&my=acfgikquvzFGJRW459&url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "企鹅",
+          "IQiYi",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "YouKu",
+          "优酷",
+          "sohu",
+          "SoHu",
+          "搜狐",
+          "letv",
+          "LeShi",
+          "乐视",
+          "imgo",
+          "mgtv",
+          "MangGuo",
+          "芒果",
+          "SLYS4k",
+          "BYGA",
+          "luanzi",
+          "AliS",
+          "dxzy",
+          "bilibili",
+          "QEYSS",
+          "xigua",
+          "西瓜视频",
+          "腾讯视频",
+          "奇艺视频",
+          "优酷视频",
+          "芒果视频",
+          "乐视视频"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "解析19",
+    "entry": {
+      "name": "盖碗解析",
+      "type": 1,
+      "url": "http://119.91.123.253:1234/Api/cs.php?url=2449&my=acfgikquvzFGJRW459&url=",
+      "ext": {
+        "flag": [
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "xigua",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "综合1/B站",
+    "entry": {
+      "name": "白茶嗅探",
+      "url": "https://jx.bozrc.com:4433/player/?url=",
+      "showType": 1
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "瞄影嗅探",
+    "entry": {
+      "name": "青柑嗅探",
+      "type": 0,
+      "url": "http://www.miaoys.cc/vip/?url="
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "解析25",
+    "entry": {
+      "name": "岩茶嗅探",
+      "type": 0,
+      "url": "https://jx.ppjbk.cn/?url=",
+      "ext": {
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "红茶",
+    "entry": {
+      "name": "红茶嗅探",
+      "type": 0,
+      "url": "https://jx.4kdv.com/?url=",
+      "ext": {
+        "header": {
+          "User-Agent": "okhttp/4.1.0"
+        },
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "mgtv",
+          "芒果",
+          "letv",
+          "leshi",
+          "LS",
+          "乐视",
+          "pptv",
+          "PPTV",
+          "sohu",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩"
+        ]
+      }
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "解析聚合",
+    "entry": {
+      "name": "聚合",
+      "type": 3,
+      "url": "Demo"
+    }
+  },
+  {
+    "field": "parses",
+    "primary": "Web聚合",
+    "entry": {
+      "name": "web",
+      "type": 3,
+      "url": "Web"
     }
   }
 ]
