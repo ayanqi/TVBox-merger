@@ -4300,16 +4300,6 @@
   },
   {
     "field": "lives",
-    "primary": "日后",
-    "entry": {
-      "name": "港澳台",
-      "type": 0,
-      "url": "http://rihou.cc:567/gggg.nzk",
-      "playerType": 1
-    }
-  },
-  {
-    "field": "lives",
     "primary": "电视Live",
     "entry": {
       "name": "直播",

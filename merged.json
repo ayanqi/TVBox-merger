@@ -664,7 +664,7 @@
       "name": "YanG",
       "type": "0",
       "pass": true,
-      "url": "https://https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
@@ -942,14 +942,6 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "YanG",
-      "type": "0",
-      "pass": true,
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
       "name": "b9装🅱9b",
       "type": 0,
       "url": "https://xn--b99b-wn6lw489o.v.nxog.top/m/tv/?ou=323",
@@ -978,6 +970,12 @@
       "name": "平台直播",
       "type": 0,
       "url": "http://118.89.172.248:8025/jar/zb.php",
+      "playerType": 1
+    },
+    {
+      "name": "港澳台",
+      "type": 0,
+      "url": "http://rihou.cc:567/gggg.nzk",
       "playerType": 1
     },
     {
@@ -9237,7 +9235,7 @@
         "www.maolvys.com"
       ],
       "script": [
-        "try{document.getElementsByClassName('swal-button swal-button--confirm')[0].click()}catch(e){}"
+        "try{document.getElementsByClassName('swal-button--confirm')[0].click()}catch(e){}"
       ]
     },
     {
@@ -9265,7 +9263,7 @@
         "lyhuicheng"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?hrz8QcR9.*?\\.ts\\s+"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*hrz8QcR9[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -9273,10 +9271,59 @@
       "hosts": [
         "bfengbf.com",
         "bfzy",
-        "c1"
+        "bfbfvip",
+        "bfengbf",
+        "baofeng",
+        "fengbao"
       ],
       "regex": [
-        "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*adjump[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
+      ]
+    },
+    {
+      "name": "量子",
+      "hosts": [
+        "vip.lz",
+        "hd.lz",
+        ".cdnlz"
+      ],
+      "regex": [
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*08646[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*48234[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
+      ]
+    },
+    {
+      "name": "非凡",
+      "hosts": [
+        "vip.ffzy",
+        "hd.ffzy",
+        "super.ffzy",
+        "cachem3u8.2s0"
+      ],
+      "regex": [
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*1171(057)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*6d7b(077)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*6718a(403)[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
+      ]
+    },
+    {
+      "name": "索尼",
+      "hosts": [
+        "suonizy"
+      ],
+      "regex": [
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*p1ayer[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*/video/original[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
+      ]
+    },
+    {
+      "name": "ikun",
+      "hosts": [
+        "bfikuncdn"
+      ],
+      "regex": [
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*XR8pDxQk[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)",
+        "#EXTINF[^\\r\\n]*\\r?\\n[^\\r\\n]*p5XQill8[^\\r\\n]*?\\.ts[^\\r\\n]*(?:\\r?\\n|$)"
       ]
     },
     {
@@ -9305,15 +9352,6 @@
       ],
       "regex": [
         "m3u8?pt=m3u8"
-      ]
-    },
-    {
-      "name": "毛驴",
-      "hosts": [
-        "www.maolvys.com"
-      ],
-      "script": [
-        "try{document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()}catch(e){}"
       ]
     },
     {
@@ -9353,61 +9391,6 @@
       ]
     },
     {
-      "name": "wp",
-      "hosts": [
-        "vip.123pan.cn",
-        "rescdn.wuxivlog.cn"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "索尼",
-      "hosts": [
-        "suonizy"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-        "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts",
-        "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts",
-        "#EXTINF.*?\\s+.*?original.*?\\.ts\\s+",
-        "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+",
-        "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "量子",
-      "hosts": [
-        "vip.lz",
-        "v.cdnlz",
-        "hd.lz"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "非凡",
-      "hosts": [
-        "vip.ffzy",
-        "hd.ffzy"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "暴风",
-      "hosts": [
-        "bfzy",
-        "s5.bfzycdn"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
-    },
-    {
       "name": "ofiii",
       "hosts": [
         "www.ofiii.com"
@@ -9433,16 +9416,6 @@
       ]
     },
     {
-      "name": "饭团点击",
-      "hosts": [
-        "dadagui",
-        "freeok"
-      ],
-      "script": [
-        "try{document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();}catch(e){}"
-      ]
-    },
-    {
       "host": "www.iesdouyin.com",
       "rule": [
         "playwm/?video_id="
@@ -9464,93 +9437,6 @@
       "host": "dyxs20.com",
       "rule": [
         ".m3u8"
-      ]
-    },
-    {
-      "name": "暴风",
-      "hosts": [
-        "bfzy",
-        "bfbfvip",
-        "bfengbf"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?adjump.*?\\.ts"
-      ]
-    },
-    {
-      "name": "量子",
-      "hosts": [
-        "vip.lz",
-        "hd.lz",
-        ".cdnlz"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?08646.*?\\.ts",
-        "#EXTINF.*?\\s+.*?48234.*?\\.ts"
-      ]
-    },
-    {
-      "name": "非凡",
-      "hosts": [
-        "vip.ffzy",
-        "hd.ffzy",
-        "super.ffzy",
-        "cachem3u8.2s0"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1171(057).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6d7b(077).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6718a(403).*?\\.ts"
-      ]
-    },
-    {
-      "name": "ikun",
-      "hosts": [
-        "bfikuncdn"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?XR8pDxQk.*?\\.ts",
-        "#EXTINF.*?\\s+.*?p5XQill8.*?\\.ts"
-      ]
-    },
-    {
-      "name": "ryplay",
-      "hosts": [
-        "cdn.ryplay"
-      ],
-      "regex": [
-        "#EXTINF:2\\.933333,[\\s\\S].*?\\.ts"
-      ]
-    },
-    {
-      "name": "毛驴点击",
-      "hosts": [
-        "www.maolvys.com"
-      ],
-      "script": [
-        "try{document.getElementsByClassName('swal-button--confirm')[0].click()}catch(e){}"
-      ]
-    },
-    {
-      "name": "暴风广告",
-      "hosts": [
-        "bf"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "暴风广告",
-      "hosts": [
-        "bfzy",
-        "bfbfvip",
-        "bfengbf",
-        "baofeng",
-        "fengbao"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
       ]
     },
     {
@@ -9595,61 +9481,6 @@
         }
       ],
       "toLog": 0
-    },
-    {
-      "name": "非凡",
-      "hosts": [
-        "vip.ffzy",
-        "hd.ffzy",
-        "super.ffzy"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1171(057).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6d7b(077).*?\\.ts",
-        "#EXTINF.*?\\s+.*?6718a(403).*?\\.ts"
-      ]
-    },
-    {
-      "name": "暴风",
-      "hosts": [
-        "bfzy",
-        "bfbfvip"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "非凡广告",
-      "hosts": [
-        "vip.ffzy",
-        "hd.ffzy",
-        ".ffzy*"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1171.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "量子廣告",
-      "hosts": [
-        "vip.lz",
-        "hd.lz",
-        "v.cdnlz1",
-        "v.cdnlz"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
-    },
-    {
-      "name": "暴风廣告",
-      "hosts": [
-        "bfzy"
-      ],
-      "regex": [
-        "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-      ]
     }
   ],
   "logo": "https://clun.top/img/pg.gif",
