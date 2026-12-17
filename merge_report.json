@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T12:20:41.825157+00:00",
+  "generated_at_utc": "2026-12-17T03:59:19.103925+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -22,7 +22,7 @@
   "removed_entries": [],
   "direct_url_rewrites": {
     "spider": 3,
-    "lives": 48,
+    "lives": 46,
     "sites": 97
   },
   "warnings": [
@@ -1091,34 +1091,6 @@
       "name": "通用-广告域名拦截"
     },
     {
-      "removed_risky_regex": "更多",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "社 區",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "最 新",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "更 新",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "社 区",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "有趣",
-      "name": "磁力广告"
-    },
-    {
-      "removed_risky_regex": "有 趣",
-      "name": "磁力广告"
-    },
-    {
       "removed_risky_regex": "#EXTINF.*?\\s+[a-z0-9]{18,}\\.ts",
       "name": "量子广告"
     },
@@ -1163,20 +1135,32 @@
       "name": "卧龙影视资源"
     },
     {
-      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-      "name": "量子"
+      "removed_risky_regex": "更多",
+      "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-      "name": "量子"
+      "removed_risky_regex": "社 區",
+      "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-      "name": "非凡"
+      "removed_risky_regex": "最 新",
+      "name": "磁力广告"
     },
     {
-      "removed_risky_regex": "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-      "name": "非凡"
+      "removed_risky_regex": "更 新",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "社 区",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有趣",
+      "name": "磁力广告"
+    },
+    {
+      "removed_risky_regex": "有 趣",
+      "name": "磁力广告"
     },
     {
       "removed_risky_regex": "更多",
@@ -1255,14 +1239,6 @@
       "name": "非凡"
     },
     {
-      "removed_risky_regex": "25.0666",
-      "name": "非凡"
-    },
-    {
-      "removed_risky_regex": "25.08",
-      "name": "非凡"
-    },
-    {
       "removed_risky_regex": "#EXTINF.*?\\s+[a-z0-9]{18}\\.ts",
       "name": "量子广告"
     },
@@ -1293,6 +1269,14 @@
     {
       "removed_risky_regex": "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY",
       "name": "快看"
+    },
+    {
+      "removed_risky_regex": "25.0666",
+      "name": "非凡"
+    },
+    {
+      "removed_risky_regex": "25.08",
+      "name": "非凡"
     },
     {
       "removed_risky_regex": "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
@@ -1687,50 +1671,8 @@
       "status": "ok",
       "md5": "91eb942e44d1154447df4f91ed714488",
       "sha256": "4b7f62d48b5c295112c1dbacb8a3a2d152893e219a03d93c26806d40d5afa3cf",
-      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar;md5;91eb942e44d1154447df4f91ed714488"
-    },
-    {
-      "status": "ok",
-      "md5": "dffec63fb83a2b31b8606bd4bf6bead9",
-      "sha256": "0e622ce7b053bedfd476705c2883b608344117c6beac9b3e0dfbea3868c17e2b",
-      "url": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f-dffec63f.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/pg-dffec63f-dffec63f-dffec63f-dffec63f-dffec63f.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
-    },
-    {
-      "status": "ok",
-      "md5": "fd3cefc7302f3a39a442682f802b11e5",
-      "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
-      "url": "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar;md5;fd3cefc7302f3a39a442682f802b11e5"
-    },
-    {
-      "status": "ok",
-      "md5": "27b0e69886f0026e75b692798d467b96",
-      "sha256": "e3868b16d5ae0de2d464b1f7196ad2239190558bc30e32781f365df4cd340f48",
-      "url": "https://pettryi.github.io/yingshicang/jar/xyq-27b0e698.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/xyq-27b0e698.jar;md5;27b0e69886f0026e75b692798d467b96"
-    },
-    {
-      "status": "ok",
-      "md5": "4d860d06ec233dbcb891b76055f099d5",
-      "sha256": "9a742d08c655879c6173d68e29c73d2979e685100a95115497209cc61e81cbad",
-      "url": "https://pettryi.github.io/yingshicang/jar/XBPQ-4d860d06.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/XBPQ-4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5"
-    },
-    {
-      "status": "ok",
-      "md5": "7220fdfda5e9dbc5521baf2b25d8706c",
-      "sha256": "fc30d73a752214654f272159d9545e03f6d6c215590faf03e020328797cca31e",
-      "url": "https://pettryi.github.io/yingshicang/jar/moyu-7220fdfd.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/moyu-7220fdfd.jar;md5;7220fdfda5e9dbc5521baf2b25d8706c"
-    },
-    {
-      "status": "ok",
-      "md5": "4b13c299ed9dfca65bc775507a7d0118",
-      "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
-      "url": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
+      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
+      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar;md5;91eb942e44d1154447df4f91ed714488"
     },
     {
       "status": "warning",
@@ -1796,27 +1738,13 @@
       "ref": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
     }
   ],
-  "jar_download_urls": 27,
+  "jar_download_urls": 21,
   "jar_equivalents": [
     {
       "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
       "primary": "https://clun.top/jar/gm.jar",
       "alternatives": [
         "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar;md5;a36831ed798998bbf38bb5862c32f96d"
-      ]
-    },
-    {
-      "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
-      "primary": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
-      "alternatives": [
-        "https://pettryi.github.io/yingshicang/jar/182-4b13c299-4b13c299-4b13c299-4b13c299-4b13c299.jar;md5;4b13c299ed9dfca65bc775507a7d0118"
-      ]
-    },
-    {
-      "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
-      "primary": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-      "alternatives": [
-        "https://pettryi.github.io/yingshicang/jar/xyqxbpq-fd3cefc7.jar;md5;fd3cefc7302f3a39a442682f802b11e5"
       ]
     }
   ],
@@ -1991,11 +1919,11 @@
     },
     {
       "field": "sites",
-      "removed_duplicate": "JAV名优"
+      "removed_duplicate": "麻豆视频"
     },
     {
       "field": "sites",
-      "removed_duplicate": "91麻豆"
+      "removed_duplicate": "JAV名优"
     },
     {
       "field": "sites",
@@ -2071,7 +1999,7 @@
     }
   ],
   "quarantined_count": 40,
-  "provider_backups": 172,
+  "provider_backups": 170,
   "provider_counts": {
     "森林": 5,
     "优质": 4,
@@ -2095,8 +2023,8 @@
   },
   "deduplicated_by_field": {
     "lives": 68,
-    "sites": 67,
-    "parses": 71,
+    "sites": 66,
+    "parses": 61,
     "flags": 68,
     "ijk": 2,
     "ads": 119,
@@ -2107,18 +2035,18 @@
     "headers": 0
   },
   "retained_by_field": {
-    "lives": 183,
-    "sites": 467,
-    "parses": 290,
+    "lives": 181,
+    "sites": 363,
+    "parses": 293,
     "flags": 92,
     "ijk": 2,
     "ads": 72,
     "doh": 11,
-    "proxy": 44,
+    "proxy": 41,
     "hosts": 14,
     "rules": 44,
     "headers": 1
   },
   "version": "8.0-provider",
-  "output_sha256": "23a1349e2a2a6dd443b7164c8b80fb1ba2c6897c324d446fae74094cac5d0f94"
+  "output_sha256": "0be309c488d8a2f88bd2505dd8361d94813afad746ccce3124914b77c193a459"
 }

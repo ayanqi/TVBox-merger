@@ -415,20 +415,6 @@
     "provider": "cms",
     "primary": "麻豆视频",
     "entry": {
-      "key": "麻豆视频",
-      "name": "麻豆 | 采集",
-      "type": 1,
-      "api": "https://91md.me/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "proxy"
-    }
-  },
-  {
-    "provider": "cms",
-    "primary": "麻豆视频",
-    "entry": {
       "name": "91麻豆",
       "api": "https://91md.me/api.php/provide/vod/at/xml/",
       "group": "18+",
@@ -446,25 +432,17 @@
     }
   },
   {
-    "provider": "cms-exact",
-    "primary": "KpgxdyE",
+    "provider": "cms",
+    "primary": "麻豆视频",
     "entry": {
-      "key": "hav6.beauty",
-      "name": "🔞黄AV",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php",
+      "key": "麻豆视频",
+      "name": "麻豆视频",
+      "type": 1,
+      "api": "https://91md.me/api.php/provide/vod/",
       "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      },
       "quickSearch": 1,
       "filterable": 1,
-      "group": "18+",
-      "search": 2,
-      "status": false,
-      "id": 103
+      "ext": "proxy"
     }
   },
   {
@@ -620,22 +598,6 @@
       "name": "松视3 | 采集",
       "type": 1,
       "api": "https://api.sexnguon.com/api.php/provide/vod/"
-    }
-  },
-  {
-    "provider": "cms",
-    "primary": "松视开通3",
-    "entry": {
-      "key": "api.sexnguon.com",
-      "name": "🔞Sexnguon",
-      "type": 1,
-      "api": "http://api.sexnguon.com/api.php/provide/vod/",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.6
-      }
     }
   },
   {
