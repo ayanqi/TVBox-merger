@@ -1,52 +1,45 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""TVBox JSON 配置合并工具，支持 URL、本地文件、去重和输出。"""
+"""V10 合并主程序：读取 -> 预处理 -> 合并 -> 清洗 -> 隔离 -> 去重 -> 验收 -> 原子写出。"""
 import argparse
+import io
 import json
 import re
 import sys
-from datetime import datetime, timezone
-from multi_filter import filter_multi
-from dedup_sites import dedup_sites
-from clean_rules import prepare, clean, signature, dedup_resources, audit_jars, finalize, prune, canonical_jars, final_rules, missing_paths, validate_final, unique, direct_url, normalize_links
 import urllib.request
+import zipfile
+from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
 
-LIST_KEYS = ('sites', 'lives', 'parses', 'flags', 'rules', 'ads')
+from clean_rules import prepare, clean, unique, direct_url, signature
+from dedup_sites import dedup, optimize_search, unique_keys
+from multi_filter import filter_multi
 
-def read_source(source, timeout=15):
-    # 修改说明：同时支持网络 URL 和本地 JSON 文件，自动处理 UTF-8 BOM。
-    if source.startswith(('http://', 'https://')):
-        req = urllib.request.Request(source, headers={'User-Agent': 'Mozilla/5.0 TVBox-Merger/1.0'})
-        with urllib.request.urlopen(req, timeout=timeout) as response:
-            data = response.read(10 * 1024 * 1024 + 1)
-            if len(data) > 10 * 1024 * 1024:
-                raise ValueError('文件超过 10MB 限制')
-    else:
-        data = Path(source).read_bytes()
-    text = data.decode('utf-8-sig').strip()
-    # 修改说明：兼容部分配置使用的 JSON 注释及尾随逗号（不会破坏字符串内的 URL）。
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        text = strip_json_comments(text)
-        text = re.sub(r',\s*([}\]])', r'\1', text)
-        return json.loads(text)
+VERSION = "10.0"
+MAX_SIZE = 10 * 1024 * 1024
+FIELDS = ("sites", "lives", "parses")
+DEP_FIELDS = {"api", "jar", "ext", "json", "url", "userScript", "token"}
 
-def strip_json_comments(text):
-    out = []
-    i = 0
-    quoted = False
-    escaped = False
+# 修改：涉及未成年人的条目一律隔离，不进入正式配置
+CHILD_SAFETY = re.compile(r"萝莉|幼女|幼童|未成年|童颜|学生妹|loli|rolizx", re.I)
+
+
+def load_json(path, default):
+    p = Path(path)
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.is_file() else default
+
+
+def strip_comments(text):
+    """删除 // 与 /* */ 注释，不破坏字符串中的 URL。"""
+    out, i, quoted, esc = [], 0, False, False
     while i < len(text):
         c = text[i]
         if quoted:
             out.append(c)
-            if escaped:
-                escaped = False
-            elif c == '\\':
-                escaped = True
+            if esc:
+                esc = False
+            elif c == "\\":
+                esc = True
             elif c == '"':
                 quoted = False
             i += 1
@@ -54,191 +47,253 @@ def strip_json_comments(text):
             quoted = True
             out.append(c)
             i += 1
-        elif text.startswith('//', i):
-            i = text.find('\n', i)
-            if i < 0:
-                break
-        elif text.startswith('/*', i):
-            end = text.find('*/', i + 2)
-            if end < 0:
-                raise ValueError('未结束的块注释')
-            i = end + 2
+        elif text.startswith("//", i):
+            j = text.find("\n", i)
+            i = len(text) if j < 0 else j
+        elif text.startswith("/*", i):
+            j = text.find("*/", i + 2)
+            i = len(text) if j < 0 else j + 2
         else:
             out.append(c)
             i += 1
-    return ''.join(out)
+    return "".join(out)
 
-def normalized_address(value):
-    if not isinstance(value, str):
-        return ''
-    value = value.strip()
+
+def read_source(source, timeout=15):
+    if source.startswith(("http://", "https://")):
+        req = urllib.request.Request(source, headers={"User-Agent": "okhttp/3.15"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = r.read(MAX_SIZE + 1)
+    else:
+        data = Path(source).read_bytes()[: MAX_SIZE + 1]
+    if len(data) > MAX_SIZE:
+        raise ValueError("JSON 超过 10MB")
+    text = data.decode("utf-8-sig").strip()
     try:
-        parts = urlsplit(value)
-        if parts.scheme.lower() in ('http', 'https') and parts.netloc:
-            host = parts.netloc.lower()
-            if parts.scheme.lower() == 'http' and host.endswith(':80'):
-                host = host[:-3]
-            if parts.scheme.lower() == 'https' and host.endswith(':443'):
-                host = host[:-4]
-            return urlunsplit((parts.scheme.lower(), host, parts.path.rstrip('/') or '/', parts.query, ''))
-    except ValueError:
-        pass
-    return value.rstrip('/')
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return json.loads(strip_comments(text))
 
-def item_identity(item, group):
-    # 修改说明：以实际接口地址优先去重，不同名称但同一接口仅保留首次出现的记录。
-    if isinstance(item, str):
-        return ('string', normalized_address(item))
-    if not isinstance(item, dict):
-        return ('value', json.dumps(item, sort_keys=True, ensure_ascii=False))
-    # 修改：CSP 类名不是接口唯一标识，保留不同 ext、JAR 和其他功能参数。
-    if group in ('lives','parses'):
-        return ('functional',signature({k:v for k,v in item.items() if k!='name'}))
-    if group == 'sites':
-        return ('site', signature({k:v for k,v in item.items() if k not in ('name','key')}))
-    return ('value', signature(item))
 
 def merge_configs(configs):
-    result = {}
-    seen = {}
-    stats = {}
+    out = {}
     for config in configs:
-        if not isinstance(config, dict):
-            raise ValueError('配置根节点必须是 JSON 对象')
         for key, value in config.items():
             if isinstance(value, list):
-                if key not in result:
-                    result[key] = []
-                    seen[key] = set()
-                    stats[key] = 0
-                if not isinstance(result[key], list):
-                    continue
-                for item in value:
-                    identity = item_identity(item, key)
-                    if identity in seen[key]:
-                        stats[key] += 1
-                    else:
-                        seen[key].add(identity)
-                        result[key].append(item)
-            elif key not in result or result[key] in (None, '', {}, []):
-                # 修改说明：非列表设置采用第一份有效配置，避免覆盖用户首选的全局设置。
-                result[key] = value
-    return result, stats
+                out.setdefault(key, [])
+                if not isinstance(out[key], list):
+                    raise ValueError(f"字段类型冲突：{key}")
+                out[key].extend(value)
+            elif empty_value(out.get(key)):
+                out[key] = value
+    for key, value in out.items():
+        if isinstance(value, list):
+            out[key] = unique(value)
+    return out
+
+
+def empty_value(v):
+    return v in (None, "", {}, [])
+
+
+def missing_local(value, root, key=""):
+    if isinstance(value, dict):
+        return [m for k, v in value.items() for m in missing_local(v, root, k)]
+    if isinstance(value, list):
+        return [m for v in value for m in missing_local(v, root, key)]
+    if key in DEP_FIELDS and isinstance(value, str) and value.startswith(("./", "../")):
+        target = (root / value).resolve()
+        if not target.is_relative_to(root) or not target.is_file():
+            return [value]
+    return []
+
+
+def suspect_ext(entry):
+    """上游拼接错误：EXT 地址以 null 结尾。"""
+    ext = entry.get("ext")
+    url = ext.get("json") if isinstance(ext, dict) else None
+    return isinstance(url, str) and url.startswith("http") and url.endswith("null")
+
+
+def quarantine(config, root):
+    bad = []
+    for field in FIELDS:
+        kept = []
+        for entry in config.get(field, []) or []:
+            reason = None
+            if not isinstance(entry, dict):
+                reason = "invalid entry"
+            elif CHILD_SAFETY.search(signature(entry)):
+                reason = "child safety"
+            elif field == "sites" and empty_value(entry.get("api")):
+                reason = "empty API"
+            elif field == "parses" and entry.get("url") in (None, "", "自定义解析链接"):
+                reason = "placeholder parser"
+            elif suspect_ext(entry):
+                reason = "EXT URL ends with null"
+            else:
+                miss = missing_local(entry, root)
+                reason = f"missing local dependency: {miss}" if miss else None
+            if reason:
+                bad.append({"field": field, "reason": reason, "entry": entry})
+            else:
+                kept.append(entry)
+        if field in config:
+            config[field] = kept
+    return bad
+
+
+def audit_jars(config, timeout=10):
+    """不计算哈希；同一 URL 只下载一次；内容完全相同的插件统一引用。"""
+    refs = unique([config.get("spider")] + [e.get("jar") for f in ("sites", "lives")
+                                            for e in config.get(f, []) or [] if isinstance(e, dict)])
+    results, contents, mapping = [], [], {}
+    for url in refs:
+        if not isinstance(url, str) or not url:
+            continue
+        item = {"url": url}
+        try:
+            if not url.startswith(("http://", "https://")):
+                raise ValueError("unresolved local path")
+            req = urllib.request.Request(url, headers={"User-Agent": "okhttp/3.15"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = r.read(32 * 1024 * 1024 + 1)
+            if len(data) > 32 * 1024 * 1024:
+                raise ValueError("size limit")
+            if not zipfile.is_zipfile(io.BytesIO(data)):
+                raise ValueError("not ZIP/JAR")
+            item.update(status="ok", size=len(data))
+            for blob, primary in contents:
+                if blob == data:
+                    mapping[url] = primary
+                    break
+            else:
+                contents.append((data, url))
+        except Exception as exc:
+            item.update(status="warning", error=str(exc))
+        results.append(item)
+    for f in ("sites", "lives"):
+        for e in config.get(f, []) or []:
+            if isinstance(e, dict) and e.get("jar") in mapping:
+                e["jar"] = mapping[e["jar"]]
+    return results, mapping
+
+
+def validate_final(config):
+    if not config.get("sites") and not config.get("lives"):
+        raise ValueError("没有有效点播或直播资源")
+    keys = [s.get("key") for s in config.get("sites", []) if s.get("key")]
+    if len(keys) != len(set(keys)):
+        raise ValueError("存在重复 Key")
+    urls = [d.get("url") for d in config.get("doh", [])]
+    if len(urls) != len(set(urls)):
+        raise ValueError("存在重复 DoH")
+    if any("hosts" in d or "host" in d for d in config.get("doh", [])):
+        raise ValueError("DoH 中混入规则")
+    refs = [config.get("spider", "")] + [e.get("jar", "") for f in ("sites", "lives") for e in config.get(f, [])]
+    if any(isinstance(r, str) and re.search(r";(?:md5|sha256);", r, re.I) for r in refs):
+        raise ValueError("残留校验后缀")
+    if sum(1 for r in config.get("rules", []) if isinstance(r, dict) and r.get("name") == "proxy") > 1:
+        raise ValueError("Proxy 规则重复")
+    return True
+
+
+def write_outputs(outputs):
+    """全部写入临时文件并校验成功后再统一替换。"""
+    staged = []
+    try:
+        for name, data in outputs.items():
+            target = Path(name)
+            temp = target.with_name(target.name + ".tmp")
+            temp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            json.loads(temp.read_text(encoding="utf-8"))
+            staged.append((temp, target))
+        for temp, target in staged:
+            temp.replace(target)
+    finally:
+        for temp, _ in staged:
+            temp.unlink(missing_ok=True)
+
+
+def build(configs, policy, root):
+    merged = merge_configs(configs)
+    merged = clean(merged, policy)
+    bad = quarantine(merged, root)
+    backups = dedup(merged, policy)
+    optimize_search(merged, policy)
+    unique_keys(merged)
+    merged.pop("warningText", None)
+    merged["name"] = policy.get("name", "TVBox AutoMerge")
+    return merged, backups, bad
+
 
 def main():
-    parser = argparse.ArgumentParser(description='合并 TVBox JSON 配置，按接口地址去重')
-    parser.add_argument('sources', nargs='*', help='网络 JSON URL 或本地文件路径')
-    parser.add_argument('-o', '--output', default='merged_tvbox.json', help='输出 JSON 路径')
-    parser.add_argument('--list', dest='list_file', help='文本文件，每行一个 URL 或文件路径')
-    parser.add_argument('--timeout', type=int, default=15, help='每个网络源超时秒数')
-    parser.add_argument('--report', default='merge_report.json', help='多仓过滤及合并报告输出路径')
-    parser.add_argument('--upload-dir', default=None, help='手动上传 JSON 文件的目录，递归导入')
-    parser.add_argument('--source-bases', default='source_bases.json')
-    parser.add_argument('--audit-jars', action='store_true')
-    parser.add_argument("--policy", default="policy.json")
-    parser.add_argument("--quarantine", default="quarantine.json")
-    parser.add_argument("--backup-sites", default="backup_sites.json")
-    args = parser.parse_args()
+    ap = argparse.ArgumentParser(description="TVBox AutoMerge V10")
+    ap.add_argument("sources", nargs="*")
+    ap.add_argument("--list", default="sources.txt")
+    ap.add_argument("--upload-dir", default="manual_sources")
+    ap.add_argument("-o", "--output", default="merged.json")
+    ap.add_argument("--report", default="merge_report.json")
+    ap.add_argument("--quarantine", default="quarantine.json")
+    ap.add_argument("--backup-sites", default="backup_sites.json")
+    ap.add_argument("--policy", default="policy.json")
+    ap.add_argument("--source-bases", default="source_bases.json")
+    ap.add_argument("--audit-jars", action="store_true")
+    ap.add_argument("--allow-partial", action="store_true", help="部分来源失败仍发布")
+    args = ap.parse_args()
+
+    policy = load_json(args.policy, {})
+    bases = load_json(args.source_bases, {})
     sources = list(args.sources)
-    if args.list_file:
-        sources += [line.strip() for line in Path(args.list_file).read_text(encoding='utf-8-sig').splitlines() if line.strip() and not line.lstrip().startswith('#')]
-    # 修改说明：自动扫描仓库 manual_sources 中上传的 JSON 文件。
-    if args.upload_dir:
-        directory = Path(args.upload_dir)
-        if directory.exists():
-            sources += [str(f) for f in sorted(directory.rglob('*.json')) if f.is_file()]
-    if not sources:
-        # 修改：空来源不能覆盖已有订阅。
-        print('未配置来源，停止发布', file=sys.stderr)
-        return 1
+    if Path(args.list).is_file():
+        sources += [l.strip() for l in Path(args.list).read_text(encoding="utf-8-sig").splitlines()
+                    if l.strip() and not l.lstrip().startswith("#")]
+    if Path(args.upload_dir).is_dir():
+        sources += [str(p) for p in sorted(Path(args.upload_dir).rglob("*.json"))]
     sources = list(dict.fromkeys(sources))
+    if not sources:
+        print("未配置来源，停止发布", file=sys.stderr)
+        return 1
+
+    report = {"version": VERSION, "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+              "successful_sources": [], "failed_sources": [], "skipped_documents": []}
     configs = []
-    report = {'generated_at_utc': datetime.now(timezone.utc).isoformat(), 'sources_total': len(sources), 'successful_sources': [], 'failed_sources': [], 'skipped_documents': [], 'removed_entries': []}
-    if Path(args.source_bases).is_file():
-        report['source_bases']=json.loads(Path(args.source_bases).read_text(encoding='utf-8'))
     for source in sources:
         try:
-            config = read_source(direct_url(source), max(1, args.timeout))
-            if not isinstance(config, dict):
-                raise ValueError('根节点不是 JSON 对象')
-            config = filter_multi(config, source, report)
+            address = direct_url(source)
+            config = filter_multi(read_source(address))
             if config is None:
-                print(f'[多仓整份跳过] {source}', file=sys.stderr)
+                report["skipped_documents"].append(source)
                 continue
-            configs.append(prepare(config, source, report))
-            report['successful_sources'].append(source)
-            print(f'[成功] {source}', file=sys.stderr)
+            configs.append(prepare(config, bases.get(source, address)))
+            report["successful_sources"].append(source)
+            print(f"[成功] {source}")
         except Exception as exc:
-            report['failed_sources'].append({'source': source, 'error': str(exc)})
-            print(f'[跳过] {source}: {exc}', file=sys.stderr)
-    if not configs or report["failed_sources"]:
-        print('错误：没有可合并的有效配置', file=sys.stderr)
+            report["failed_sources"].append({"source": source, "error": str(exc)})
+            print(f"[失败] {source}: {exc}", file=sys.stderr)
+
+    if not configs or (report["failed_sources"] and not args.allow_partial):
+        print("来源读取失败，保留旧配置", file=sys.stderr)
         return 1
-    merged, stats = merge_configs(configs)
-    merged = clean(merged, report)
-    # V4：利用上一轮报告修复同哈希依赖，再重新校验。
-    merged=normalize_links(finalize(merged,report),report)
+
+    root = Path(args.output).resolve().parent
+    merged, backups, bad = build(configs, policy, root)
     if args.audit_jars:
-        audit_jars(merged, report)
-        merged=canonical_jars(merged,report)
-        global_url=str(merged.get('spider','')).partition(';md5;')[0]
-        if global_url and not any(a.get('ref')==merged.get('spider') and a.get('status')=='ok' for a in report['jar_audit']):
-            print('全局 JAR 校验失败，停止发布',file=sys.stderr)
-            Path(args.report+'.failed').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+        report["jar_audit"], same = audit_jars(merged)
+        report["jar_unified"] = same
+        spider = merged.get("spider")
+        if spider and not any(a["url"] == spider and a.get("status") == "ok" for a in report["jar_audit"]):
+            print("全局 JAR 不可用，保留旧配置", file=sys.stderr)
             return 1
-    policy=json.loads(Path(args.policy).read_text(encoding="utf-8")) if Path(args.policy).is_file() else {}
-    merged=final_rules(merged,report)
-    merged=dedup_resources(merged,report)
-    quarantine=prune(merged,report,policy)
-    # V6：根据仓库实际文件判断相对依赖；隔离后下轮可恢复。
-    for field in ('sites','lives','parses'):
-        kept=[]
-        for entry in merged.get(field,[]):
-            missing=missing_paths(entry,Path(args.output).resolve().parent)
-            if missing: quarantine.append({'field':field,'reason':'missing relative dependency','paths':missing,'entry':entry})
-            else: kept.append(entry)
-        if field in merged: merged[field]=kept
-    report['quarantined_count']=len(quarantine)
-    # V8: 先隔离无效依赖，再选择主源，备用接口不参与搜索。
-    backups=dedup_sites(merged,report,policy)
-    merged.pop('warningText',None)
-    merged['name']=policy.get('name','TVBox AutoMerge')
-    merged['rules']=unique(merged.get('rules',[]))
-    # 修改：发布前检查已知不兼容 JAR 和 DNS 重复。
-    refs=[merged.get('spider','')]+[s.get('jar','') for s in merged.get('sites',[]) if isinstance(s,dict)]
-    if any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str)):
-        raise ValueError('仍存在不兼容 JAR 镜像')
-    if len({x['url'] for x in merged.get('doh',[])}) != len(merged.get('doh',[])):
-        raise ValueError('DoH URL 重复')
-    # 修改：不同源可能使用相同 key，保留资源并分配唯一键。
-    used = set()
-    for site in merged.get("sites", []):
-        if not isinstance(site, dict) or not site.get("key"): continue
-        key = str(site["key"]); base = key; n = 2
-        while key in used:
-            key = f"{base}_{n}"; n += 1
-        site["key"] = key; used.add(key)
-    if not merged.get("sites") and not merged.get("lives"):
-        print("错误：无有效点播或直播，保留旧配置", file=sys.stderr)
-        return 1
     validate_final(merged)
-    report['deduplicated_by_field'] = stats
-    report['retained_by_field'] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
-    # V5：统一输出，报告绑定正式 JSON 的 SHA256。
-    payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
-    report['version']='9.0-NoHash'
-    outputs=[(args.backup_sites,json.dumps(backups,ensure_ascii=False,indent=2)+"\n"),(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
-    staged=[]
-    try:
-        for name,text in outputs:
-            target=Path(name); temp=target.with_name(target.name+'.tmp'); temp.write_bytes(text.encode('utf-8')); json.loads(temp.read_bytes()); staged.append((temp,target))
-        for temp,target in staged: temp.replace(target)
-    finally:
-        for temp,target in staged: temp.unlink(missing_ok=True)
-    print(f'已输出 {args.output}，成功来源 {len(configs)}/{len(sources)}')
-    for key, removed in stats.items():
-        print(f'  {key}: {len(merged[key])} 条，去重 {removed} 条')
+    report["backup_count"] = len(backups)
+    report["quarantined_count"] = len(bad)
+    report["retained_by_field"] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
+    write_outputs({args.backup_sites: backups, args.quarantine: bad,
+                   args.report: report, args.output: merged})
+    print("V10 合并完成：", report["retained_by_field"])
     return 0
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     sys.exit(main())

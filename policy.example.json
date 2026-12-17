@@ -1,6 +1,9 @@
 {
+  "name": "TVBox AutoMerge",
+  "direct_hosts": ["raw.githubusercontent.com"],
   "disable_proxy": [],
   "disable_hosts": false,
   "disable_search_keys": [],
+  "disable_quicksearch_keys": [],
   "provider_aliases": {}
 }

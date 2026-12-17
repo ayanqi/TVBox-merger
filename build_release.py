@@ -1,15 +1,17 @@
-import subprocess,sys,zipfile
+# -*- coding: utf-8 -*-
+"""先跑回归测试，再打包，不添加任何哈希文件名。"""
+import subprocess, sys, zipfile
 from pathlib import Path
-root=Path(__file__).resolve().parent
-files=['merge.py','clean_rules.py','dedup_sites.py','multi_filter.py','test_autofix.py','build_release.py','policy.example.json','source_bases.example.json','README_V9.md','.github/workflows/publish.yml']
-subprocess.run([sys.executable,'-m','unittest','-v','test_autofix'],cwd=root,check=True)
-output=root/'V9_NoHash.zip'
-tmp=output.with_suffix('.tmp')
-try:
-    with zipfile.ZipFile(tmp,'w',zipfile.ZIP_DEFLATED) as z:
-        for f in files:z.write(root/f,f)
-        z.writestr('sources.example.txt','# Authorized JSON sources only\n')
-    with zipfile.ZipFile(tmp) as z:
-        assert z.testzip() is None
-    tmp.replace(output)
-finally:tmp.unlink(missing_ok=True)
+
+ROOT = Path(__file__).resolve().parent
+FILES = ["merge.py", "clean_rules.py", "dedup_sites.py", "multi_filter.py", "test_autofix.py",
+         "build_release.py", "policy.example.json", "source_bases.example.json", "sources.example.txt",
+         "README_V10.md", ".github/workflows/publish.yml", "manual_sources/.gitkeep"]
+subprocess.run([sys.executable, "-m", "unittest", "-q", "test_autofix"], cwd=ROOT, check=True)
+out = ROOT / "TVBox_AutoMerge_V10.zip"
+with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+    for f in FILES:
+        z.write(ROOT / f, f)
+with zipfile.ZipFile(out) as z:
+    assert z.testzip() is None
+print("打包完成", out.name)

@@ -1,1 +1,1 @@
-# Authorized JSON sources only
+# 每行一个订阅地址，# 开头为注释
