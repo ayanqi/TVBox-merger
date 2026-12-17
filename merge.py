@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V10 合并主程序：读取 -> 预处理 -> 合并 -> 清洗 -> 隔离 -> 去重 -> 验收 -> 原子写出。"""
+"""V10.1 合并主程序：读取 -> 预处理 -> 合并 -> 清洗 -> 隔离 -> 去重 -> 验收 -> 原子写出。"""
 import argparse
 import io
 import json
@@ -11,11 +11,11 @@ import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-from clean_rules import prepare, clean, unique, direct_url, signature
+from clean_rules import prepare, clean, unique, direct_url, signature, SELECTOR_FIXES
 from dedup_sites import dedup, optimize_search, unique_keys
 from multi_filter import filter_multi
 
-VERSION = "10.0"
+VERSION = "10.1"
 MAX_SIZE = 10 * 1024 * 1024
 FIELDS = ("sites", "lives", "parses")
 DEP_FIELDS = {"api", "jar", "ext", "json", "url", "userScript", "token"}
@@ -195,6 +195,20 @@ def validate_final(config):
         raise ValueError("残留校验后缀")
     if sum(1 for r in config.get("rules", []) if isinstance(r, dict) and r.get("name") == "proxy") > 1:
         raise ValueError("Proxy 规则重复")
+    # V10.1：防止已修复问题再次出现
+    text = json.dumps(config, ensure_ascii=False)
+    if re.search(r"https?:/+https?:/", text, re.I):
+        raise ValueError("存在重复协议 URL")
+    for rule in config.get("rules", []):
+        if not isinstance(rule, dict):
+            continue
+        for p in rule.get("regex", []) or []:
+            if isinstance(p, str) and "#EXTINF" in p and (
+                    "#EXT-X-DISCONTINUITY" in p or "[\\s\\S]" in p or re.match(r"#EXTINF\.\*\?\\s\+", p)):
+                raise ValueError(f"存在跨切片广告正则：{p}")
+        for sc in rule.get("script", []) or []:
+            if isinstance(sc, str) and any(bad in sc for bad, _ in SELECTOR_FIXES):
+                raise ValueError(f"存在错误选择器：{sc}")
     return True
 
 
@@ -228,7 +242,7 @@ def build(configs, policy, root):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="TVBox AutoMerge V10")
+    ap = argparse.ArgumentParser(description="TVBox AutoMerge V10.1")
     ap.add_argument("sources", nargs="*")
     ap.add_argument("--list", default="sources.txt")
     ap.add_argument("--upload-dir", default="manual_sources")
@@ -281,6 +295,10 @@ def main():
     if args.audit_jars:
         report["jar_audit"], same = audit_jars(merged)
         report["jar_unified"] = same
+        # V10.1：JAR 统一引用后，原本不同的 CSP 可能变成重复，需再去重一次
+        if same:
+            backups += dedup(merged, policy)
+            unique_keys(merged)
         spider = merged.get("spider")
         if spider and not any(a["url"] == spider and a.get("status") == "ok" for a in report["jar_audit"]):
             print("全局 JAR 不可用，保留旧配置", file=sys.stderr)
@@ -291,7 +309,7 @@ def main():
     report["retained_by_field"] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
     write_outputs({args.backup_sites: backups, args.quarantine: bad,
                    args.report: report, args.output: merged})
-    print("V10 合并完成：", report["retained_by_field"])
+    print("V10.1 合并完成：", report["retained_by_field"])
     return 0
 
 

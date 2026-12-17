@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""V10 资源级去重：CMS 按资源站、CSP 按功能依赖、直播按真实地址、解析按接口。"""
+"""V10.1 资源级去重：CMS 按资源站、CSP 按功能依赖、直播按真实地址、解析按接口。"""
 import copy
 import re
 from urllib.parse import urlsplit, parse_qs
@@ -58,7 +58,9 @@ def norm_url(url):
     if p.scheme not in ("http", "https"):
         return url.strip()
     query = "&".join(sorted(q for q in p.query.split("&") if q and q != "ac=list"))
-    return f"{(p.hostname or '').lower()}{p.path.rstrip('/')}" + (f"?{query}" if query else "")
+    # V10.1：保留端口，不同端口视为不同服务
+    host = (p.hostname or "").lower() + (f":{p.port}" if p.port else "")
+    return f"{host}{p.path.rstrip('/')}" + (f"?{query}" if query else "")
 
 
 def real_live_url(url):
@@ -138,7 +140,8 @@ def dedup(config, policy=None):
     seen, lives = {}, []
     for live in config.get("lives", []) or []:
         url = live.get("url") if isinstance(live, dict) else None
-        key = ("url", norm_url(real_live_url(url)), str(live.get("api", ""))) if url else ("raw", signature(live))
+        key = (("url", norm_url(real_live_url(url)), str(live.get("api", "")), signature(live.get("header")))
+               if url else ("raw", signature(live)))
         if key in seen:
             primary = seen[key]
             for k in ("epg", "logo", "ua"):
@@ -155,7 +158,8 @@ def dedup(config, policy=None):
     seen, parses = {}, []
     for parse in config.get("parses", []) or []:
         url = parse.get("url") if isinstance(parse, dict) else None
-        key = (norm_url(url), str(parse.get("type", ""))) if url else ("raw", signature(parse))
+        # V10.1：请求头不同可能对应不同鉴权，不合并
+        key = (norm_url(url), str(parse.get("type", "")), signature(parse.get("header"))) if url else ("raw", signature(parse))
         if key in seen:
             primary = seen[key]
             flags = (parse.get("ext") or {}).get("flag") if isinstance(parse.get("ext"), dict) else None

@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
-"""V10 回归测试：覆盖已发现的所有问题。"""
+"""V10.1 回归测试：覆盖已发现的所有问题。"""
 import copy
 import tempfile
 import unittest
 from pathlib import Path
 
-from clean_rules import direct_url, remove_checksum, prepare, clean
-from dedup_sites import dedup, optimize_search, unique_keys
+import re
+import json
+from clean_rules import direct_url, remove_checksum, prepare, clean, slice_regex, fix_scheme
+from dedup_sites import dedup, optimize_search, unique_keys, norm_url
 from merge import build, validate_final, strip_comments
 
 RAW = "https://raw.githubusercontent.com/u/r/main/a.json"
@@ -105,6 +107,59 @@ class V10(unittest.TestCase):
         unique_keys(d)
         self.assertEqual(d["sites"][1]["key"], "a_2")
         self.assertEqual(strip_comments('{"u":"http://a\\\\"} // c'), '{"u":"http://a\\\\"} ')
+
+
+class V101(unittest.TestCase):
+    """V10.1：针对上一版成品中实际出现的缺陷。"""
+
+    def test_double_scheme(self):
+        url = "https://https://raw.githubusercontent.com/YanG-1989/m3u/main/a.m3u"
+        fixed = direct_url(url)
+        self.assertEqual(fixed, "https://raw.githubusercontent.com/YanG-1989/m3u/main/a.m3u")
+        self.assertEqual(direct_url(fixed), fixed)
+        self.assertEqual(fix_scheme("http://https://a.org/x"), "https://a.org/x")
+
+    def test_single_slice_regex(self):
+        m3u = "#EXTINF:3,\nok1.ts\n#EXTINF:3,\nadjump01.ts\n#EXTINF:3,\nok2.ts\n"
+        pat = slice_regex(r"#EXTINF.*?\s+.*?adjump.*?\.ts\s+")
+        out = re.sub(pat, "", m3u)
+        self.assertIn("ok1.ts", out)
+        self.assertIn("ok2.ts", out)
+        self.assertNotIn("adjump", out)
+        self.assertIsNone(slice_regex(r"#EXTINF.*?\s+.*?1o.*?\.ts\s+"))
+        self.assertIsNone(slice_regex(r"#EXTINF:2\.933333,[\s\S].*?\.ts"))
+        self.assertEqual(slice_regex(pat), pat)
+
+    def test_slice_rule_regroup_and_selectors(self):
+        d = {"rules": [
+            {"name": "暴风", "hosts": ["bfzy", "bf", "c1"], "regex": [r"#EXTINF.*?\s+.*?adjump.*?\.ts\s+"]},
+            {"name": "暴风广告", "hosts": ["bfzy", "bfbfvip"], "regex": [r"#EXTINF.*?\s+.*?adjump.*?\.ts"]},
+            {"name": "量子", "hosts": ["vip.lz"], "regex": [r"#EXTINF.*?\s+.*?1o.*?\.ts\s+"]},
+            {"name": "饭团", "hosts": ["freeok"], "script": ['document.querySelector("#playleftiframe").click()']},
+            {"name": "毛驴", "hosts": ["m"], "script": ["document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"]}]}
+        clean(d)
+        slices = [r for r in d["rules"] if r.get("regex")]
+        self.assertEqual(len(slices), 1)
+        self.assertEqual(slices[0]["hosts"], ["bfzy", "bfbfvip"])
+        text = json.dumps(d, ensure_ascii=False)
+        self.assertNotIn("playleftiframe", text)
+        self.assertNotIn("swal-buttonswal", text)
+        self.assertEqual(clean(json.loads(text)), d)
+
+    def test_port_and_header_kept(self):
+        self.assertNotEqual(norm_url("http://a.org:8080/x"), norm_url("http://a.org:9090/x"))
+        d = {"parses": [{"name": "1", "type": 1, "url": "https://p/?u=", "header": {"A": "1"}},
+                        {"name": "2", "type": 1, "url": "https://p/?u=", "header": {"A": "2"}}]}
+        dedup(d)
+        self.assertEqual(len(d["parses"]), 2)
+
+    def test_validate_rejects_regressions(self):
+        base = {"sites": [{"key": "a", "api": "https://x.org/api", "type": 1}]}
+        for bad in ({"lives": [{"url": "https://https://x.org/a.m3u"}]},
+                    {"rules": [{"hosts": ["x"], "regex": [r"#EXTINF.*?\s+.*?ad.*?\.ts"]}]},
+                    {"rules": [{"hosts": ["x"], "script": ["#playleftiframe"]}]}):
+            with self.assertRaises(ValueError):
+                validate_final({**base, **bad})
 
 
 if __name__ == "__main__":

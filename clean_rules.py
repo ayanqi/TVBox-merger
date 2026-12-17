@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""V10 规则清洗：地址直连、校验后缀清理、DoH/Proxy/Hosts/Rules 功能级去重。"""
+"""V10.1 规则清洗：地址直连、校验后缀清理、DoH/Proxy/Hosts/Rules 功能级去重。"""
 import copy
 import json
 import re
@@ -47,8 +47,16 @@ def _alt(hosts):
     return "|".join(re.escape(h) for h in hosts)
 
 
+def fix_scheme(value):
+    """V10.1：修复 https://https:// 等重复协议，可重复执行。"""
+    if not isinstance(value, str):
+        return value
+    return re.sub(r"^(?:https?:/+)+(https?)://", r"\1://", value, flags=re.I) if re.match(r"^https?:/+https?:/", value, re.I) else value
+
+
 def direct_url(value):
     """仅还原可明确识别原始目标的 GitHub 镜像地址。"""
+    value = fix_scheme(value)
     if not isinstance(value, str) or "://" not in value:
         return value
     proxy = _alt(PROXY_HOSTS)
@@ -113,11 +121,46 @@ def prepare(config, source):
     return config
 
 
+# V10.1：已知被合并程序或上游写错的选择器
+SELECTOR_FIXES = (
+    ("#playleftiframe", "#playleft iframe"),
+    ("swal-buttonswal-button--confirm", "swal-button--confirm"),
+    ("'swal-button swal-button--confirm'", "'swal-button--confirm'"),
+)
+
+
 def _guard_script(script):
+    if isinstance(script, str):
+        for bad, good in SELECTOR_FIXES:
+            script = script.replace(bad, good)
     if (isinstance(script, str) and not script.startswith("try{")
             and (".click()" in script or ".dispatchEvent(" in script)):
         return "try{" + script + "}catch(e){}"
     return script
+
+
+# V10.1：宽泛特征（会命中正常切片）与过宽作用域
+BROAD_TOKENS = {"1o", "original", "1171"}
+BROAD_HOSTS = {"bf", "c1", ".ffzy*", "*"}
+SLICE = r"#EXTINF[^\r\n]*\r?\n[^\r\n]*{}[^\r\n]*?\.ts[^\r\n]*(?:\r?\n|$)"
+
+
+def slice_regex(pattern):
+    """把 #EXTINF.*?\\s+.*?特征.*?\\.ts 改为只匹配单个切片；返回 None 表示应删除。"""
+    if not isinstance(pattern, str):
+        return pattern
+    m = re.fullmatch(r"#EXTINF\.\*\?\\s\+\.\*\?(.+?)\.\*\?\\\.ts(?:\\s\+)?", pattern)
+    if m:
+        token = m.group(1)
+        if token.replace("\\/", "/").strip("/") in BROAD_TOKENS:
+            return None
+        if token == "\\/video\\/original":
+            token = "/video/original"
+        return SLICE.format(token)
+    # 只按切片时长判断、并可跨行匹配的规则删除
+    if re.match(r"#EXTINF:\d", pattern) and "[\\s\\S]" in pattern:
+        return None
+    return pattern
 
 
 def _risky_regex(pattern, rule):
@@ -133,6 +176,29 @@ def _risky_regex(pattern, rule):
         or re.search(r"\{1[18],?\}", pattern)
         or ("*" in hosts and ("广告" in str(rule.get("name", "")) or "廣告" in str(rule.get("name", ""))))
     )
+
+
+def regroup_slice_rules(rules):
+    """V10.1：同一域名+同一表达式只保留一次，再按相同表达式集合合并域名。"""
+    pairs, order, out, pos = {}, [], [], None
+    for rule in rules:
+        if (isinstance(rule, dict) and set(rule) == {"name", "hosts", "regex"} and rule["regex"]
+                and all(isinstance(p, str) and p.startswith("#EXTINF[^") for p in rule["regex"])):
+            pos = len(out) if pos is None else pos
+            for h in rule["hosts"]:
+                if h not in pairs:
+                    pairs[h] = {"name": rule["name"], "regex": []}
+                    order.append(h)
+                pairs[h]["regex"] = unique(pairs[h]["regex"] + rule["regex"])
+        else:
+            out.append(rule)
+    grouped = {}
+    for h in order:
+        key = signature(pairs[h]["regex"])
+        grouped.setdefault(key, {"name": pairs[h]["name"], "hosts": [], "regex": pairs[h]["regex"]})["hosts"].append(h)
+    if pos is not None:
+        out[pos:pos] = list(grouped.values())
+    return out
 
 
 def clean(config, policy=None):
@@ -188,6 +254,11 @@ def clean(config, policy=None):
         if isinstance(rule.get("script"), list):
             rule["script"] = unique([_guard_script(s) for s in rule["script"]])
         if isinstance(rule.get("regex"), list):
+            if any(isinstance(p, str) and "#EXTINF" in p for p in rule["regex"]):
+                rule["regex"] = [x for x in (slice_regex(p) for p in rule["regex"]) if x is not None]
+                rule["hosts"] = [h for h in rule.get("hosts", []) if h not in BROAD_HOSTS]
+                if not rule["hosts"] or not rule["regex"]:
+                    continue
             kept = [p for p in unique(rule["regex"]) if not _risky_regex(p, rule)]
             if rule["regex"] and not kept:
                 continue
@@ -216,6 +287,7 @@ def clean(config, policy=None):
         if key not in seen:
             seen.add(key)
             final.append(rule)
+    final = regroup_slice_rules(final)
     if had_rule_proxy:
         final.insert(0, {"name": "proxy", "hosts": list(proxy)})
     config["rules"] = final

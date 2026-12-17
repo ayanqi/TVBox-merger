@@ -6,9 +6,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 FILES = ["merge.py", "clean_rules.py", "dedup_sites.py", "multi_filter.py", "test_autofix.py",
          "build_release.py", "policy.example.json", "source_bases.example.json", "sources.example.txt",
-         "README_V10.md", ".github/workflows/publish.yml", "manual_sources/.gitkeep"]
+         "README_V10_1.md", ".github/workflows/publish.yml", "manual_sources/.gitkeep"]
 subprocess.run([sys.executable, "-m", "unittest", "-q", "test_autofix"], cwd=ROOT, check=True)
-out = ROOT / "TVBox_AutoMerge_V10.zip"
+out = ROOT / "TVBox_AutoMerge_V10_1.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     for f in FILES:
         z.write(ROOT / f, f)
