@@ -66,6 +66,106 @@
   },
   {
     "field": "sites",
+    "reason": "suspect EXT URL ending in null",
+    "entry": {
+      "key": "MTV",
+      "name": "🎧┃明星┃MV",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "suspect EXT URL ending in null",
+    "entry": {
+      "key": "csp_少儿",
+      "name": "📚┃少儿┃教育",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "suspect EXT URL ending in null",
+    "entry": {
+      "key": "csp_小学",
+      "name": "📚┃小学┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "suspect EXT URL ending in null",
+    "entry": {
+      "key": "csp_初中",
+      "name": "📚┃初中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "suspect EXT URL ending in null",
+    "entry": {
+      "key": "csp_高中",
+      "name": "📚┃高中┃课堂",
+      "type": 3,
+      "api": "csp_Bili",
+      "playerType": 2,
+      "ext": {
+        "json": "https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null",
+        "cookie": ""
+      },
+      "style": {
+        "type": "rect",
+        "ratio": 1.333
+      },
+      "jar": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png"
+    }
+  },
+  {
+    "field": "sites",
     "reason": "HTTP Error 404: Not Found",
     "entry": {
       "key": "drpy_js_18av",
@@ -77,6 +177,18 @@
       "filterable": 1,
       "ext": "https://pettryi.github.io/yingshicang/adult-assets/55e3c4cae193.js",
       "jar": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar"
+    }
+  },
+  {
+    "field": "sites",
+    "reason": "HTTP Error 404: Not Found",
+    "entry": {
+      "key": "drpy_js_18av_2",
+      "name": "18av[DRPY18]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JS/lib/drpy.min.js",
+      "ext": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JS/js/18av.js",
+      "jar": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar"
     }
   },
   {

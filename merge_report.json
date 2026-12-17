@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:59:19.103925+00:00",
+  "generated_at_utc": "2026-12-17T04:30:15.843577+00:00",
   "sources_total": 10,
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
@@ -22,8 +22,8 @@
   "removed_entries": [],
   "direct_url_rewrites": {
     "spider": 3,
-    "lives": 46,
-    "sites": 97
+    "lives": 47,
+    "sites": 101
   },
   "warnings": [
     {
@@ -1484,36 +1484,6 @@
   ],
   "final_cleanup": [
     {
-      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-      "field": "sites",
-      "key": "csp_xBPQ_超清"
-    },
-    {
-      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-      "field": "sites",
-      "key": "csp_xBPQ_聚优AV解说"
-    },
-    {
-      "unresolved_jar": "https://clun.top/jar/XYQ.jar",
-      "field": "sites",
-      "key": "csp_pornhub"
-    },
-    {
-      "unresolved_jar": "https://clun.top/jar/netflav.jar",
-      "field": "sites",
-      "key": "csp_Netflav"
-    },
-    {
-      "unresolved_jar": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar",
-      "field": "sites",
-      "key": "drpy_js_18av"
-    },
-    {
-      "unresolved_jar": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
-      "field": "sites",
-      "key": "drpy_js_18av_2"
-    },
-    {
       "unresolved_jar": "./lib/XBPQ.jar",
       "field": "sites",
       "key": "花都"
@@ -1542,16 +1512,6 @@
       "unresolved_jar": "./pg.jar",
       "field": "sites",
       "key": "Zuise"
-    },
-    {
-      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-      "field": "sites",
-      "key": "csp_xBPQ_超清"
-    },
-    {
-      "unresolved_jar": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-      "field": "sites",
-      "key": "csp_xBPQ_聚优AV解说"
     },
     {
       "unresolved_jar": "./jar/XYQ.jar",
@@ -1601,150 +1561,138 @@
   ],
   "jar_audit": [
     {
-      "status": "ok",
-      "md5": "5bfb9c86dc5ebd60fa91c2751f1cfa33",
-      "sha256": "89a3f2d3d05fa050636b6efa22e91f684ab2084cabecfc896bc6b33d380d493b",
       "url": "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/jar/custom_spider.jar",
-      "ref": "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/jar/custom_spider.jar;md5;5bfb9c86dc5ebd60fa91c2751f1cfa33"
+      "ref": "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/jar/custom_spider.jar",
+      "status": "ok",
+      "size": 461714
     },
     {
-      "status": "ok",
-      "md5": "a36831ed798998bbf38bb5862c32f96d",
-      "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
       "url": "https://clun.top/jar/gm.jar",
-      "ref": "https://clun.top/jar/gm.jar"
+      "ref": "https://clun.top/jar/gm.jar",
+      "status": "ok",
+      "size": 1148485
     },
     {
-      "status": "ok",
-      "md5": "efde3f95f179a8716879549f94ff4bc5",
-      "sha256": "5cb909de172967cc477c96c6f7ce4ec51af9d6a98d2cd8e3b94c9f6e88fe1bd9",
       "url": "https://clun.top/pg.jar",
-      "ref": "https://clun.top/pg.jar"
+      "ref": "https://clun.top/pg.jar",
+      "status": "ok",
+      "size": 4730573
     },
     {
-      "status": "ok",
-      "md5": "4b13c299ed9dfca65bc775507a7d0118",
-      "sha256": "ce3946ee288b5f674c862d7ad7f7ac37d643c86c4f5aa147edf959f62629dc99",
       "url": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
-      "ref": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar"
+      "ref": "https://raw.githubusercontent.com/guot55/yg/main/jar/182.jar",
+      "status": "ok",
+      "size": 461739
     },
     {
-      "status": "warning",
-      "error": "not ZIP/JAR",
       "url": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
-      "ref": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar"
+      "ref": "https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBb3d0QlVrR3NRUExsQzF4dE9XemY5dFFjYVIt.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
     },
     {
-      "status": "warning",
-      "error": "not ZIP/JAR",
       "url": "https://clun.top/jar/XYQ.jar",
-      "ref": "https://clun.top/jar/XYQ.jar"
+      "ref": "https://clun.top/jar/XYQ.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
     },
     {
-      "status": "warning",
-      "error": "not ZIP/JAR",
       "url": "https://clun.top/jar/netflav.jar",
-      "ref": "https://clun.top/jar/netflav.jar"
+      "ref": "https://clun.top/jar/netflav.jar",
+      "status": "warning",
+      "error": "not ZIP/JAR"
     },
     {
-      "status": "ok",
-      "md5": "9c8e45f60d3d413d8b140ec21811deb0",
-      "sha256": "71789158668dd26dd1949da9d7e3708c3fbd07ecbcfbdba88d4e6c3c05c46170",
       "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png",
-      "ref": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png;md5;9c8e45f60d3d413d8b140ec21811deb0"
+      "ref": "https://raw.githubusercontent.com/Inliang/tvbox/main/9c8e4-b797010b-366e-48f9-86b6-16be897c90c2.png",
+      "status": "ok",
+      "size": 855024
     },
     {
-      "status": "ok",
-      "md5": "6521c39896e592d7c96c65b620e6cf1f",
-      "sha256": "a846d4cce11f8efae1e96470d85e6cf2b7c05b69b07b0b28000369262401d699",
       "url": "https://pettryi.github.io/yingshicang/jar/pg-6521c398.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/pg-6521c398.jar;md5;6521c39896e592d7c96c65b620e6cf1f"
+      "ref": "https://pettryi.github.io/yingshicang/jar/pg-6521c398.jar",
+      "status": "ok",
+      "size": 4723401
     },
     {
-      "status": "ok",
-      "md5": "a36831ed798998bbf38bb5862c32f96d",
-      "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
       "url": "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar;md5;a36831ed798998bbf38bb5862c32f96d"
+      "ref": "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar",
+      "status": "ok",
+      "size": 1148485
     },
     {
-      "status": "ok",
-      "md5": "91eb942e44d1154447df4f91ed714488",
-      "sha256": "4b7f62d48b5c295112c1dbacb8a3a2d152893e219a03d93c26806d40d5afa3cf",
       "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar;md5;91eb942e44d1154447df4f91ed714488"
+      "ref": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
+      "status": "ok",
+      "size": 1937792
     },
     {
-      "status": "warning",
-      "error": "HTTP Error 404: Not Found",
       "url": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar",
-      "ref": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar"
+      "ref": "https://raw.githubusercontent.com/Dong-learn9/TVBox-zyjk/main/JAR/Yoursmile.jar",
+      "status": "warning",
+      "error": "HTTP Error 404: Not Found"
     },
     {
-      "status": "ok",
-      "md5": "6fb0aaec35994b1978b5f33646b344dd",
-      "sha256": "2faba4b3cd0e91fb4bbcecf34259f17a0776666f9ba94415fe0bede881a059e8",
       "url": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar",
-      "ref": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar;md5;6fb0aaec35994b1978b5f33646b344dd"
-    },
-    {
-      "status": "warning",
-      "error": "<urlopen error [Errno -2] Name or service not known>",
-      "url": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
-      "ref": "https://raw.iqiq.io/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar"
-    },
-    {
+      "ref": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar",
       "status": "ok",
-      "md5": "fd3cefc7302f3a39a442682f802b11e5",
-      "sha256": "7b732f2289236619b791d9c5a0d862d42c9bf3e5bb6123a6982736329bbe9e16",
+      "size": 1107247
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
+      "ref": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
+      "status": "warning",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "url": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-      "ref": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar"
-    },
-    {
-      "status": "warning",
-      "error": "unresolved local path",
-      "url": "./lib/XBPQ.jar",
-      "ref": "./lib/XBPQ.jar"
-    },
-    {
-      "status": "warning",
-      "error": "unresolved local path",
-      "url": "./pg.jar",
-      "ref": "./pg.jar"
-    },
-    {
-      "status": "warning",
-      "error": "unresolved local path",
-      "url": "./jar/XBPQ.jar",
-      "ref": "./jar/XBPQ.jar"
-    },
-    {
-      "status": "warning",
-      "error": "unresolved local path",
-      "url": "./jar/XYQ.jar",
-      "ref": "./jar/XYQ.jar"
-    },
-    {
-      "status": "warning",
-      "error": "unresolved local path",
-      "url": "./jar/netflav.jar",
-      "ref": "./jar/netflav.jar"
-    },
-    {
+      "ref": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
       "status": "ok",
-      "md5": "3f9b9cac793a3e9b818131c8a7208800",
-      "sha256": "5697977730d653386d6f2b69096ebc4e19506aa0e0f80a0abc5553daa16b377e",
+      "size": 635660
+    },
+    {
+      "url": "./lib/XBPQ.jar",
+      "ref": "./lib/XBPQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./pg.jar",
+      "ref": "./pg.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/XBPQ.jar",
+      "ref": "./jar/XBPQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/XYQ.jar",
+      "ref": "./jar/XYQ.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
+      "url": "./jar/netflav.jar",
+      "ref": "./jar/netflav.jar",
+      "status": "warning",
+      "error": "unresolved local path"
+    },
+    {
       "url": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
-      "ref": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800"
+      "ref": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png",
+      "status": "ok",
+      "size": 1152135
     }
   ],
   "jar_download_urls": 21,
   "jar_equivalents": [
     {
-      "sha256": "f811c79cee356c303724396e436f651581775057066d411a50ec635328ebc706",
       "primary": "https://clun.top/jar/gm.jar",
       "alternatives": [
-        "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar;md5;a36831ed798998bbf38bb5862c32f96d"
+        "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar"
       ]
     }
   ],
@@ -1998,29 +1946,9 @@
       "removed_duplicate": "cms_51"
     }
   ],
-  "quarantined_count": 40,
-  "provider_backups": 170,
-  "provider_counts": {
-    "森林": 5,
-    "优质": 4,
-    "360": 4,
-    "无尽": 8,
-    "光速": 5,
-    "如意": 3,
-    "暴风": 4,
-    "极速": 4,
-    "索尼": 4,
-    "量子": 6,
-    "新浪": 4,
-    "百度": 6,
-    "红牛": 6,
-    "虎牙": 5,
-    "豪华": 6,
-    "闪电": 8,
-    "非凡": 7,
-    "卧龙": 2,
-    "快看": 1
-  },
+  "quarantined_count": 46,
+  "provider_backups": 150,
+  "provider_counts": {},
   "deduplicated_by_field": {
     "lives": 68,
     "sites": 66,
@@ -2036,7 +1964,7 @@
   },
   "retained_by_field": {
     "lives": 181,
-    "sites": 363,
+    "sites": 377,
     "parses": 293,
     "flags": 92,
     "ijk": 2,
@@ -2047,6 +1975,5 @@
     "rules": 44,
     "headers": 1
   },
-  "version": "8.0-provider",
-  "output_sha256": "0be309c488d8a2f88bd2505dd8361d94813afad746ccce3124914b77c193a459"
+  "version": "9.0-NoHash"
 }
