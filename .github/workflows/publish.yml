@@ -1,55 +1,64 @@
-name: Merge TVBox JSON into repository
+name: TVBox AutoMerge V10
+
 on:
   push:
     branches: [main]
     paths:
-      - 'merge.py'
-      - 'dedup_sites.py'
-      - 'test_autofix.py'
-      - 'clean_rules.py'
-      - 'multi_filter.py'
+      - '*.py'
       - 'sources.txt'
-      - 'source_bases.json'
       - 'policy.json'
+      - 'source_bases.json'
       - 'manual_sources/**'
       - '.github/workflows/publish.yml'
   schedule:
-    - cron: '17 1 * * *'
+    - cron: '17 1 * * *'   # 北京时间每天 09:17
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: tvbox-merge
   cancel-in-progress: false
+
 jobs:
   merge:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Check Python syntax
-        run: python -m py_compile dedup_sites.py merge.py clean_rules.py multi_filter.py
+
+      # 回归测试失败则不发布
       - name: Regression tests
         run: python -m unittest -v test_autofix
-      - name: Merge URLs and manually uploaded JSON
-        run: python merge.py --list sources.txt --upload-dir manual_sources -o merged.json --audit-jars
-      - name: Validate generated JSON
+
+      # 来源失败或全局 JAR 不可用时退出，保留旧配置
+      - name: Merge
+        run: python merge.py --audit-jars
+
+      - name: Validate
         run: |
-          python -m json.tool merged.json > /dev/null
-          python -c "import json; from clean_rules import validate_final; d=json.load(open('merged.json')); validate_final(d); r=json.load(open('merge_report.json')); assert all(len(d[k])==v for k,v in r['retained_by_field'].items())"
-      - name: Commit merged.json to repository
+          python - <<'PY'
+          import json
+          from merge import validate_final
+          cfg = json.load(open("merged.json", encoding="utf-8"))
+          rep = json.load(open("merge_report.json", encoding="utf-8"))
+          validate_final(cfg)
+          assert all(len(cfg[k]) == v for k, v in rep["retained_by_field"].items())
+          print("验收通过", rep["retained_by_field"])
+          PY
+
+      - name: Publish
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add merged.json merge_report.json quarantine.json backup_sites.json
+          git add merged.json merge_report.json backup_sites.json quarantine.json
           if git diff --cached --quiet; then
-            echo "No changes in merged.json"
+            echo "无变化"
           else
-            git commit -m "chore: update merged TVBox JSON"
+            git commit -m "chore: update merged.json (V10)"
             git push origin HEAD:main
           fi
