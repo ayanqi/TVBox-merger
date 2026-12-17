@@ -1,12 +1,12 @@
-import unittest,copy,io,zipfile,hashlib,tempfile
+import unittest,copy,io,zipfile,tempfile
 from pathlib import Path
 from unittest.mock import patch
 from clean_rules import clean,prepare,canonical_jars,audit_jars,final_rules,missing_paths,validate_final, direct_url, normalize_links
 class Regression(unittest.TestCase):
     def test_provider(self):
         from dedup_sites import dedup_sites
-        d={'sites':[{'key':'a','type':1,'api':'http://slapibf.com/api.php/provide/vod/'},{'key':'b','type':1,'api':'https://beiyong.slapibf.com/api.php/provide/vod'},{'key':'c','type':3,'api':'csp_X','jar':'a'},{'key':'d','type':3,'api':'csp_X','jar':'b'}]}
-        self.assertEqual(len(dedup_sites(d,{})),1)
+        d={'sites':[{'key':'a','type':1,'api':'http://example.org/api.php/provide/vod/'},{'key':'b','type':1,'api':'https://beiyong.example.org/api.php/provide/vod'},{'key':'c','type':3,'api':'csp_X','jar':'a'},{'key':'d','type':3,'api':'csp_X','jar':'b'}]}
+        self.assertEqual(len(dedup_sites(d,{}, {"provider_aliases":{"example.org":"demo","beiyong.example.org":"demo"}})),1)
         self.assertEqual([s['key'] for s in d['sites']],['b','c','d'])
 
     def test_direct_urls(self):
@@ -28,13 +28,14 @@ class Regression(unittest.TestCase):
         self.assertEqual(d['sites'][0]['jar'],'https://example.org/sub/a.jar'); self.assertEqual(d['sites'][0]['ext']['json'],'https://example.org/sub/a.json')
         with tempfile.TemporaryDirectory() as root:
             self.assertEqual(missing_paths({'api':'./a.py'},Path(root)),['./a.py']); (Path(root)/'a.py').touch(); self.assertFalse(missing_paths({'api':'./a.py'},Path(root)))
-    def test_hash(self):
+    def test_bytes(self):
         a='https://example.org/a.jar'; b='https://example.org/b.jar'; buf=io.BytesIO()
         with zipfile.ZipFile(buf,'w') as z:z.writestr('classes.dex',b'test')
-        data=buf.getvalue(); h=hashlib.md5(data).hexdigest(); d={'spider':a,'sites':[{'jar':b},{'jar':a+';md5;'+h},{'jar':a+';md5;bad'}]}; r={}
+        data=buf.getvalue(); d={'spider':a+';md5;old','sites':[{'jar':b},{'jar':a}]}; r={}
         with patch('urllib.request.urlopen',side_effect=lambda *a,**k:io.BytesIO(data)) as m:
             audit_jars(d,r); self.assertEqual(m.call_count,2)
-        canonical_jars(d,r); self.assertEqual(d['sites'][0]['jar'],a); self.assertTrue(d['sites'][2]['jar'].endswith(';bad'))
+        canonical_jars(d,r); self.assertEqual(d['sites'][0]['jar'],a); self.assertEqual(d['spider'],a)
+        self.assertNotIn('sha256',str(r)); self.assertNotIn('md5',str(r))
     def test_regex(self):
         d={'rules':[{'regex':[r'#EXTINF.*?\s+.*?08646.*?\.ts']}]}; x=final_rules(d,{}); self.assertEqual(final_rules(copy.deepcopy(x),{}),x); self.assertIn(r'[^\r\n]',x['rules'][0]['regex'][0])
 if __name__=='__main__':unittest.main()

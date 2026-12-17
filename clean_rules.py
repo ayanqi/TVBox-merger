@@ -9,6 +9,7 @@ CDN_HOSTS = r'(?:(?:cdn|fastly|gcore|testingcf)\.jsdelivr\.net|cdn\.jsdmirror\.c
 
 def direct_url(v):
     if not isinstance(v,str): return v
+    v=re.sub(r'https?://(?:raw\.iqiq\.io|raw\.gitmirror\.com)/(?=[^/]+/[^/]+/[^/]+/)', 'https://raw.githubusercontent.com/',v,flags=re.I)
     v=re.sub(r'https?://'+PROXY_HOSTS+r'/(?:https?:/{0,2})?(?=raw\.githubusercontent\.com/|github\.com/)', 'https://',v,flags=re.I)
     wrapper=r'https?://'+PROXY_HOSTS+r'/(?=https?://(?:'+PROXY_HOSTS+r'|raw\.githubusercontent\.com|github\.com|'+CDN_HOSTS+r')/)'
     while re.search(wrapper,v,re.I): v=re.sub(wrapper,'',v,flags=re.I)
@@ -70,7 +71,7 @@ def prepare(config, source, report):
             report.setdefault('warnings',[]).append({'source':source,'site':s.get('key'),'reason':'CSP 无明确 JAR'})
         if str(s.get('jar','')).startswith(('./','../','/')):
             report.setdefault('warnings',[]).append({'source':source,'site':s.get('key'),'reason':'本地 JAR 相对路径需人工确认'})
-    return c
+    return strip_checksums(c)
 
 def clean(config, report):
     # 修改：DoH 仅保留 DNS，代理与映射分别归类；未知结构保留报告。
@@ -203,50 +204,41 @@ def dedup_resources(d, report):
 
 # V3：校验远程插件字节，不执行插件；失败记入报告而不是替换成其他 JAR。
 def audit_jars(d, report, timeout=8):
-    # V5：同一 URL 只下载一次，分别核对各引用的 MD5。
-    import hashlib, io, zipfile, urllib.request
-    refs=unique([d.get('spider')]+[s.get('jar') for f in ('sites','lives') for s in d.get(f,[]) if isinstance(s,dict)])
-    cache={}; results=[]
-    for ref in refs:
-        if not isinstance(ref,str) or not ref: continue
-        url,sep,md5=ref.partition(';md5;')
-        if url not in cache:
-            try:
-                if url.startswith(('http://','https://')):
-                    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/6.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
-                elif url.startswith(('./','../')) and Path(url).is_file():
-                    with Path(url).open('rb') as f: data=f.read(32*1024*1024+1)
-                else: raise ValueError('unresolved local path')
-                if len(data)>32*1024*1024: raise ValueError('size limit')
-                if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
-                cache[url]={'status':'ok','md5':hashlib.md5(data).hexdigest(),'sha256':hashlib.sha256(data).hexdigest()}
-            except Exception as e: cache[url]={'status':'warning','error':str(e)}
-        item=dict(cache[url],url=url,ref=ref)
-        if item['status']=='ok' and sep and item['md5'].lower()!=md5.lower(): item.update(status='warning',error='MD5 mismatch')
+    # V9: 直接比较字节，不生成校验值.
+    import io, zipfile, urllib.request
+    strip_checksums(d)
+    refs=unique([d.get('spider')]+[r.get('jar') for f in ('sites','lives') for r in d.get(f,[]) if isinstance(r,dict)])
+    groups=[]; results=[]
+    for url in refs:
+        if not isinstance(url,str) or not url: continue
+        item={'url':url,'ref':url}
+        try:
+            if url.startswith(('http://','https://')):
+                with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'TVBox-Merger/9.0'}),timeout=timeout) as f: data=f.read(32*1024*1024+1)
+            elif url.startswith(('./','../')) and Path(url).is_file():
+                with Path(url).open('rb') as f: data=f.read(32*1024*1024+1)
+            else: raise ValueError('unresolved local path')
+            if len(data)>32*1024*1024: raise ValueError('size limit')
+            if not zipfile.is_zipfile(io.BytesIO(data)): raise ValueError('not ZIP/JAR')
+            item.update(status='ok',size=len(data))
+            for original,urls in groups:
+                if data==original:
+                    urls.append(url); break
+            else: groups.append((data,[url]))
+        except Exception as e: item.update(status='warning',error=str(e))
         results.append(item)
     report['jar_audit']=results
-    report['jar_download_urls']=len(cache)
+    report['jar_download_urls']=len(results)
+    report['jar_equivalents']=[]
+    for _,urls in groups:
+        if len(urls)>1:
+            primary=min(urls,key=lambda u:(u!=d.get('spider'),not u.startswith('https://raw.githubusercontent.com/'),len(u),u))
+            report['jar_equivalents'].append({'primary':primary,'alternatives':[u for u in urls if u!=primary]})
 
-# V4：仅使用报告中已通过校验且哈希相同的插件作为替代；未知路径不猜测。
 def finalize(d, report, history=None):
-    history=history or {}; events=report.setdefault('final_cleanup',[])
-    good={}; bad=set()
-    for a in history.get('jar_audit',[]):
-        if a.get('status')=='ok' and re.fullmatch('[0-9a-fA-F]{32}',a.get('md5','')):
-            good.setdefault(a['md5'].lower(),[]).append(a['url'])
-        elif a.get('status')=='warning': bad.add(a['url'])
-    def fix(ref):
-        if not isinstance(ref,str): return ref
-        url,sep,md5=ref.partition(';md5;')
-        if sep and md5.lower() in good and (url in bad or url.startswith(('https://gh-proxy.com/','./','../'))):
-            candidates=[u for u in good[md5.lower()] if u.startswith('https://') and not u.startswith('https://gh-proxy.com/')]
-            if candidates:
-                new=candidates[0]+sep+md5; events.append({'jar_replaced':url,'replacement':candidates[0]}); return new
-        return ref
-    if 'spider' in d:d['spider']=fix(d['spider'])
-    for field in ('sites','lives'):
-        for s in d.get(field,[]):
-            if isinstance(s,dict) and 'jar' in s:s['jar']=fix(s['jar'])
+    # V9: ignore old checksum reports; preserve actual remote filenames.
+    strip_checksums(d)
+    events=report.setdefault('final_cleanup',[])
     # V4：索尼仅保留明确路径特征，避免宽泛 original 匹配；匹配单个切片。
     for r in d.get('rules',[]):
         if set(r)=={'name','hosts','regex'} and r['hosts']==['suonizy'] and r['regex'] and all('p1ayer' in x or 'original' in x for x in r['regex']):
@@ -256,7 +248,7 @@ def finalize(d, report, history=None):
         for s in d.get(field,[]):
             if not isinstance(s,dict):continue
             ref=s.get('jar',''); url=ref.partition(';md5;')[0] if isinstance(ref,str) else ''
-            if url in bad or url.startswith(('./','../')): events.append({'unresolved_jar':url,'field':field,'key':s.get('key',s.get('name'))})
+            if url.startswith(('./','../')): events.append({'unresolved_jar':url,'field':field,'key':s.get('key',s.get('name'))})
     return d
 
 # V5：隔离无效资源，原始来源不修改，下次更新可自动恢复。
@@ -270,6 +262,7 @@ def prune(d, report, policy=None):
             if isinstance(r,dict):
                 if field=='sites' and 'api' in r and not r['api']: reason='empty API'
                 elif field=='parses' and r.get('url') in ('','自定义解析链接'): reason='placeholder parser'
+                if isinstance(r.get('ext'),dict) and isinstance(r['ext'].get('json'),str) and r['ext']['json'].startswith(('http://','https://')) and r['ext']['json'].endswith('null'): reason='suspect EXT URL ending in null'
                 ref=r.get('jar'); audit=audits.get(ref,{})
                 if ref and audit.get('status')=='warning' and audit.get('error') in ('not ZIP/JAR','HTTP Error 404: Not Found','MD5 mismatch','unresolved local path'): reason=audit['error']
                 if isinstance(ref,str) and ref.startswith(('./','../')) and not (Path.cwd()/ref.partition(';md5;')[0]).is_file(): reason='unresolved local JAR'
@@ -287,26 +280,13 @@ def prune(d, report, policy=None):
 
 # V6：只使用本轮实际验证的相同 SHA256 插件，保留备用地址记录。
 def canonical_jars(d, report):
-    groups={}; mapping={}; backups=[]
-    for a in report.get('jar_audit',[]):
-        if a.get('status')=='ok' and a.get('sha256') and a.get('ref'):
-            groups.setdefault(a['sha256'],[]).append(a['ref'])
-    for digest,refs in groups.items():
-        refs=unique(refs)
-        if len(refs)<2: continue
-        primary=min(refs,key=lambda x:(x!=d.get('spider'),not x.startswith('https://raw.githubusercontent.com/'),not x.startswith('https://'),len(x),x))
-        # 保留每个引用原有的校验约束，避免去重时丢失 MD5。
-        for r in refs:
-            if ';md5;' not in r or ';md5;' in primary:
-                mapping[r]=primary
-        backups.append({'sha256':digest,'primary':primary,'alternatives':[r for r in refs if r!=primary]})
+    # V9: only current-run byte equality is accepted.
+    mapping={u:g['primary'] for g in report.get('jar_equivalents',[]) for u in g['alternatives']}
     for field in ('sites','lives'):
         for r in d.get(field,[]):
             if isinstance(r,dict) and r.get('jar') in mapping: r['jar']=mapping[r['jar']]
-    report['jar_equivalents']=backups
     return d
 
-# V6：只识别明确资源字段的相对路径，不将分类值、正则当作文件。
 def missing_paths(value, root, key=''):
     if isinstance(value,dict):
         return [p for k,v in value.items() for p in missing_paths(v,root,k)]
@@ -328,7 +308,7 @@ def final_rules(d, report):
                 patterns.append(p)
             r['regex']=unique(patterns)
         if isinstance(r.get('script'),list):
-            r['script']=unique([('try{'+p+'}catch(e){}') if isinstance(p,str) and '.click()' in p and not p.startswith('try{') else p for p in r['script']])
+            r['script']=unique([('try{'+p+'}catch(e){}') if isinstance(p,str) and any(x in p for x in ('.click()', '.dispatchEvent(')) and not p.startswith('try{') else p for p in r['script']])
     return d
 
 def validate_final(d):
@@ -341,3 +321,15 @@ def validate_final(d):
     refs=[d.get('spider','')]+[s.get('jar','') for f in ('sites','lives') for s in d.get(f,[])]
     assert not any('mirror.ghproxy.com/' in x for x in refs if isinstance(x,str))
     assert len(d.get('rules',[]))==len(unique(d.get('rules',[])))
+
+
+def strip_checksums(d):
+    # V9: remove explicit checksum suffixes, never guess remote filenames.
+    if isinstance(d,dict):
+        for k,v in d.items():
+            if k in ('jar','spider') and isinstance(v,str): d[k]=re.split(r';(?:md5|sha256);',v,1,flags=re.I)[0]
+            else: strip_checksums(v)
+    elif isinstance(d,list):
+        for v in d: strip_checksums(v)
+    return d
+

@@ -1,1 +1,6 @@
-{"disable_proxy": [], "disable_hosts": false}
+{
+  "disable_proxy": [],
+  "disable_hosts": false,
+  "disable_search_keys": [],
+  "provider_aliases": {}
+}

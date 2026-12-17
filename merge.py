@@ -177,11 +177,7 @@ def main():
     merged, stats = merge_configs(configs)
     merged = clean(merged, report)
     # V4：利用上一轮报告修复同哈希依赖，再重新校验。
-    previous={}
-    if Path(args.report).is_file():
-        try: previous=json.loads(Path(args.report).read_text(encoding='utf-8'))
-        except (ValueError,OSError): pass
-    merged=normalize_links(finalize(merged,report,previous),report)
+    merged=normalize_links(finalize(merged,report),report)
     if args.audit_jars:
         audit_jars(merged, report)
         merged=canonical_jars(merged,report)
@@ -229,10 +225,8 @@ def main():
     report['deduplicated_by_field'] = stats
     report['retained_by_field'] = {k: len(v) for k, v in merged.items() if isinstance(v, list)}
     # V5：统一输出，报告绑定正式 JSON 的 SHA256。
-    import hashlib
     payload=json.dumps(merged,ensure_ascii=False,indent=2)+'\n'
-    report['version']='8.0-provider'
-    report['output_sha256']=hashlib.sha256(payload.encode('utf-8')).hexdigest()
+    report['version']='9.0-NoHash'
     outputs=[(args.backup_sites,json.dumps(backups,ensure_ascii=False,indent=2)+"\n"),(args.output,payload),(args.quarantine,json.dumps(quarantine,ensure_ascii=False,indent=2)+'\n'),(args.report,json.dumps(report,ensure_ascii=False,indent=2)+'\n')]
     staged=[]
     try:
