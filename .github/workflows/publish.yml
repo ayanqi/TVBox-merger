@@ -1,4 +1,4 @@
-name: TVBox AutoMerge V10
+name: TVBox AutoMerge V10.1
 
 on:
   push:
@@ -59,6 +59,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "无变化"
           else
-            git commit -m "chore: update merged.json (V10)"
+            git commit -m "chore: update merged.json (V10.1)"
             git push origin HEAD:main
           fi
