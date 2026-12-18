@@ -1,6 +1,6 @@
 {
   "version": "10.1",
-  "generated_at_utc": "2026-12-17T07:14:08.524285+00:00",
+  "generated_at_utc": "2026-12-18T06:31:17.540903+00:00",
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index.json",
@@ -30,7 +30,7 @@
     {
       "url": "https://clun.top/pg.jar",
       "status": "ok",
-      "size": 4730573
+      "size": 4737289
     },
     {
       "url": "https://clun.top/jar/XYQ.jar",
@@ -58,7 +58,7 @@
       "size": 1148485
     },
     {
-      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
+      "url": "https://pettryi.github.io/yingshicang/jar/svip-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e-91eb942e.jar",
       "status": "ok",
       "size": 1937792
     },
@@ -71,11 +71,6 @@
       "url": "https://pettryi.github.io/yingshicang/jar/HeChengChaXiu-6fb0aaec-6fb0aaec.jar",
       "status": "ok",
       "size": 1107247
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zhanghong1983/TVBOXZY/main/JAR/Yoursmile2.jar",
-      "status": "warning",
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
@@ -101,17 +96,17 @@
   "jar_unified": {
     "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar": "https://clun.top/jar/gm.jar"
   },
-  "backup_count": 351,
+  "backup_count": 350,
   "quarantined_count": 44,
   "retained_by_field": {
-    "lives": 170,
-    "sites": 329,
-    "parses": 280,
+    "lives": 165,
+    "sites": 327,
+    "parses": 270,
     "flags": 92,
     "ijk": 2,
     "ads": 72,
     "doh": 11,
-    "proxy": 40,
+    "proxy": 43,
     "hosts": 14,
     "rules": 42,
     "headers": 1
