@@ -1,6 +1,6 @@
 {
   "version": "10.1",
-  "generated_at_utc": "2026-12-18T06:31:17.540903+00:00",
+  "generated_at_utc": "2026-12-19T06:09:20.061912+00:00",
   "successful_sources": [
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index18.json",
     "https://raw.githubusercontent.com/bizhangjie/CatVodSpider/main/json/index.json",
@@ -96,12 +96,12 @@
   "jar_unified": {
     "https://pettryi.github.io/yingshicang/jar/gm-a36831ed.jar": "https://clun.top/jar/gm.jar"
   },
-  "backup_count": 350,
+  "backup_count": 351,
   "quarantined_count": 44,
   "retained_by_field": {
-    "lives": 165,
-    "sites": 327,
-    "parses": 270,
+    "lives": 170,
+    "sites": 326,
+    "parses": 280,
     "flags": 92,
     "ijk": 2,
     "ads": 72,

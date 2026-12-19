@@ -622,15 +622,6 @@
   },
   {
     "field": "parses",
-    "reason": "placeholder parser",
-    "entry": {
-      "name": "自定义解析名称",
-      "type": 1,
-      "url": "自定义解析链接"
-    }
-  },
-  {
-    "field": "parses",
     "reason": "child safety",
     "entry": {
       "name": "萝莉",
@@ -663,6 +654,15 @@
           "西瓜"
         ]
       }
+    }
+  },
+  {
+    "field": "parses",
+    "reason": "placeholder parser",
+    "entry": {
+      "name": "自定义解析名称",
+      "type": 1,
+      "url": "自定义解析链接"
     }
   }
 ]
